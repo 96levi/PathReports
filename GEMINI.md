@@ -12,7 +12,7 @@
 
 ## Auto-Detection Algorithm Rules (Pure-Indentation `.txt` Parser)
 1. **Top-Level Nodes (`indent === 0`):** Every unindented line starts directly as a top-level question or section header (no reserved document title line).
-2. **Hierarchy & Nesting:** Leading spaces (tabs normalized to 2 spaces) define parent-child relationships at unlimited depth:
+2. **Hierarchy & Nesting:** Leading spaces (tabs normalized to 8 spaces) define parent-child relationships at unlimited depth:
    - **Parent Node (`children.length > 0`):** Any line with more-indented lines directly beneath it. Rendered as a checkbox that expands its nested children when checked.
    - **Leaf Node (`children.length === 0`):** Any line with no indented lines beneath it. Rendered as a checkbox answer.
 3. **Inline Text Input (`:`):** Any line ending with a trailing colon (`:`) strips the trailing `:` from its label and attaches an inline `<input type="text">` next to its checkbox (auto-checking the box when typed). Colons inside the middle of a label are ignored.

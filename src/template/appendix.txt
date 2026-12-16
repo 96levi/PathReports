@@ -1,0 +1,200 @@
+TÓM TẮT CA BỆNH: (Ruột thừa)                                         
+Tiêu chuẩn: AJCC-UICC 9                                        
+CAP v5.1.0.0                                        
+                                            
+
+THÔNG TIN LÂM SÀNG - CẬN LÂM SÀNG                                        
+Thông tin:                                        
+
+MẪU BỆNH PHẨM                                        
+Thủ thuật/Phẫu thuật                                        
+        Cắt bỏ ruột thừa                                
+        Cắt bỏ đạt tràng phải                                
+        Cắt bỏ manh tràng                                
+        Khác (nêu rõ):                                
+
+ĐẠI THỂ                                        
+Bệnh phẩm:                                        
+Tổn thương:                                        
+Mã màu mực:                                        
+Mã block:                                        
+
+KHỐI U                                        
++Vị trí khối u                                        
+        Nửa gần của ruột thừa                                
+                +Sự xấm lấn của u tới gốc ruột thừa                        
+                        Không thấy                
+                        Có                
+                        Không thể xác định:                
+        Nửa xa của ruột thừa                                
+        Lan tỏa toàn bộ ruột thừa                                
+        Ở ruột thừa, NOS                                
+        Khác (nêu rõ):                                
+Loại mô học                                        
+        Adenocarcinoma                                
+        Adenocarcinoma chế nhầy                                
+        Tân sinh nhầy ruột thừa độ thấp (Low-grade appendiceal mucinous neoplasm)                                
+        Tân sinh nhầy ruột thừa độ cao (High-grade appendiceal mucinous neoplasm)                                
+        Carcinoma tế bào nhẫn (Signet-ring cell carcinoma)                                
+        Carcinoma tế bào ly (Goblet cell adenocarcinoma)                                
+        Carcinoma thần kinh nội tiết                                
+        Carcinoma thần kinh nội tiết tế bào lớn (Large cell NEC)                                
+        Carcinoma thần kinh nội tiết tế bào nhỏ (Small cell NEC)                                
+        Tân sinh hỗn hợp thần kinh nội tiết - không thần kinh nội tiết (Mixed neuroendocrine-non-neuroendocrine neoplasm)                                
+        Carcinoma thể tủy (Medullary carcinoma)                                
+        Carcinoma tế bào gai                                
+        Carcinoma tuyến-gai (Adenosquamous carcinoma)                                
+        Carcinoma không biệt hóa (Undifferentiated carcinoma)                                
+        Loại khác (nêu rõ):                                
+        Carcinoma, chưa thể xác định loại:                                
+                +Bàn luận loại mô học:                        
+Độ mô học                                        
+        G1, biệt hóa tốt (well differentiated)                                
+        G2, biệt hóa trung gian (moderately differentiated)                                
+        G3, biệt hóa kém (poorly differentiated)                                
+        Gx, không thể đánh giá:                                
+        Không áp dụng:                                
+Kích thước u (cm):                                        
+        Không thể xác định:                                
+Ổ lắng đọng u (Tumor Deposits)                                        
+        Không thấy                                
+        Có                                
+                Số ổ:                        
+        Không thể xác định:                                
+Phạm vi xâm lấn của u                                        
+        U xâm lấn lớp đệm hoặc cơ niêm                                
+        Ổ chất nhầy không có tế bào xâm lấn lớp dưới niêm mạc                                
+        U xâm lấn lớp dưới niêm mạc                                
+        Ổ chất nhầy không có tế bào xâm lấn lớp cơ chính                                
+        U xâm lấn lớp cơ chính                                
+        Ổ chất nhầy không có tế bào xâm lấn lớp dưới thanh mạc hoặc mô liên kết quanh ruột thừa (mesoappendix) nhưng chưa xâm lấn tới bề mặt thanh mạc                                
+        U xâm lấn qua lớp cơ chính đến lớp dưới thanh mạc hoặc mô liên kết quanh ruột thừa (mesoappendix) nhưng chưa xâm lấn tới bề mặt thanh mạc                                
+        Ổ nhầy không có tế bào xâm lấn phúc mạc tạng (thanh mạc)                                
+        U xâm lấn phúc mạc tạng (thanh mạc)                                
+        U xâm lấn trực tiếp đến cơ quan/cấu trúc lân cận:                                
+        Không thể xác định:                                
+        Không có bằng chứng khối u nguyên phát                                
+Xâm lấn mạch máu và/hoặc mạch bạch huyết                                        
+        Không thấy                                
+        Có                                
+        Không thể xác định:                                
++Xâm lấn quanh thần kinh                                        
+        Không thấy                                
+        Có                                
+        Không thể xác định:                                
++Bàn luận về khối u:                                        
+                                            
+
+DIỆN CẮT                                        
+Tình trạng diện cắt với Carcinoma xâm nhập                                        
+        Tất cả diện cắt âm tính với Carcinoma xâm nhập                                
+                +Khoảng cách từ Carcinoma xâm nhập đến Diện cắt mạc treo gần nhất (cm):                        
+        Còn Carcinoma xâm nhập tại diện cắt:                                
+                Diện cắt gần                        
+                Diện cắt mạc treo                        
+                Khác:                        
+                Không thể xác định:                        
+        Khác:                                
+        Không thể xác định:                                
+        Không áp dụng                                
+Tình trạng diện cắt đối với U không xâm nhập (bao gồm cả LAMN và HAMN)                                        
+        Tất cả diện cắt âm tính với U không xâm nhập                                
+        Còn Nghịch sản độ thấp ở diện cắt gần                                
+        Còn Nghịch sản độ cao ở diện cắt gần                                
+        Còn Tân sinh nhầy ruột thừa độ thấp ở diện cắt:                                
+                Diện cắt gần                        
+                Diện cắt mạc treo                        
+                Khác:                        
+                Không thể xác định:                        
+        Còn Tân sinh nhầy ruột thừa độ cao ở diện cắt:                                
+                Diện cắt gần                        
+                Diện cắt mạc treo                        
+                Khác:                        
+                Không thể xác định:                        
+        Khác:                                
+        Không thể xác định:                                
+        Không áp dụng:                                
++Bàn luận về Diện cắt:                                        
+
+HẠCH VÙNG                                        
+Tình trạng hạch vùng                                        
+        Không áp dụng (không có hạch vùng được gửi đến hoặc tìm thấy)                                
+        Có hạch vùng                                
+                Tất cả hạch vùng âm tính với U                        
+                Có U ở (các) hạch vùng, số lượng:                        
+                Khác:                        
+                Không thể xác định:                        
+                Tổng số hạch vùng được khảo sát:                        
++Bàn luận về Hạch vùng:                                        
+
+DI CĂN XA                                        
+(Các) Cơ quan di căn xa                                        
+        Không áp dụng                                
+        Hạch ngoài vùng:                                
+        Các ổ nhầy trong phúc mạc không có tế bào:                                
+        Chỉ có di căn phúc mạc (gồm các các ổ nhầy ở phúc mạc có tế bào u):                                
+        Buồng trứng:                                
+        Vòi tử cung:                                
+        Lách:                                
+        Di căn trong phúc mạc khác, gồm cả các ổ nhầy trong phúc mạc có tế bào u:                                
+        Gan:                                
+        Phổi:                                
+        (Các) Cơ quan khác ngoài phúc mạc:                                
+        Không thể xác định:                                
+
+PHÂN LOẠI GIAI ĐOẠN BỆNH HỌC pTNM (AJCC 9th)                                        
+Việc báo cáo phân loại pT, pN và pM (khi có thể) dựa trên thông tin mà bác sĩ Giải phẫu bệnh có được tại thời điểm lập báo cáo. Theo AJCC (chương 1, ấn bản số 8), bác sĩ điều trị có trách nhiệm xác định giai đoạn bệnh học cuối cùng dựa trên tất cả các thông tin liên quan, không chỉ giới hạn ở  mỗi báo cáo kết quả này.                                        
+Phân loại sửa đổi                                        
+        Không áp dụng                                
+        y (sau điều trị tân bổ trợ)                                
+        r (tái phát)                                
+pT                                        
+        pT không được chỉ định (không thể xác định dựa trên các thông tin bệnh học hiện có)                                
+        pT0: Không có bằng chứng u nguyên phát                                
+        pTis: Carcinoma in situ (carcinoma trong niêm mạc; xâm nhập lớp đệm hoặc xâm lấn nhưng chưa qua hết cơ niêm)                                
+        pTis (LAMN): Tân sinh nhầy ruột thừa độ thấp giới hạn tới lớp cơ chính thức; ổ nhầy không có tế bào hoặc biểu mô chế nhầy có thể xâm lấn tới lớp cơ chính thức. (T1 và T2 không áp dụng cho LAMN; Các ổ nhầy không có tế bào hoặc biểu mô chế nhầy mà xâm lấn tới lớp dưới thanh mạc hoặc thanh mạc nên được phân loại thành T3 hoặc T4).                                
+        pT1: U xâm lấn lớp dưới niêm mạc (qua lớp cơ niêm nhưng chưa đến lớp cơ chính thức)                                
+        pT2: U xâm lấn lớp cơ chính thức                                
+        pT3: U xâm lấn qua lớp cơ chính thức tới lớp dưới thanh mạc hoặc mô liên kết quanh ruột thừa (mesoappendix)                                
+        pT4: U xâm lấn qua phúc mạc tạng, gồm cả các ổ nhầy không tế bào hoặc biểu mô chế nhầy xâm lấn thanh mạc hoặc mô liên kết quanh ruột thừa (mesoappendix), và/hoặc trực tiếp xâm lấn cơ (các) quan hoặc cấu trúc lân cận.                                
+        pT4a: U xâm lấn qua phúc mạc tạng, gồm cả các ổ nhầy không tế bào hoặc biểu mô chế nhầy xâm lấn thanh mạc của ruột thừa hoặc thanh mạc của mô liên kết quanh ruột rừa.                                
+        pT4b: U xâm lấn trực tiếp (hoặc dính với) (các) cơ quan hoặc cấu trúc lân cận                                
+        pT4 (phân nhóm không thể xác định)                                
+Hậu tố T                                        
+        Không áp dụng                                
+        (m) nhiều u nguyên phát đồng thời trong một cơ quan                                
+pN                                        
+        pN không phân loại (không có hạch được gửi đến hoặc tìm thấy)                                
+        pN không phân loại (không thể xác định dựa trên các thông tin bệnh học hiện có)                                
+        pN0: Không có di căn hạch vùng                                
+        pN1: Di căn một đến ba hạch vùng (U trong hạch đo được lớn hơn hoặc bằng 0,2 mm) hoặc bất kỳ số lượng ổ lắng đọng u (tumor deposits) nào nhưng không có di căn hạch nào                                
+        pN1a: Di căn một hạch vùng                                
+        pN1b: Di căn hai hoặc ba hạch vùng                                
+        pN1c: Không có di căn hạch vùng, nhưng có các ổ lắng đọng u (tumor deposits) ở lớp dưới thanh mạc hoặc mạc treo                                
+        pN1 (phân nhóm không thể xác định)                                
+        pN2: Di căn bốn hạch vùng hoặc hơn                                
+pM                                        
+        Không áp dụng - Không áp dụng - pM không thể xác định trên các bệnh phẩm được gửi đến                                
+        pM1: Xác nhận trên vi thể có di căn xa                                
+        pM1a: Ổ nhầy không có tế bào u trong phúc mạc                                
+        pM1b: Chỉ có di căn trong phúc mạc, gồm các ổ nhầy ở phúc mạc có tế bào u                                
+        pM1c: Xác nhận trên vi thể có di căn ở các vị trí khác ngoài phúc mạc                                
+
+CÁC TỔN THƯƠNG KHÁC                                        
++Các tổn thương khác                                        
+        Không phát hiện                                
+        Viêm ruột thừa                                
+        Thủng, không ở vị trí u                                
+        Viêm loét đại tràng                                
+        Bệnh Crohn                                
+        Túi thừa                                
+        Tổn thương răng cưa không cuống / u tuyến / polyp                                
+        Khác:                                
+
+CÁC XÉT NGHIỆM ĐẶC BIỆT                                        
++Các xét nghiệm bộ trợ                                        
+        Được thực hiện:                                
+        Không được thực hiện                                
+
+BÀN LUẬN                                        
+Bàn luận:                                        

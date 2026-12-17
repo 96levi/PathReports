@@ -1,0 +1,44 @@
+https://tumourclassification.iarc.who.int/chapters/49		
+WHO Reporting System for Lymph Node, Spleen, and Thymus Cytopathology, 2024		
+Thông tin lâm sàng & hình ảnh học:___		
+Loại bệnh phẩm:		
+
+Kết luận chẩn đoán		
+	Vị trí:	
+	Phân nhóm:	
+		KHÔNG ĐỦ ĐỂ CHẨN ĐOÁN	(ROM: 34% [17–67]), lý do:
+		LÀNH TÍNH (BENIGN)	(ROM: 5% [2-16])
+		KHÔNG ĐIỂN HÌNH (ATYPICAL)	(ROM: 65% [29–77])
+		NGHI NGỜ ÁC TÍNH (SUSPICIOUS FOR MALIGNANCY)	(ROM: 93% [88–100])
+		ÁC TÍNH (MALIGNANT)	(ROM: ~100% [98–100])	
+	Chẩn đoán:	
+Mẫu bệnh phẩm nhận được:		
+Đặc điểm vi thể:___		
+Bàn luận:___		
+
+Xử trí được khuyến cáo:		
+	Không đủ để chẩn đoán:		
+		Cần phải đối chiếu kết quả với lâm sàng và hình ảnh học.	
+		Trong trường hợp có nghi ngờ trên lâm sàng và/hoặc hình ảnh học rằng hạch bạch huyết có thể liên quan đến một quá trình nhiễm trùng đặc hiệu hoặc ác tính, cần tiến hành đánh giá thêm. Các biện pháp có thể bao gồm làm lại FNAB dưới hướng dẫn siêu âm, tốt nhất là có đánh giá nhanh tại chỗ (ROSE) nhằm lấy thêm bệnh phẩm cho xét nghiệm bổ trợ (nhuộm đặc biệt, xét nghiệm vi sinh, đo dòng chảy tế bào, hoặc làm cell block để hóa mô miễn dịch hoặc NGS), hoặc sinh thiết lõi (CNB) để phân tích mô bệnh học.	
+		Trong trường hợp lâm sàng, hình ảnh học và các xét nghiệm cận lâm sàng gợi ý bệnh lành tính, có thể không cần can thiệp thêm ngoài việc theo dõi lâm sàng phù hợp.	
+	Lành tính:		
+		Có thể khuyến cáo phương án xử trí bảo tồn khi kết quả báo cáo tế bào học phù hợp với thông tin lâm sàng, huyết thanh học và các phát hiện trên hình ảnh học. Việc theo dõi định kỳ bằng cách kết hợp thăm khám lâm sàng, xét nghiệm cận lâm sàng và các phương tiện chẩn đoán hình ảnh có thể được áp dụng. Nên chỉ định FNAB lặp lại khi có bất kỳ thay đổi nào về biểu hiện lâm sàng hoặc hình ảnh học.	
+		Có thể khuyến cáo làm lại FNAB kèm theo đo dòng chảy tế bào hoặc các xét nghiệm bổ trợ phù hợp khác, hoặc lấy mô bằng sinh thiết lõi (CNB) hay sinh thiết cắt bỏ, khi các dữ liệu lâm sàng, huyết thanh học hoặc các phát hiện trên hình ảnh học không phù hợp (không tương hợp) với kết quả hiện tại.	
+	Không điển hình:		
+		Cần phải đối chiếu kết quả với lâm sàng và hình ảnh học.	
+		Nếu các đặc điểm lâm sàng và/hoặc hình ảnh học đáng lo ngại, nên cân nhắc làm lại FNAB dưới hướng dẫn siêu âm, và lý tưởng là có đánh giá nhanh tại chỗ (ROSE) nhằm lấy thêm bệnh phẩm cho các xét nghiệm bổ trợ phù hợp ± sinh thiết lõi (CNB).	
+		Nếu đặc điểm lâm sàng và hình ảnh học là lành tính/mức độ nghi ngờ thấp, thì việc tái khám lâm sàng và đánh giá lại bằng hình ảnh học, kèm theo FNAB lặp lại khi cần thiết là phù hợp.	
+		Việc xử trí tiếp theo sẽ phụ thuộc vào chẩn đoán lâm sàng, vị trí của tổn thương và tình trạng của người bệnh.	
+	Nghi ngờ ác tính:		
+		Cần phải đối chiếu kết quả với lâm sàng và hình ảnh học.	
+		Đối với các khối u di căn, sinh thiết lõi (CNB) hoặc làm lại FNAB kèm làm cell block và hóa mô miễn dịch là những lựa chọn phù hợp nhất, tùy thuộc vào thực hành tại cơ sở và khả năng tiếp cận hạch bạch huyết.	
+		Khi nghi ngờ lymphoma, có thể cân nhắc sinh thiết lõi (CNB) kèm đo dòng chảy tế bào ± hóa mô miễn dịch/NGS tùy phân nhóm và khả năng tiếp cận hạch, nhưng sinh thiết phẫu thuật vẫn là lựa chọn tốt nhất, nhất là đối với các thể lymphoma có nhiều thành phần viêm (vd. Hodgkin lymphoma, nodal T follicular helper cell lymphoma, angioimmunoblastic type,...)	
+	Ác tính:		
+		Các xét nghiệm bổ trợ như đo dòng chảy tế bào, hóa mô miễn dịch và các xét nghiệm phân tử đóng vai trò then chốt trong việc đạt được chẩn đoán ác tính cụ thể, cũng như trong phân loại và phân nhóm (subtype) khối u, và nên được áp dụng nếu khả thi.	
+		Trong trường hợp u di căn, việc áp dụng các bộ marker hóa mô miễn dịch được định hướng bởi thông tin lâm sàng và đặc điểm hình thái tế bào cho phép xác định vị trí khởi phát của khối u trong đa số trường hợp, nếu lâm sàng có chỉ định.	
+		
+Ghi chú	
+	Cần có sự tương quan với các phát hiện lâm sàng và hình ảnh.		
+	Bệnh phẫm có thể chưa phản ánh toàn bộ tổn thương được thấy trên hình ảnh và cần tiến hành thêm các xét nghiệm chẩn đoán khác.		
+
+Báo cáo bổ sung:	

@@ -1,0 +1,59 @@
+The Paris System for Reporting Urinary Cytology, 2022		
+Thông tin lâm sàng & hình ảnh học:		
+Loại bệnh phẩm:	
+	Nước tiểu tự nhiên (ml): 
+	Nước tiểu lấy qua can thiệp bằng dụng cụ (ml): 
+	Mẫu dịch súc rửa (ml): 
+	Khác: 
+	
+Kết luận chẩn đoán:		
+	Vị trí:	
+	Phân nhóm:
+		KHÔNG ĐỦ ĐỂ CHẨN ĐOÁN	(ROHM: 0-16%), lý do: 
+		ÂM TÍNH VỚI CARCINOMA ĐƯỜNG NIỆU ĐỘ CAO (NEGATIVE FOR HGUC)	(ROHM: 8-24%)
+		ÂM TÍNH VỚI CARCINOMA ĐƯỜNG NIỆU ĐỘ CAO (NEGATIVE FOR HGUC)	(ROHM: 8-24%)
+			TÂN SINH ĐƯỜNG NIỆU ĐỘ THẤP (LGUN)
+		TẾ BÀO BIỂU MÔ NIỆU KHÔNG ĐIỂN HÌNH (ATYPICAL UROTHELIAL CELLS)	(ROHM: 24-53%)
+		NGHI NGỜ CARCINOMA ĐƯỜNG NIỆU ĐỘ CAO (SUSPICIOUS FOR HGUC)	(ROHM: 59-94%)
+		DƯƠNG TÍNH VỚI CARCINOMA ĐƯỜNG NIỆU ĐỘ CAO (POSITIVE FOR HGUC)	(ROHM: 76-100%)
+	Chẩn đoán:	
+Mẫu bệnh phẩm nhận được:		
+Đặc điểm vi thể:___		
+Bàn luận:___		
+
+Xử trí được khuyến cáo		
+	Mẫu không đủ để chẩn đoán:		
+		Việc diễn giải kết quả bị hạn chế do mật độ tế bào biểu mô niệu thấp / bị che lấp bởi viêm / máu / vi khuẩn… Khuyến cáo đối chiếu với lâm sàng và cân nhắc lấy lại mẫu nếu có chỉ định lâm sàng.	
+		Mẫu bệnh phẩm chỉ ghi nhận rất ít tế bào biểu mô niệu lành tính / tế bào viêm / các tế bào khác trong mẫu nước tiểu tự nhiên có thể tích thấp (<30 mL). Khuyến cáo đối chiếu với lâm sàng và cân nhắc lấy mẫu lại nếu có chỉ định lâm sàng.	
+		The specimen is acellular or consists of only lubricant/blood/bacteria, etc. without the presence of urothelial cells. Consideration for repeat sampling is recommended.	
+		Mẫu bệnh phẩm không có tế bào hoặc chỉ gồm chất bôi trơn / máu / vi khuẩn… và không ghi nhận tế bào biểu mô niệu. Khuyến cáo lấy mẫu lại.	
+	Âm tính với Carcinoma đường niệu độ cao:		
+		Theo dõi bệnh nhân có nguy cơ trung bình nên bao gồm cả nội soi bàng quang và xét nghiệm tế bào học, thực hiện mỗi 3–6 tháng trong 2 năm đầu, sau đó mỗi 6–12 tháng trong 2 năm tiếp theo, và sau đó hàng năm.	
+		Bệnh nhân nguy cơ cao nếu có kết quả nội soi bàng quang lần đầu âm tính nên được tiếp tục theo dõi bằng nội soi bàng quang và xét nghiệm tế bào học mỗi 3–4 tháng trong 2 năm đầu, sau đó mỗi 6 tháng trong 2 năm tiếp theo, và sau đó hàng năm.	
+	Tế bào biểu mô niệu không điển hình:		
+		Những trường hợp có tiểu máu hoặc các triệu chứng kích thích tiểu tiện kéo dài vẫn cần được đánh giá đầy đủ với chẩn đoán hình ảnh đường tiết niệu trên và nội soi bàng quang.	
+		Ở bệnh nhân có các yếu tố nguy cơ đã biết của carcinoma đường niệu, kết quả tế bào học không điển hình cần đặt ra việc cân nhắc thực hiện thêm các xét nghiệm để loại trừ ác tính.	
+		Ở bệnh nhân có tiền sử carcinoma đường niệu, mức độ thăm dò chẩn đoán phụ thuộc vào mức độ nghi ngờ lâm sàng bệnh tái phát. Có thể cân nhắc đánh giá đường tiết niệu trên và niệu đạo nếu chưa được thực hiện gần đây.	
+		Giá trị của sinh thiết bàng quang ngẫu nhiên tại vùng biểu mô niệu có hình thái “bình thường” vẫn còn gây tranh cãi, tuy nhiên có thể giúp phát hiện được Carcinoma tại chỗ không được nghi ngờ trước đó.	
+	Nghi ngờ Carcinoma đường niệu độ cao / Dương tính với Carcinoma đường niệu độ cao:		
+		Khi có kết quả tế bào học “nghi ngờ” hoặc “dương tính” với Carcinoma đường niệu độ cao trong bối cảnh Carcinoma bàng quang không xâm nhập độ thấp (LGUC), cần đặc biệt cân nhắc thực hiện các thăm dò bổ sung để tìm các tổn thương độ cao khác hoặc Carcinoma tại chỗ (Cis). Việc đánh giá nên sử dụng các phương pháp hỗ trợ bên cạnh nội soi bàng quang thường quy (nội soi huỳnh quang, nội soi ánh sáng dải hẹp, sinh thiết bàng quang định hướng hoặc ngẫu nhiên), đồng thời đánh giá niệu đạo tuyến tiền liệt và đường tiết niệu trên.	
+		Đánh giá đường tiết niệu trên bằng chẩn đoán hình ảnh cắt lớp vi tính đa pha có tiêm thuốc cản quang (CT urography) hiện được xem là phương thức chẩn đoán hình ảnh tiêu chuẩn. Ở những trường hợp có chống chỉ định sử dụng thuốc cản quang, các phương án thay thế có thể bao gồm chụp cộng hưởng từ niệu đồ (MRU) và siêu âm thận kết hợp với chụp bể thận–niệu quản ngược dòng.	
+		Mọi bất thường của đường tiết niệu trên cần được đánh giá thêm bằng quan sát trực tiếp qua nội soi (nội soi niệu quản), kèm sinh thiết các vùng nghi ngờ nếu có thể thực hiện.	
+		Nội soi bàng quang–niệu đạo vẫn là phương pháp chủ đạo trong đánh giá đường tiết niệu dưới. Sinh thiết và cắt thông qua niệu đạo các bất thường của niêm mạc nếu có là chỉ định cần thực hiện.	
+		Ở những trường hợp có kết quả chẩn đoán hình ảnh đường tiết niệu trên và nội soi bàng quang âm tính, việc lấy mẫu tế bào học chọn lọc từ cả hai đường tiết niệu trên có thể giúp khu trú thêm các tổn thương như ung thư biểu mô tại chỗ (CIS), vốn có thể khó quan sát trên các phương tiện chẩn đoán hình ảnh.	
+		Các kỹ thuật tăng cường quan sát trực tiếp qua nội soi, như nội soi bàng quang huỳnh quang (“ánh sáng xanh”) với hexaminolevulinate hoặc nội soi ánh sáng dải hẹp, đã chứng minh khả năng phát hiện các tổn thương kín đáo/nhỏ tốt hơn so với nội soi bàng quang ánh sáng trắng thông thường.	
+	Tân sinh đường niệu độ thấp:		
+		Khả năng chẩn đoán các tân sinh biểu mô niệu độ thấp dựa trên tế bào học có thể gặp nhiều khó khăn.	
+		Sinh thiết và cắt thông qua niệu đạo giúp xác lập chẩn đoán mô bệnh học và đồng thời mang tính điều trị đối với đa số các khối u độ thấp đơn độc.	
+	Các u không phải biểu mô niệu:		
+		Chẩn đoán mô bệnh học được xác lập bằng cắt thông qua niệu đạo. Khi phù hợp, vẫn khuyến cáo cắt bỏ hoàn toàn tất cả các khối u quan sát được nhằm có được chẩn đoán mô bệnh học chính thức, hoặc để phân biệt giữa mô học thuần túy và mô học hỗn hợp.	
+		
+Ghi chú		
+	Đánh giá bị hạn chế do số lượng tế bào ít.		
+	Cần đối chiếu với các dữ liệu lâm sàng và hình ảnh học.		
+	Bệnh phẩm có thể không đại diện cho tổn thương được ghi nhận trên chẩn đoán hình ảnh và khuyến cáo tiếp tục thăm dò chẩn đoán thêm.		
+	Không khuyến cáo thực hiện tế bào học nước tiểu hoặc các dấu ấn sinh học niệu khác ở bệnh nhân có tiền sử ung thư nguy cơ thấp và nội soi bàng quang bình thường.		
+			
+	(AUA risk stratification for non-muscle invasive bladder cancer: https://pubmed.ncbi.nlm.nih.gov/27317986/)		
+
+Báo cáo bổ sung:___		

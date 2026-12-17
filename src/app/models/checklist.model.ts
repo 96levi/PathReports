@@ -5,8 +5,10 @@ export interface ChecklistNode {
   id: string;
   /** Structural path key (ancestor labels + sibling index) for resilient preset matching */
   pathKey: string;
-  /** Display label (with any trailing ':' or ':___' stripped when hasInput is true) */
+  /** Display label (with any trailing ':' / ':___' and '# note' stripped) */
   label: string;
+  /** Optional inline reference note parsed from text after '#' (shown on hover via (i), omitted from report output) */
+  note: string;
   /** Normalized leading space count (tabs normalized to 8 spaces) */
   indent: number;
   /** Exact normalized leading spaces string (tabs normalized to 8 spaces) */
@@ -36,6 +38,12 @@ export interface SavedPreset {
   templateKey: string;
   updatedAt: number;
   entries: Record<string, PresetNodeState>;
+}
+
+export interface NoteSegment {
+  type: 'text' | 'link';
+  text: string;
+  href?: string;
 }
 
 export interface OutputLine {

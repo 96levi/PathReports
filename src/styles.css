@@ -91,8 +91,9 @@ code {
   }
 
   .output-lines {
-    font-size: 11pt !important;
-    line-height: 1.55 !important;
+    font-family: 'Times New Roman', Times, serif !important;
+    font-size: 12pt !important;
+    line-height: 1.5 !important;
     color: #000000 !important;
   }
 

@@ -3,6 +3,7 @@ import { TEMPLATE_CATALOG, TemplateCatalogItem } from '../data/template-catalog'
 import {
   ChecklistInputType,
   ChecklistNode,
+  NoteSegment,
   OutputLine,
   PresetNodeState,
   SavedPreset,
@@ -72,6 +73,80 @@ export function escapeHtml(text: string): string {
 }
 
 /**
+ * Splits an inline '# note' from the end of a trimmed line while ignoring '#' inside http(s) URLs.
+ */
+export function splitInlineNote(trimmed: string): { text: string; note: string } {
+  const urlRanges: Array<[number, number]> = [];
+  for (const match of trimmed.matchAll(/https?:\/\/\S+/gi)) {
+    if (match.index !== undefined) {
+      urlRanges.push([match.index, match.index + match[0].length]);
+    }
+  }
+
+  for (let i = 0; i < trimmed.length; i++) {
+    if (trimmed[i] !== '#') {
+      continue;
+    }
+    const insideUrl = urlRanges.some(([start, end]) => i >= start && i < end);
+    if (insideUrl) {
+      continue;
+    }
+    const before = trimmed.slice(0, i).trimEnd();
+    const note = trimmed.slice(i + 1).trim();
+    if (before && note) {
+      return { text: before, note };
+    }
+  }
+
+  return { text: trimmed, note: '' };
+}
+
+/**
+ * Splits a note string into plain text and clickable http(s) link segments.
+ */
+export function parseNoteSegments(note: string): NoteSegment[] {
+  if (!note) {
+    return [];
+  }
+
+  const segments: NoteSegment[] = [];
+  const urlPattern = /https?:\/\/[^\s<>]+/gi;
+  let lastIndex = 0;
+
+  for (const match of note.matchAll(urlPattern)) {
+    const start = match.index ?? 0;
+    if (start > lastIndex) {
+      segments.push({ type: 'text', text: note.slice(lastIndex, start) });
+    }
+
+    let url = match[0];
+    let trailing = '';
+    while (url.length > 0 && /[.,;:!?)]$/.test(url)) {
+      if (url.endsWith(')') && (url.match(/\(/g)?.length ?? 0) >= (url.match(/\)/g)?.length ?? 0)) {
+        break;
+      }
+      trailing = url.slice(-1) + trailing;
+      url = url.slice(0, -1);
+    }
+
+    if (url) {
+      segments.push({ type: 'link', text: url, href: url });
+    }
+    if (trailing) {
+      segments.push({ type: 'text', text: trailing });
+    }
+
+    lastIndex = start + match[0].length;
+  }
+
+  if (lastIndex < note.length) {
+    segments.push({ type: 'text', text: note.slice(lastIndex) });
+  }
+
+  return segments;
+}
+
+/**
  * Parses a pure-indentation .txt template into a recursive tree of ChecklistNode items.
  *
  * Rules:
@@ -80,6 +155,7 @@ export function escapeHtml(text: string): string {
  * 3. Lines ending with trailing ':___' strip ':___' and attach a multi-line textarea.
  *    Lines ending with trailing ':' strip ':' and attach an inline text input.
  *    Colons inside the middle of a label are ignored.
+ * 4. Inline '# note' text is stripped from the label/output and shown via an interactive (i) tooltip.
  */
 export function parseChecklistText(rawText: string): ChecklistNode[] {
   const lines = rawText.split(/\r?\n/);
@@ -100,14 +176,16 @@ export function parseChecklistText(rawText: string): ChecklistNode[] {
       : '';
     const indent = rawIndent.length;
 
+    const { text: mainText, note } = splitInlineNote(trimmed);
+
     let inputType: ChecklistInputType = 'none';
-    let label = trimmed;
-    if (/:_{3,}$/.test(trimmed)) {
+    let label = mainText;
+    if (/:_{3,}$/.test(mainText)) {
       inputType = 'textarea';
-      label = trimmed.replace(/:_{3,}$/, '').trimEnd();
-    } else if (trimmed.endsWith(':')) {
+      label = mainText.replace(/:_{3,}$/, '').trimEnd();
+    } else if (mainText.endsWith(':')) {
       inputType = 'text';
-      label = trimmed.slice(0, -1).trimEnd();
+      label = mainText.slice(0, -1).trimEnd();
     }
     const hasInput = inputType !== 'none';
 
@@ -120,6 +198,7 @@ export function parseChecklistText(rawText: string): ChecklistNode[] {
       id: `node-${++idCounter}`,
       pathKey: '',
       label,
+      note,
       indent,
       rawIndent,
       depth: parent ? parent.depth + 1 : 0,

@@ -1,6 +1,10 @@
 import { TestBed } from '@angular/core/testing';
 import { App } from './app';
-import { ChecklistService, parseChecklistText } from './services/checklist.service';
+import {
+  ChecklistService,
+  parseChecklistText,
+  parseNoteSegments,
+} from './services/checklist.service';
 
 describe('App & ChecklistService', () => {
   beforeEach(async () => {
@@ -196,6 +200,46 @@ describe('App & ChecklistService', () => {
     // Deleting a preset removes it from storage
     service.deletePreset(clearPreset!.id);
     expect(service.currentTemplatePresets().length).toBe(1);
+  });
+
+  it('should extract # inline notes for (i) tooltips, omit them from output, and parse clickable URLs', () => {
+    const service = TestBed.inject(ChecklistService);
+    service.loadTemplate(
+      [
+        'CAP v5.1.0.0\u00A0# https://www.cap.org/doc.pdf?download=true',
+        'Kích thước u: # Measure greatest dimension (see https://example.com/guide).',
+        'https://tumourclassification.iarc.who.int/chapters/70/5#sec1',
+      ].join('\n'),
+      'notes.txt'
+    );
+
+    const [capNode, sizeNode, urlNode] = service.nodes();
+    expect(capNode.label).toBe('CAP v5.1.0.0');
+    expect(capNode.note).toBe('https://www.cap.org/doc.pdf?download=true');
+    expect(sizeNode.label).toBe('Kích thước u');
+    expect(sizeNode.inputType).toBe('text');
+    expect(sizeNode.note).toBe('Measure greatest dimension (see https://example.com/guide).');
+    expect(urlNode.label).toBe('https://tumourclassification.iarc.who.int/chapters/70/5#sec1');
+    expect(urlNode.note).toBe('');
+
+    const segments = parseNoteSegments(sizeNode.note);
+    expect(segments).toEqual([
+      { type: 'text', text: 'Measure greatest dimension (see ' },
+      { type: 'link', text: 'https://example.com/guide', href: 'https://example.com/guide' },
+      { type: 'text', text: ').' },
+    ]);
+
+    service.toggleNode(capNode.id, true);
+    service.updateNodeValue(sizeNode.id, '3 cm');
+    expect(service.plainTextOutput()).toBe('CAP v5.1.0.0\nKích thước u: 3 cm');
+
+    const fixture = TestBed.createComponent(App);
+    fixture.detectChanges();
+    const compiled = fixture.nativeElement as HTMLElement;
+    const links = compiled.querySelectorAll<HTMLAnchorElement>('a.note-link');
+    expect(links.length).toBe(2);
+    expect(links[0].href).toContain('https://www.cap.org/doc.pdf?download=true');
+    expect(links[0].target).toBe('_blank');
   });
 
   it('should omit inactive branches, auto-check on input, and format rich HTML & plain text output', () => {

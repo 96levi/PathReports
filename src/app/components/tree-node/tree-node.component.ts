@@ -1,6 +1,6 @@
-import { ChangeDetectionStrategy, Component, computed, inject, input } from '@angular/core';
+import { ChangeDetectionStrategy, Component, computed, inject, input, signal } from '@angular/core';
 import { ChecklistNode } from '../../models/checklist.model';
-import { ChecklistService } from '../../services/checklist.service';
+import { ChecklistService, parseNoteSegments } from '../../services/checklist.service';
 
 @Component({
   selector: 'app-tree-node',
@@ -29,6 +29,41 @@ import { ChecklistService } from '../../services/checklist.service';
         >
           {{ node().label }}
         </label>
+
+        @if (node().note) {
+          <span
+            class="note-anchor"
+            [class.is-open]="isNotePinned()"
+            (mouseleave)="isNotePinned.set(false)"
+          >
+            <button
+              type="button"
+              class="note-trigger"
+              [attr.aria-label]="'Note for ' + node().label"
+              [attr.aria-expanded]="isNotePinned()"
+              (click)="toggleNotePin($event)"
+            >
+              i
+            </button>
+            <span class="note-popover-wrap" role="tooltip">
+              <span class="note-popover">
+                @for (seg of noteSegments(); track $index) {
+                  @if (seg.type === 'link') {
+                    <a
+                      class="note-link"
+                      [href]="seg.href"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      (click)="$event.stopPropagation()"
+                    >{{ seg.text }}</a>
+                  } @else {
+                    <span>{{ seg.text }}</span>
+                  }
+                }
+              </span>
+            </span>
+          </span>
+        }
 
         @if (node().inputType === 'text') {
           <input
@@ -92,7 +127,7 @@ import { ChecklistService } from '../../services/checklist.service';
         display: flex;
         align-items: center;
         flex-wrap: wrap;
-        gap: 0.5rem;
+        gap: 0.45rem;
         min-height: 1.9rem;
         padding: 0.15rem 0;
       }
@@ -123,6 +158,79 @@ import { ChecklistService } from '../../services/checklist.service';
         font-weight: 700;
       }
 
+      .note-anchor {
+        position: relative;
+        display: inline-flex;
+        align-items: center;
+        flex-shrink: 0;
+      }
+
+      .note-trigger {
+        width: 1.15rem;
+        height: 1.15rem;
+        padding: 0;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-family: Georgia, serif;
+        font-size: 0.74rem;
+        font-weight: 700;
+        font-style: italic;
+        line-height: 1;
+        color: var(--accent, #2563eb);
+        background: var(--accent-soft, #eff6ff);
+        border: 1px solid var(--accent-border, #93c5fd);
+        border-radius: 50%;
+        cursor: pointer;
+      }
+
+      .note-trigger:hover,
+      .note-trigger:focus-visible {
+        background: var(--accent, #2563eb);
+        color: #ffffff;
+        outline: none;
+      }
+
+      .note-popover-wrap {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        padding-top: 6px;
+        z-index: 30;
+        width: max-content;
+        max-width: min(380px, 78vw);
+      }
+
+      .note-anchor:hover .note-popover-wrap,
+      .note-anchor:focus-within .note-popover-wrap,
+      .note-anchor.is-open .note-popover-wrap {
+        display: block;
+      }
+
+      .note-popover {
+        display: block;
+        padding: 0.55rem 0.75rem;
+        font-size: 0.82rem;
+        font-weight: 400;
+        line-height: 1.45;
+        color: #f8fafc;
+        background: #0f172a;
+        border-radius: 8px;
+        box-shadow: 0 8px 22px rgba(15, 23, 42, 0.24);
+        overflow-wrap: anywhere;
+        word-break: break-word;
+      }
+
+      .note-link {
+        color: #93c5fd;
+        text-decoration: underline;
+      }
+
+      .note-link:hover {
+        color: #dbeafe;
+      }
+
       .inline-input {
         flex: 1 1 180px;
         min-width: 140px;
@@ -134,7 +242,6 @@ import { ChecklistService } from '../../services/checklist.service';
         background: var(--surface-input, #f8fafc);
         border: 1px solid var(--border-input, #cbd5e1);
         border-radius: 6px;
-        transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
       }
 
       .inline-input:focus,
@@ -159,7 +266,6 @@ import { ChecklistService } from '../../services/checklist.service';
         border-radius: 6px;
         resize: vertical;
         min-height: 4.5rem;
-        transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
       }
 
       .branch-badge {
@@ -197,6 +303,13 @@ export class TreeNodeComponent {
 
   readonly checkboxId = computed(() => `chk-${this.node().id}`);
   readonly hasChildren = computed(() => this.node().children.length > 0);
+  readonly noteSegments = computed(() => parseNoteSegments(this.node().note));
+  protected readonly isNotePinned = signal(false);
+
+  toggleNotePin(event: Event): void {
+    event.stopPropagation();
+    this.isNotePinned.update((v) => !v);
+  }
 
   onToggle(event: Event): void {
     const target = event.target as HTMLInputElement;

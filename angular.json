@@ -22,6 +22,11 @@
               {
                 "glob": "**/*",
                 "input": "public"
+              },
+              {
+                "glob": "**/*.txt",
+                "input": "src/template",
+                "output": "template"
               }
             ],
             "styles": [
@@ -79,6 +84,11 @@
               {
                 "glob": "**/*",
                 "input": "public"
+              },
+              {
+                "glob": "**/*.txt",
+                "input": "src/template",
+                "output": "template"
               }
             ],
             "styles": [

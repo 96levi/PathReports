@@ -1,11 +1,13 @@
 import { ChangeDetectionStrategy, Component, inject, signal } from '@angular/core';
+import { TemplateMenuComponent } from './components/template-menu/template-menu.component';
 import { TreeNodeComponent } from './components/tree-node/tree-node.component';
+import { TemplateCatalogItem } from './data/template-catalog';
 import { ChecklistService } from './services/checklist.service';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [TreeNodeComponent],
+  imports: [TreeNodeComponent, TemplateMenuComponent],
   templateUrl: './app.html',
   styleUrl: './app.css',
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -14,6 +16,7 @@ export class App {
   protected readonly checklist = inject(ChecklistService);
 
   protected readonly isPrintPreview = signal(false);
+  protected readonly isMenuOpen = signal(true);
   protected readonly isEditorOpen = signal(false);
   protected readonly editorDraft = signal(this.checklist.rawTemplate());
   protected readonly copyStatus = signal<'idle' | 'copied' | 'error'>('idle');
@@ -24,6 +27,22 @@ export class App {
 
   protected togglePrintPreview(): void {
     this.isPrintPreview.update((v) => !v);
+  }
+
+  protected toggleMenu(): void {
+    this.isMenuOpen.update((v) => !v);
+  }
+
+  protected async onSelectCatalogTemplate(item: TemplateCatalogItem): Promise<void> {
+    this.fileError.set(null);
+    try {
+      await this.checklist.loadCatalogTemplate(item);
+      this.editorDraft.set(this.checklist.rawTemplate());
+      this.isMenuOpen.set(false);
+      this.isPrintPreview.set(false);
+    } catch {
+      this.fileError.set(`Could not load template "${item.name}" (${item.fileName}).`);
+    }
   }
 
   protected toggleEditor(): void {

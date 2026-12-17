@@ -118,6 +118,24 @@ describe('App & ChecklistService', () => {
     );
   });
 
+  it('should render the template menu and load a catalog template via lazy module import', async () => {
+    const fixture = TestBed.createComponent(App);
+    fixture.detectChanges();
+    const compiled = fixture.nativeElement as HTMLElement;
+    const cards = compiled.querySelectorAll('.template-card');
+    expect(cards.length).toBeGreaterThanOrEqual(11);
+    expect(compiled.textContent).toContain('Cytology');
+    expect(compiled.textContent).toContain('Histology');
+    expect(compiled.textContent).toContain('Appendix');
+
+    const service = TestBed.inject(ChecklistService);
+    const lymphNode = service.catalogTemplates.find((t) => t.id === 'cytology/who-lymph-node');
+    expect(lymphNode).toBeDefined();
+    await service.loadCatalogTemplate(lymphNode!);
+    expect(service.activeTemplateId()).toBe('cytology/who-lymph-node');
+    expect(service.nodes().length).toBeGreaterThan(0);
+  });
+
   it('should omit inactive branches, auto-check on input, and format rich HTML & plain text output', () => {
     const service = TestBed.inject(ChecklistService);
     service.loadTemplate(

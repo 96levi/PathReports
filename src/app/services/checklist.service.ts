@@ -1,4 +1,5 @@
 import { Injectable, computed, signal } from '@angular/core';
+import { TEMPLATE_CATALOG, TemplateCatalogItem } from '../data/template-catalog';
 import { ChecklistInputType, ChecklistNode, OutputLine } from '../models/checklist.model';
 
 export const DEFAULT_TEMPLATE_NAME = 'sample-pathology-report.txt';
@@ -126,6 +127,10 @@ export function parseChecklistText(rawText: string): ChecklistNode[] {
   providedIn: 'root',
 })
 export class ChecklistService {
+  readonly catalogTemplates: readonly TemplateCatalogItem[] = TEMPLATE_CATALOG;
+  readonly activeTemplateId = signal<string | null>(null);
+  readonly isLoadingTemplate = signal<boolean>(false);
+
   readonly rawTemplate = signal<string>(DEFAULT_SAMPLE_TEMPLATE);
   readonly templateName = signal<string>(DEFAULT_TEMPLATE_NAME);
   readonly nodes = signal<ChecklistNode[]>(parseChecklistText(DEFAULT_SAMPLE_TEMPLATE));
@@ -163,16 +168,27 @@ export class ChecklistService {
     return `<div>${htmlLines.join('')}</div>`;
   });
 
-  loadTemplate(rawText: string, fileName?: string): void {
+  loadTemplate(rawText: string, fileName?: string, templateId: string | null = null): void {
     this.rawTemplate.set(rawText);
     if (fileName !== undefined) {
       this.templateName.set(fileName);
     }
+    this.activeTemplateId.set(templateId);
     this.nodes.set(parseChecklistText(rawText));
   }
 
+  async loadCatalogTemplate(item: TemplateCatalogItem): Promise<void> {
+    this.isLoadingTemplate.set(true);
+    try {
+      const text = await item.load();
+      this.loadTemplate(text, `${item.category} / ${item.name}`, item.id);
+    } finally {
+      this.isLoadingTemplate.set(false);
+    }
+  }
+
   loadSampleTemplate(): void {
-    this.loadTemplate(DEFAULT_SAMPLE_TEMPLATE, DEFAULT_TEMPLATE_NAME);
+    this.loadTemplate(DEFAULT_SAMPLE_TEMPLATE, DEFAULT_TEMPLATE_NAME, null);
   }
 
   toggleNode(id: string, checked: boolean): void {

@@ -16,6 +16,17 @@
 
     <div class="toolbar">
       @if (!isPrintPreview()) {
+        <button
+          type="button"
+          class="btn"
+          [class.btn-primary]="isMenuOpen()"
+          [class.btn-secondary]="!isMenuOpen()"
+          [attr.aria-expanded]="isMenuOpen()"
+          (click)="toggleMenu()"
+        >
+          Templates {{ isMenuOpen() ? '▴' : '▾' }}
+        </button>
+
         <label class="btn btn-secondary" for="template-file-input">
           Upload .txt
         </label>
@@ -67,6 +78,16 @@
   }
 
   @if (!isPrintPreview()) {
+    @if (isMenuOpen()) {
+      <app-template-menu
+        [templates]="checklist.catalogTemplates"
+        [activeId]="checklist.activeTemplateId()"
+        [loading]="checklist.isLoadingTemplate()"
+        (selectTemplate)="onSelectCatalogTemplate($event)"
+        (closeMenu)="isMenuOpen.set(false)"
+      />
+    }
+
     @if (isEditorOpen()) {
       <section class="editor-panel no-print" aria-label="Raw template editor">
         <div class="section-header">

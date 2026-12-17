@@ -1,6 +1,6 @@
 import { ChangeDetectionStrategy, Component, computed, inject, input } from '@angular/core';
 import { ChecklistNode } from '../../models/checklist.model';
-import { ChecklistService, isAllUppercase } from '../../services/checklist.service';
+import { ChecklistService } from '../../services/checklist.service';
 
 @Component({
   selector: 'app-tree-node',
@@ -25,12 +25,12 @@ import { ChecklistService, isAllUppercase } from '../../services/checklist.servi
         <label
           class="node-label"
           [for]="checkboxId()"
-          [class.is-uppercase]="isLabelUppercase()"
+          [class.is-bold]="node().indent === 0"
         >
           {{ node().label }}
         </label>
 
-        @if (node().hasInput) {
+        @if (node().inputType === 'text') {
           <input
             type="text"
             class="inline-input"
@@ -47,6 +47,17 @@ import { ChecklistService, isAllUppercase } from '../../services/checklist.servi
           </span>
         }
       </div>
+
+      @if (node().inputType === 'textarea') {
+        <textarea
+          class="inline-textarea"
+          rows="3"
+          [value]="node().value"
+          [attr.aria-label]="node().label"
+          placeholder="Enter details..."
+          (input)="onValueInput($event)"
+        ></textarea>
+      }
 
       @if (node().checked && hasChildren()) {
         <div class="node-children" role="group" [attr.aria-label]="node().label">
@@ -108,9 +119,8 @@ import { ChecklistService, isAllUppercase } from '../../services/checklist.servi
         font-size: 0.96rem;
       }
 
-      .node-label.is-uppercase {
+      .node-label.is-bold {
         font-weight: 700;
-        letter-spacing: 0.015em;
       }
 
       .inline-input {
@@ -127,11 +137,29 @@ import { ChecklistService, isAllUppercase } from '../../services/checklist.servi
         transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
       }
 
-      .inline-input:focus {
+      .inline-input:focus,
+      .inline-textarea:focus {
         outline: none;
         background: #ffffff;
         border-color: var(--accent, #2563eb);
         box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+      }
+
+      .inline-textarea {
+        display: block;
+        width: calc(100% - 1.55rem);
+        margin: 0.25rem 0 0.3rem 1.55rem;
+        padding: 0.45rem 0.65rem;
+        font-family: inherit;
+        font-size: 0.9rem;
+        line-height: 1.45;
+        color: var(--text-primary, #0f172a);
+        background: var(--surface-input, #f8fafc);
+        border: 1px solid var(--border-input, #cbd5e1);
+        border-radius: 6px;
+        resize: vertical;
+        min-height: 4.5rem;
+        transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
       }
 
       .branch-badge {
@@ -169,7 +197,6 @@ export class TreeNodeComponent {
 
   readonly checkboxId = computed(() => `chk-${this.node().id}`);
   readonly hasChildren = computed(() => this.node().children.length > 0);
-  readonly isLabelUppercase = computed(() => isAllUppercase(this.node().label));
 
   onToggle(event: Event): void {
     const target = event.target as HTMLInputElement;
@@ -177,7 +204,7 @@ export class TreeNodeComponent {
   }
 
   onValueInput(event: Event): void {
-    const target = event.target as HTMLInputElement;
+    const target = event.target as HTMLInputElement | HTMLTextAreaElement;
     this.checklistService.updateNodeValue(this.node().id, target.value);
   }
 }

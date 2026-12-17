@@ -15,12 +15,14 @@
 2. **Hierarchy & Nesting:** Leading spaces (tabs normalized to 8 spaces) define parent-child relationships at unlimited depth:
    - **Parent Node (`children.length > 0`):** Any line with more-indented lines directly beneath it. Rendered as a checkbox that expands its nested children when checked.
    - **Leaf Node (`children.length === 0`):** Any line with no indented lines beneath it. Rendered as a checkbox answer.
-3. **Inline Text Input (`:`):** Any line ending with a trailing colon (`:`) strips the trailing `:` from its label and attaches an inline `<input type="text">` next to its checkbox (auto-checking the box when typed). Colons inside the middle of a label are ignored.
+3. **Inline Text Input (`:` and `:___`):**
+   - Any line ending with a trailing `:___` (colon followed by 3+ underscores) strips the trailing `:___` from its label and attaches a larger multi-line `<textarea>` (auto-checking the box when typed).
+   - Any other line ending with a trailing colon (`:`) strips the trailing `:` from its label and attaches an inline `<input type="text">` next to its checkbox (auto-checking the box when typed). Colons inside the middle of a label are ignored.
 
 ## Interactive, Print & Rich Text Output Rules
 - **Branch Visibility:** Child nodes stay hidden until every ancestor checkbox above them is checked.
 - **Blank Removal:** Print view (`@media print` / `Preview Clean Print`) and live output omit all unchecked items and inactive branches.
 - **Rich Text Output & Clipboard Copy:**
   - Live preview box below the form renders active items with exact `rawIndent` spacing and proportional `margin-left`.
-  - Any active line whose resulting text has letters and **all letters are UPPERCASE** (Unicode-aware `/\p{L}/u` for Vietnamese support) is wrapped in `<strong>`.
+  - Any active top-level line (`indent === 0`) is wrapped in `<strong>`; for top-level lines ending with `:`, only the label and `:` are wrapped in `<strong>` while the text entered after `:` stays regular weight.
   - **Copy Result** button writes both `text/html` (with `<strong>` and `&nbsp;` indentation) and `text/plain` (with exact leading spaces) to the clipboard.

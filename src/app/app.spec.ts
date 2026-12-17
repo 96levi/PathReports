@@ -1,10 +1,6 @@
 import { TestBed } from '@angular/core/testing';
 import { App } from './app';
-import {
-  ChecklistService,
-  isAllUppercase,
-  parseChecklistText,
-} from './services/checklist.service';
+import { ChecklistService, parseChecklistText } from './services/checklist.service';
 
 describe('App & ChecklistService', () => {
   beforeEach(async () => {
@@ -74,12 +70,52 @@ describe('App & ChecklistService', () => {
     expect(leaf.hasInput).toBeTrue();
   });
 
-  it('should detect Unicode-aware uppercase strings including Vietnamese', () => {
-    expect(isAllUppercase('CHẨN ĐOÁN GIẢI PHẪU BỆNH')).toBeTrue();
-    expect(isAllUppercase('MÔ TẢ ĐẠI THỂ:')).toBeTrue();
-    expect(isAllUppercase('Độ 1: Biệt hóa rõ')).toBeFalse();
-    expect(isAllUppercase('123 - 456')).toBeFalse();
-    expect(isAllUppercase('   ')).toBeFalse();
+  it('should bold only top-level lines (indent === 0) and keep text after trailing colon regular weight', () => {
+    const service = TestBed.inject(ChecklistService);
+    service.loadTemplate(
+      ['Thủ thuật/Phẫu thuật', '        UPPERCASE CHILD', 'Bệnh phẩm:', 'Mã block:'].join('\n'),
+      'bold-test.txt'
+    );
+
+    const [firstRoot, specimenRoot, blockRoot] = service.nodes();
+    service.toggleNode(firstRoot.id, true);
+    service.toggleNode(firstRoot.children[0].id, true);
+    service.updateNodeValue(specimenRoot.id, 'Ruột thừa dài 7 cm');
+    service.toggleNode(blockRoot.id, true);
+
+    const lines = service.activeOutputLines();
+    expect(lines.map((l) => [l.boldText, l.normalText])).toEqual([
+      ['Thủ thuật/Phẫu thuật', ''],
+      ['', 'UPPERCASE CHILD'],
+      ['Bệnh phẩm:', ' Ruột thừa dài 7 cm'],
+      ['Mã block:', ''],
+    ]);
+    expect(service.htmlOutput()).toBe(
+      '<div><div><strong>Thủ thuật/Phẫu thuật</strong></div><div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;UPPERCASE CHILD</div><div><strong>Bệnh phẩm:</strong> Ruột thừa dài 7 cm</div><div><strong>Mã block:</strong></div></div>'
+    );
+  });
+
+  it('should parse trailing :___ as a textarea input and format multi-line output cleanly', () => {
+    const service = TestBed.inject(ChecklistService);
+    service.loadTemplate(['Bàn luận:___', '        Ghi chú thêm:___'].join('\n'), 'textarea.txt');
+
+    const root = service.nodes()[0];
+    const child = root.children[0];
+    expect(root.label).toBe('Bàn luận');
+    expect(root.hasInput).toBeTrue();
+    expect(root.inputType).toBe('textarea');
+    expect(child.label).toBe('Ghi chú thêm');
+    expect(child.inputType).toBe('textarea');
+
+    service.updateNodeValue(root.id, 'Dòng 1\nDòng 2');
+    service.updateNodeValue(child.id, 'Chi tiết A\nChi tiết B');
+
+    expect(service.plainTextOutput()).toBe(
+      'Bàn luận: Dòng 1\nDòng 2\n        Ghi chú thêm: Chi tiết A\n        Chi tiết B'
+    );
+    expect(service.htmlOutput()).toBe(
+      '<div><div><strong>Bàn luận:</strong> Dòng 1<br>Dòng 2</div><div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ghi chú thêm: Chi tiết A<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Chi tiết B</div></div>'
+    );
   });
 
   it('should omit inactive branches, auto-check on input, and format rich HTML & plain text output', () => {

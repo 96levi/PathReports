@@ -73,7 +73,7 @@
           <div>
             <h2>Template Source (.txt)</h2>
             <p class="hint">
-              Indentation defines nesting (tabs = 8 spaces). End a line with <code>:</code> for an inline text input.
+              Indentation defines nesting (tabs = 8 spaces). End a line with <code>:</code> for an inline input or <code>:___</code> for a textarea.
             </p>
           </div>
           <div class="section-actions">
@@ -157,7 +157,7 @@
       } @else {
         <div class="output-lines">
           @for (line of checklist.activeOutputLines(); track line.id) {
-            <div class="output-line" [style.margin-left.px]="line.indent"><span class="raw-indent">{{ line.rawIndent }}</span>@if (line.isUppercase) {<strong>{{ line.text }}</strong>} @else {<span>{{ line.text }}</span>}</div>
+            <div class="output-line" [style.margin-left.px]="line.indent"><span class="raw-indent">{{ line.rawIndent }}</span>@if (line.boldText) {<strong>{{ line.boldText }}</strong>}@if (line.normalText) {<span>{{ line.normalText }}</span>}</div>
           }
         </div>
       }

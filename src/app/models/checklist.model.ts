@@ -1,7 +1,9 @@
+export type ChecklistInputType = 'none' | 'text' | 'textarea';
+
 export interface ChecklistNode {
   /** Unique stable identifier for tracking in @for loops and state updates */
   id: string;
-  /** Display label (with any trailing ':' stripped when hasInput is true) */
+  /** Display label (with any trailing ':' or ':___' stripped when hasInput is true) */
   label: string;
   /** Normalized leading space count (tabs normalized to 8 spaces) */
   indent: number;
@@ -9,11 +11,13 @@ export interface ChecklistNode {
   rawIndent: string;
   /** Nesting depth in the parsed tree (0 for top-level nodes) */
   depth: number;
-  /** True when the source line ended with a trailing ':' */
+  /** True when the source line ended with a trailing ':' or ':___' */
   hasInput: boolean;
+  /** Input control type: 'none', single-line 'text' (':'), or multi-line 'textarea' (':___') */
+  inputType: ChecklistInputType;
   /** Whether this node is currently selected/active */
   checked: boolean;
-  /** Inline text input value (used when hasInput is true) */
+  /** Inline text/textarea input value (used when hasInput is true) */
   value: string;
   /** Nested child nodes directly beneath this node */
   children: ChecklistNode[];
@@ -24,5 +28,6 @@ export interface OutputLine {
   rawIndent: string;
   indent: number;
   text: string;
-  isUppercase: boolean;
+  boldText: string;
+  normalText: string;
 }

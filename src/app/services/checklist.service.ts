@@ -1,5 +1,5 @@
 import { Injectable, computed, signal } from '@angular/core';
-import { ChecklistNode, OutputLine } from '../models/checklist.model';
+import { ChecklistInputType, ChecklistNode, OutputLine } from '../models/checklist.model';
 
 export const DEFAULT_TEMPLATE_NAME = 'sample-pathology-report.txt';
 
@@ -41,17 +41,6 @@ CHẨN ĐOÁN GIẢI PHẪU BỆNH
         Ghi chú bổ sung:`;
 
 /**
- * Checks whether a string contains at least one Unicode letter (\p{L})
- * and all letters in the string are uppercase (supports Vietnamese diacritics).
- */
-export function isAllUppercase(text: string): boolean {
-  if (!/\p{L}/u.test(text)) {
-    return false;
-  }
-  return text === text.toUpperCase();
-}
-
-/**
  * Escapes HTML special characters for safe rich-text clipboard serialization.
  */
 export function escapeHtml(text: string): string {
@@ -69,7 +58,8 @@ export function escapeHtml(text: string): string {
  * Rules:
  * 1. Top-level nodes (indent === 0) start directly as top-level items (no reserved title line).
  * 2. Leading whitespace (tabs normalized to 8 spaces) defines parent-child hierarchy at unlimited depth.
- * 3. Any line ending with a trailing ':' strips the trailing ':' from its label and enables an inline text input.
+ * 3. Lines ending with trailing ':___' strip ':___' and attach a multi-line textarea.
+ *    Lines ending with trailing ':' strip ':' and attach an inline text input.
  *    Colons inside the middle of a label are ignored.
  */
 export function parseChecklistText(rawText: string): ChecklistNode[] {
@@ -91,8 +81,16 @@ export function parseChecklistText(rawText: string): ChecklistNode[] {
       : '';
     const indent = rawIndent.length;
 
-    const hasInput = trimmed.endsWith(':');
-    const label = hasInput ? trimmed.slice(0, -1).trimEnd() : trimmed;
+    let inputType: ChecklistInputType = 'none';
+    let label = trimmed;
+    if (/:_{3,}$/.test(trimmed)) {
+      inputType = 'textarea';
+      label = trimmed.replace(/:_{3,}$/, '').trimEnd();
+    } else if (trimmed.endsWith(':')) {
+      inputType = 'text';
+      label = trimmed.slice(0, -1).trimEnd();
+    }
+    const hasInput = inputType !== 'none';
 
     while (stack.length > 0 && stack[stack.length - 1].indent >= indent) {
       stack.pop();
@@ -106,6 +104,7 @@ export function parseChecklistText(rawText: string): ChecklistNode[] {
       rawIndent,
       depth: parent ? parent.depth + 1 : 0,
       hasInput,
+      inputType,
       checked: false,
       value: '',
       children: [],
@@ -144,7 +143,7 @@ export class ChecklistService {
 
   readonly plainTextOutput = computed<string>(() =>
     this.activeOutputLines()
-      .map((line) => `${line.rawIndent}${line.text}`)
+      .map((line) => `${line.rawIndent}${line.text.replace(/\r?\n/g, `\n${line.rawIndent}`)}`)
       .join('\n')
   );
 
@@ -155,9 +154,11 @@ export class ChecklistService {
     }
     const htmlLines = lines.map((line) => {
       const nbspIndent = '&nbsp;'.repeat(line.rawIndent.length);
-      const safeText = escapeHtml(line.text);
-      const body = line.isUppercase ? `<strong>${safeText}</strong>` : safeText;
-      return `<div>${nbspIndent}${body}</div>`;
+      const boldPart = line.boldText ? `<strong>${escapeHtml(line.boldText)}</strong>` : '';
+      const normalPart = line.normalText
+        ? escapeHtml(line.normalText).replace(/\r?\n/g, `<br>${nbspIndent}`)
+        : '';
+      return `<div>${nbspIndent}${boldPart}${normalPart}</div>`;
     });
     return `<div>${htmlLines.join('')}</div>`;
   });
@@ -244,12 +245,25 @@ export class ChecklistService {
           : `${node.label}:`
         : node.label;
 
+      let boldText = '';
+      let normalText = text;
+      if (node.indent === 0) {
+        if (node.hasInput) {
+          boldText = `${node.label}:`;
+          normalText = trimmedVal ? ` ${trimmedVal}` : '';
+        } else {
+          boldText = text;
+          normalText = '';
+        }
+      }
+
       acc.push({
         id: node.id,
         rawIndent: node.rawIndent,
         indent: node.indent,
         text,
-        isUppercase: isAllUppercase(text),
+        boldText,
+        normalText,
       });
 
       if (node.children.length > 0) {

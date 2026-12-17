@@ -1,14 +1,12 @@
-# Path-Report
-Dự án Path-Report nhằm tạo ra ứng dụng giúp các bác sĩ Giải phẫu bệnh Việt Nam có thể trả kết quả theo tiêu chuẩn của Hiệp hội Giải Phẫu Bệnh học Hoa Kỳ [College of American Pathologists](https://www.cap.org/).
+# PathReports
+Dự án PathReports nhằm tạo ra ứng dụng giúp các bác sĩ Giải phẫu bệnh Việt Nam có thể trả kết quả theo tiêu chuẩn của Hiệp hội Giải Phẫu Bệnh học Hoa Kỳ [College of American Pathologists](https://www.cap.org/), theo hướng dẫn "Phân loại U của tổ chức Y Tế Thế giới [WHO Classification of Tumours](https://tumourclassification.iarc.who.int/welcome/), và các guidelines khác, dành cho cả Mô bệnh học lẫn Tế bào bệnh học.
 
-Path-Report tạo ra với mục đích phi lợi nhuận, hỗ trợ nhân viên y tế trong việc báo cáo kết quả dưới dạng văn bản (text-based) tuân thủ theo yêu cầu về [Bản quyền của Hiệp hội Giải Phẫu Bệnh học Hoa Kỳ](https://www.cap.org/protocols-and-guidelines/cancer-reporting-tools/cancer-protocol-templates). Path-Report không lưu trữ dữ liệu, người dùng tự lưu trữ dữ liệu bằng các công cụ lưu trữ của bệnh viện hoặc cá nhân.
-
-Ngoài ra, Path-Report cũng sẽ hỗ trợ chuẩn hóa các báo cáo tế bào học theo các nguồn chính thống như WHO, hệ thống Bethesda, Yokohama, Milan,...
+PathReports tạo ra với mục đích phi lợi nhuận, hỗ trợ nhân viên y tế ngành Giải phẫu bệnh trong việc báo cáo kết quả dưới dạng văn bản (text-based). PathReports không lưu trữ dữ liệu, người dùng tự lưu trữ dữ liệu bằng các công cụ lưu trữ của bệnh viện hoặc cá nhân.
 
 Dự án đang được xây dựng và cần được duy trì, cập nhật theo các khuyến cáo mới nhất, biên dịch sang tiếng Việt,... Do đó rất cần sự hỗ trợ từ mọi người.
 Nếu muốn hỗ trợ dự án, xin liên hệ Bs. Lê Vĩ qua email [levi96.res@gmail.com](mailto:levi96.res@gmail.com). Xin trân trọng cám ơn!
 
-Path-Report đang được chạy thử nghiệm tại đường dẫn [https://levi.raisinghopevn.com/tools/report/](https://levi.raisinghopevn.com/tools/report/).
+PathReports đang được chạy thử nghiệm tại đường dẫn [https://levi.raisinghopevn.com/tools/report/](https://levi.raisinghopevn.com/tools/report/).
 
 # PathReports
 

@@ -3,6 +3,8 @@ export type ChecklistInputType = 'none' | 'text' | 'textarea';
 export interface ChecklistNode {
   /** Unique stable identifier for tracking in @for loops and state updates */
   id: string;
+  /** Structural path key (ancestor labels + sibling index) for resilient preset matching */
+  pathKey: string;
   /** Display label (with any trailing ':' or ':___' stripped when hasInput is true) */
   label: string;
   /** Normalized leading space count (tabs normalized to 8 spaces) */
@@ -21,6 +23,19 @@ export interface ChecklistNode {
   value: string;
   /** Nested child nodes directly beneath this node */
   children: ChecklistNode[];
+}
+
+export interface PresetNodeState {
+  checked: boolean;
+  value: string;
+}
+
+export interface SavedPreset {
+  id: string;
+  name: string;
+  templateKey: string;
+  updatedAt: number;
+  entries: Record<string, PresetNodeState>;
 }
 
 export interface OutputLine {

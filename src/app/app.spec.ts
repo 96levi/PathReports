@@ -4,6 +4,7 @@ import { ChecklistService, parseChecklistText } from './services/checklist.servi
 
 describe('App & ChecklistService', () => {
   beforeEach(async () => {
+    localStorage.clear();
     await TestBed.configureTestingModule({
       imports: [App],
     }).compileComponents();
@@ -134,6 +135,67 @@ describe('App & ChecklistService', () => {
     await service.loadCatalogTemplate(lymphNode!);
     expect(service.activeTemplateId()).toBe('cytology/who-lymph-node');
     expect(service.nodes().length).toBeGreaterThan(0);
+  });
+
+  it('should persist template edits in localStorage and restore defaults cleanly', async () => {
+    const service = TestBed.inject(ChecklistService);
+    const appendix = service.catalogTemplates.find((t) => t.id === 'histology/appendix')!;
+    await service.loadCatalogTemplate(appendix);
+    const originalText = service.rawTemplate();
+
+    service.saveTemplateEdit('CUSTOM HEADER\n        Custom item:');
+    expect(service.hasTemplateOverride()).toBeTrue();
+    expect(service.nodes()[0].label).toBe('CUSTOM HEADER');
+
+    // Switching away and back loads the saved localStorage edit
+    const thyroid = service.catalogTemplates.find((t) => t.id === 'cytology/bethesda-thyroid')!;
+    await service.loadCatalogTemplate(thyroid);
+    await service.loadCatalogTemplate(appendix);
+    expect(service.rawTemplate()).toBe('CUSTOM HEADER\n        Custom item:');
+    expect(service.hasTemplateOverride()).toBeTrue();
+
+    // Restoring default clears the override and reloads built-in content
+    await service.restoreDefaultTemplate();
+    expect(service.hasTemplateOverride()).toBeFalse();
+    expect(service.rawTemplate()).toBe(originalText);
+  });
+
+  it('should save, isolate per template, apply, update, and delete named prefilled presets', () => {
+    const service = TestBed.inject(ChecklistService);
+    service.loadTemplate(
+      ['MÔ TẢ ĐẠI THỂ', '        Kích thước u:', '        Ranh giới rõ'].join('\n'),
+      'case-a.txt'
+    );
+
+    const rootA = service.nodes()[0];
+    service.toggleNode(rootA.id, true);
+    service.updateNodeValue(rootA.children[0].id, '1.5 cm');
+    const benignPreset = service.savePreset('Benign Small');
+    expect(benignPreset).not.toBeNull();
+
+    service.resetSelections();
+    service.toggleNode(rootA.id, true);
+    service.toggleNode(rootA.children[1].id, true);
+    const clearPreset = service.savePreset('Clear Margin');
+    expect(clearPreset).not.toBeNull();
+    expect(service.currentTemplatePresets().length).toBe(2);
+
+    // Switching to another template isolates presets
+    service.loadTemplate('OTHER TEMPLATE\n        Option A', 'case-b.txt');
+    expect(service.currentTemplatePresets().length).toBe(0);
+
+    // Switching back restores case-a presets and applies Benign Small accurately
+    service.loadTemplate(
+      ['MÔ TẢ ĐẠI THỂ', '        Kích thước u:', '        Ranh giới rõ'].join('\n'),
+      'case-a.txt'
+    );
+    expect(service.currentTemplatePresets().length).toBe(2);
+    expect(service.applyPreset(benignPreset!.id)).toBeTrue();
+    expect(service.plainTextOutput()).toBe('MÔ TẢ ĐẠI THỂ\n        Kích thước u: 1.5 cm');
+
+    // Deleting a preset removes it from storage
+    service.deletePreset(clearPreset!.id);
+    expect(service.currentTemplatePresets().length).toBe(1);
   });
 
   it('should omit inactive branches, auto-check on input, and format rich HTML & plain text output', () => {

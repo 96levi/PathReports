@@ -1,4 +1,5 @@
-import { ChangeDetectionStrategy, Component, inject, signal } from '@angular/core';
+import { ChangeDetectionStrategy, Component, OnInit, inject, signal } from '@angular/core';
+import { PresetBarComponent } from './components/preset-bar/preset-bar.component';
 import { TemplateMenuComponent } from './components/template-menu/template-menu.component';
 import { TreeNodeComponent } from './components/tree-node/tree-node.component';
 import { TemplateCatalogItem } from './data/template-catalog';
@@ -7,12 +8,12 @@ import { ChecklistService } from './services/checklist.service';
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [TreeNodeComponent, TemplateMenuComponent],
+  imports: [TreeNodeComponent, TemplateMenuComponent, PresetBarComponent],
   templateUrl: './app.html',
   styleUrl: './app.css',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
-export class App {
+export class App implements OnInit {
   protected readonly checklist = inject(ChecklistService);
 
   protected readonly isPrintPreview = signal(false);
@@ -24,6 +25,10 @@ export class App {
   protected readonly fileError = signal<string | null>(null);
 
   private copyResetTimer: ReturnType<typeof setTimeout> | null = null;
+
+  ngOnInit(): void {
+    void this.initSession();
+  }
 
   protected togglePrintPreview(): void {
     this.isPrintPreview.update((v) => !v);
@@ -60,14 +65,48 @@ export class App {
 
   protected applyTemplateDraft(): void {
     this.fileError.set(null);
-    this.checklist.loadTemplate(this.editorDraft(), 'custom-template.txt');
+    this.checklist.saveTemplateEdit(this.editorDraft());
     this.isEditorOpen.set(false);
+  }
+
+  protected async restoreDefault(): Promise<void> {
+    this.fileError.set(null);
+    await this.checklist.restoreDefaultTemplate();
+    this.editorDraft.set(this.checklist.rawTemplate());
+  }
+
+  protected downloadTemplate(): void {
+    const content = this.isEditorOpen() ? this.editorDraft() : this.checklist.rawTemplate();
+    const rawName = this.checklist.activeFileName() || 'template.txt';
+    const fileName = rawName.toLowerCase().endsWith('.txt') ? rawName : `${rawName}.txt`;
+
+    const blob = new Blob([content], { type: 'text/plain;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = fileName;
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+    URL.revokeObjectURL(url);
   }
 
   protected loadSample(): void {
     this.fileError.set(null);
     this.checklist.loadSampleTemplate();
     this.editorDraft.set(this.checklist.rawTemplate());
+  }
+
+  protected onSavePreset(name: string): void {
+    this.checklist.savePreset(name);
+  }
+
+  protected onSelectPreset(presetId: string): void {
+    this.checklist.applyPreset(presetId);
+  }
+
+  protected onDeletePreset(presetId: string): void {
+    this.checklist.deletePreset(presetId);
   }
 
   protected onFileSelected(event: Event): void {
@@ -120,6 +159,18 @@ export class App {
     }, 2000);
   }
 
+  private async initSession(): Promise<void> {
+    try {
+      const restored = await this.checklist.restoreSession();
+      this.editorDraft.set(this.checklist.rawTemplate());
+      if (restored) {
+        this.isMenuOpen.set(false);
+      }
+    } catch {
+      // Fall back silently to default sample template
+    }
+  }
+
   private readTemplateFile(file: File): void {
     if (!file.name.toLowerCase().endsWith('.txt') && file.type && file.type !== 'text/plain') {
       this.fileError.set('Please select a plain-text (.txt) checklist template file.');
@@ -130,8 +181,9 @@ export class App {
     reader.onload = () => {
       const content = typeof reader.result === 'string' ? reader.result : '';
       this.fileError.set(null);
-      this.checklist.loadTemplate(content, file.name);
+      this.checklist.loadTemplate(content, file.name, null, { persistAsOverride: true });
       this.editorDraft.set(content);
+      this.isMenuOpen.set(false);
       this.isPrintPreview.set(false);
     };
     reader.onerror = () => {

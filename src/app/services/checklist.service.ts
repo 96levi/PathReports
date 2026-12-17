@@ -1,8 +1,26 @@
 import { Injectable, computed, signal } from '@angular/core';
 import { TEMPLATE_CATALOG, TemplateCatalogItem } from '../data/template-catalog';
-import { ChecklistInputType, ChecklistNode, OutputLine } from '../models/checklist.model';
+import {
+  ChecklistInputType,
+  ChecklistNode,
+  OutputLine,
+  PresetNodeState,
+  SavedPreset,
+} from '../models/checklist.model';
 
 export const DEFAULT_TEMPLATE_NAME = 'sample-pathology-report.txt';
+export const SAMPLE_TEMPLATE_KEY = 'sample';
+
+const OVERRIDES_STORAGE_KEY = 'pathreports:template-overrides:v1';
+const PRESETS_STORAGE_KEY = 'pathreports:presets:v1';
+const LAST_ACTIVE_STORAGE_KEY = 'pathreports:last-active:v1';
+
+interface LastActiveState {
+  templateKey: string;
+  templateId: string | null;
+  templateName: string;
+  fileName: string;
+}
 
 export const DEFAULT_SAMPLE_TEMPLATE = `THÔNG TIN BỆNH PHẨM
         Loại bệnh phẩm:
@@ -100,6 +118,7 @@ export function parseChecklistText(rawText: string): ChecklistNode[] {
     const parent = stack.length > 0 ? stack[stack.length - 1].node : null;
     const node: ChecklistNode = {
       id: `node-${++idCounter}`,
+      pathKey: '',
       label,
       indent,
       rawIndent,
@@ -120,7 +139,21 @@ export function parseChecklistText(rawText: string): ChecklistNode[] {
     stack.push({ node, indent });
   }
 
+  assignPathKeys(roots, '');
   return roots;
+}
+
+function assignPathKeys(nodes: ChecklistNode[], prefix: string): void {
+  const counts = new Map<string, number>();
+  for (const node of nodes) {
+    const count = counts.get(node.label) ?? 0;
+    counts.set(node.label, count + 1);
+    const segment = count === 0 ? node.label : `${node.label}#${count}`;
+    node.pathKey = prefix ? `${prefix} > ${segment}` : segment;
+    if (node.children.length > 0) {
+      assignPathKeys(node.children, node.pathKey);
+    }
+  }
 }
 
 @Injectable({
@@ -128,12 +161,31 @@ export function parseChecklistText(rawText: string): ChecklistNode[] {
 })
 export class ChecklistService {
   readonly catalogTemplates: readonly TemplateCatalogItem[] = TEMPLATE_CATALOG;
+  readonly activeTemplateKey = signal<string>(SAMPLE_TEMPLATE_KEY);
   readonly activeTemplateId = signal<string | null>(null);
+  readonly activeFileName = signal<string>(DEFAULT_TEMPLATE_NAME);
   readonly isLoadingTemplate = signal<boolean>(false);
 
   readonly rawTemplate = signal<string>(DEFAULT_SAMPLE_TEMPLATE);
   readonly templateName = signal<string>(DEFAULT_TEMPLATE_NAME);
   readonly nodes = signal<ChecklistNode[]>(parseChecklistText(DEFAULT_SAMPLE_TEMPLATE));
+
+  private readonly templateOverrides = signal<Record<string, string>>(this.readOverrides());
+  private readonly allPresets = signal<SavedPreset[]>(this.readPresets());
+  readonly activePresetId = signal<string | null>(null);
+
+  /** Whether the active template has user-edited text saved in localStorage. */
+  readonly hasTemplateOverride = computed<boolean>(
+    () => this.activeTemplateKey() in this.templateOverrides()
+  );
+
+  /** Saved prefilled versions belonging to the currently active template. */
+  readonly currentTemplatePresets = computed<SavedPreset[]>(() => {
+    const key = this.activeTemplateKey();
+    return this.allPresets()
+      .filter((p) => p.templateKey === key)
+      .sort((a, b) => a.name.localeCompare(b.name));
+  });
 
   /** Flattened list of active output lines (omitting all unchecked nodes and inactive branches). */
   readonly activeOutputLines = computed<OutputLine[]>(() => {
@@ -168,27 +220,229 @@ export class ChecklistService {
     return `<div>${htmlLines.join('')}</div>`;
   });
 
-  loadTemplate(rawText: string, fileName?: string, templateId: string | null = null): void {
-    this.rawTemplate.set(rawText);
-    if (fileName !== undefined) {
-      this.templateName.set(fileName);
+  /**
+   * Restores the last active template and any saved localStorage edits on startup.
+   */
+  async restoreSession(): Promise<boolean> {
+    const last = this.readLastActive();
+    if (!last) {
+      const sampleOverride = this.templateOverrides()[SAMPLE_TEMPLATE_KEY];
+      if (sampleOverride !== undefined) {
+        this.applyLoadedState(
+          sampleOverride,
+          DEFAULT_TEMPLATE_NAME,
+          DEFAULT_TEMPLATE_NAME,
+          SAMPLE_TEMPLATE_KEY,
+          null
+        );
+      }
+      return false;
     }
-    this.activeTemplateId.set(templateId);
-    this.nodes.set(parseChecklistText(rawText));
+
+    if (last.templateId) {
+      const catalogItem = this.catalogTemplates.find((t) => t.id === last.templateId);
+      if (catalogItem) {
+        await this.loadCatalogTemplate(catalogItem);
+        return true;
+      }
+    }
+
+    const savedText = this.templateOverrides()[last.templateKey];
+    if (savedText !== undefined) {
+      this.applyLoadedState(
+        savedText,
+        last.templateName,
+        last.fileName,
+        last.templateKey,
+        last.templateId
+      );
+      return true;
+    }
+
+    return false;
+  }
+
+  /**
+   * Loads a template directly (e.g., from file upload or test) and sets its template key.
+   */
+  loadTemplate(
+    rawText: string,
+    fileName?: string,
+    templateId: string | null = null,
+    options?: { persistAsOverride?: boolean; templateKey?: string; displayName?: string }
+  ): void {
+    const resolvedFileName = fileName ?? this.activeFileName();
+    const displayName = options?.displayName ?? resolvedFileName;
+    const key =
+      options?.templateKey ??
+      (templateId ? templateId : `file:${resolvedFileName}`);
+
+    this.applyLoadedState(rawText, displayName, resolvedFileName, key, templateId);
+
+    if (options?.persistAsOverride) {
+      this.saveOverride(key, rawText);
+    }
+    this.saveLastActive({
+      templateKey: key,
+      templateId,
+      templateName: displayName,
+      fileName: resolvedFileName,
+    });
+  }
+
+  /**
+   * Saves user edits to the currently active template in localStorage and re-parses it.
+   */
+  saveTemplateEdit(rawText: string): void {
+    const key = this.activeTemplateKey();
+    const templateId = this.activeTemplateId();
+    const displayName = this.templateName();
+    const fileName = this.activeFileName();
+
+    this.saveOverride(key, rawText);
+    this.applyLoadedState(rawText, displayName, fileName, key, templateId);
+    this.saveLastActive({
+      templateKey: key,
+      templateId,
+      templateName: displayName,
+      fileName,
+    });
+  }
+
+  /**
+   * Removes any saved localStorage override for the active template and reloads its built-in default.
+   */
+  async restoreDefaultTemplate(): Promise<void> {
+    const key = this.activeTemplateKey();
+    this.removeOverride(key);
+
+    const templateId = this.activeTemplateId();
+    if (templateId) {
+      const catalogItem = this.catalogTemplates.find((t) => t.id === templateId);
+      if (catalogItem) {
+        const text = await catalogItem.load();
+        this.applyLoadedState(
+          text,
+          `${catalogItem.category} / ${catalogItem.name}`,
+          catalogItem.fileName,
+          catalogItem.id,
+          catalogItem.id
+        );
+        return;
+      }
+    }
+
+    this.applyLoadedState(
+      DEFAULT_SAMPLE_TEMPLATE,
+      DEFAULT_TEMPLATE_NAME,
+      DEFAULT_TEMPLATE_NAME,
+      SAMPLE_TEMPLATE_KEY,
+      null
+    );
   }
 
   async loadCatalogTemplate(item: TemplateCatalogItem): Promise<void> {
     this.isLoadingTemplate.set(true);
     try {
-      const text = await item.load();
-      this.loadTemplate(text, `${item.category} / ${item.name}`, item.id);
+      const override = this.templateOverrides()[item.id];
+      const text = override !== undefined ? override : await item.load();
+      const displayName = `${item.category} / ${item.name}`;
+      this.applyLoadedState(text, displayName, item.fileName, item.id, item.id);
+      this.saveLastActive({
+        templateKey: item.id,
+        templateId: item.id,
+        templateName: displayName,
+        fileName: item.fileName,
+      });
     } finally {
       this.isLoadingTemplate.set(false);
     }
   }
 
   loadSampleTemplate(): void {
-    this.loadTemplate(DEFAULT_SAMPLE_TEMPLATE, DEFAULT_TEMPLATE_NAME, null);
+    const override = this.templateOverrides()[SAMPLE_TEMPLATE_KEY];
+    const text = override !== undefined ? override : DEFAULT_SAMPLE_TEMPLATE;
+    this.applyLoadedState(
+      text,
+      DEFAULT_TEMPLATE_NAME,
+      DEFAULT_TEMPLATE_NAME,
+      SAMPLE_TEMPLATE_KEY,
+      null
+    );
+    this.saveLastActive({
+      templateKey: SAMPLE_TEMPLATE_KEY,
+      templateId: null,
+      templateName: DEFAULT_TEMPLATE_NAME,
+      fileName: DEFAULT_TEMPLATE_NAME,
+    });
+  }
+
+  /**
+   * Saves the current checked/input state as a named prefilled version for the active template.
+   * If a preset with the same name (case-insensitive) already exists for this template, updates it.
+   */
+  savePreset(rawName: string): SavedPreset | null {
+    const name = rawName.trim();
+    if (!name) {
+      return null;
+    }
+
+    const templateKey = this.activeTemplateKey();
+    const entries: Record<string, PresetNodeState> = {};
+    this.collectPresetEntries(this.nodes(), entries);
+
+    const existingList = this.allPresets();
+    const matchIndex = existingList.findIndex(
+      (p) => p.templateKey === templateKey && p.name.toLowerCase() === name.toLowerCase()
+    );
+
+    const preset: SavedPreset =
+      matchIndex >= 0
+        ? {
+            ...existingList[matchIndex],
+            name,
+            updatedAt: Date.now(),
+            entries,
+          }
+        : {
+            id: `preset-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
+            name,
+            templateKey,
+            updatedAt: Date.now(),
+            entries,
+          };
+
+    const nextList =
+      matchIndex >= 0
+        ? existingList.map((p, idx) => (idx === matchIndex ? preset : p))
+        : [...existingList, preset];
+
+    this.allPresets.set(nextList);
+    this.writePresets(nextList);
+    this.activePresetId.set(preset.id);
+    return preset;
+  }
+
+  applyPreset(presetId: string): boolean {
+    const preset = this.allPresets().find(
+      (p) => p.id === presetId && p.templateKey === this.activeTemplateKey()
+    );
+    if (!preset) {
+      return false;
+    }
+
+    this.nodes.update((tree) => this.applyPresetToTree(tree, preset.entries));
+    this.activePresetId.set(preset.id);
+    return true;
+  }
+
+  deletePreset(presetId: string): void {
+    const nextList = this.allPresets().filter((p) => p.id !== presetId);
+    this.allPresets.set(nextList);
+    this.writePresets(nextList);
+    if (this.activePresetId() === presetId) {
+      this.activePresetId.set(null);
+    }
   }
 
   toggleNode(id: string, checked: boolean): void {
@@ -211,6 +465,7 @@ export class ChecklistService {
   }
 
   resetSelections(): void {
+    this.activePresetId.set(null);
     this.nodes.update((tree) => this.resetTree(tree));
   }
 
@@ -246,6 +501,52 @@ export class ChecklistService {
     }
 
     return this.legacyRichCopy(html);
+  }
+
+  private applyLoadedState(
+    rawText: string,
+    displayName: string,
+    fileName: string,
+    templateKey: string,
+    templateId: string | null
+  ): void {
+    this.rawTemplate.set(rawText);
+    this.templateName.set(displayName);
+    this.activeFileName.set(fileName);
+    this.activeTemplateKey.set(templateKey);
+    this.activeTemplateId.set(templateId);
+    this.activePresetId.set(null);
+    this.nodes.set(parseChecklistText(rawText));
+  }
+
+  private collectPresetEntries(
+    nodes: ChecklistNode[],
+    acc: Record<string, PresetNodeState>
+  ): void {
+    for (const node of nodes) {
+      if (node.checked || node.value.length > 0) {
+        acc[node.pathKey] = { checked: node.checked, value: node.value };
+      }
+      if (node.children.length > 0) {
+        this.collectPresetEntries(node.children, acc);
+      }
+    }
+  }
+
+  private applyPresetToTree(
+    nodes: ChecklistNode[],
+    entries: Record<string, PresetNodeState>
+  ): ChecklistNode[] {
+    return nodes.map((node) => {
+      const saved = entries[node.pathKey];
+      return {
+        ...node,
+        checked: saved ? saved.checked : false,
+        value: saved ? saved.value : '',
+        children:
+          node.children.length > 0 ? this.applyPresetToTree(node.children, entries) : [],
+      };
+    });
   }
 
   private collectActiveLines(nodes: ChecklistNode[], acc: OutputLine[]): void {
@@ -326,6 +627,69 @@ export class ChecklistService {
       total += 1 + this.countNodes(node.children);
     }
     return total;
+  }
+
+  private saveOverride(key: string, rawText: string): void {
+    const next = { ...this.templateOverrides(), [key]: rawText };
+    this.templateOverrides.set(next);
+    this.writeStorage(OVERRIDES_STORAGE_KEY, next);
+  }
+
+  private removeOverride(key: string): void {
+    const current = this.templateOverrides();
+    if (!(key in current)) {
+      return;
+    }
+    const next = { ...current };
+    delete next[key];
+    this.templateOverrides.set(next);
+    this.writeStorage(OVERRIDES_STORAGE_KEY, next);
+  }
+
+  private readOverrides(): Record<string, string> {
+    const parsed = this.readStorage<Record<string, string>>(OVERRIDES_STORAGE_KEY);
+    return parsed && typeof parsed === 'object' ? parsed : {};
+  }
+
+  private readPresets(): SavedPreset[] {
+    const parsed = this.readStorage<SavedPreset[]>(PRESETS_STORAGE_KEY);
+    return Array.isArray(parsed) ? parsed : [];
+  }
+
+  private writePresets(presets: SavedPreset[]): void {
+    this.writeStorage(PRESETS_STORAGE_KEY, presets);
+  }
+
+  private readLastActive(): LastActiveState | null {
+    const parsed = this.readStorage<LastActiveState>(LAST_ACTIVE_STORAGE_KEY);
+    return parsed && typeof parsed.templateKey === 'string' ? parsed : null;
+  }
+
+  private saveLastActive(state: LastActiveState): void {
+    this.writeStorage(LAST_ACTIVE_STORAGE_KEY, state);
+  }
+
+  private readStorage<T>(key: string): T | null {
+    if (typeof localStorage === 'undefined') {
+      return null;
+    }
+    try {
+      const raw = localStorage.getItem(key);
+      return raw ? (JSON.parse(raw) as T) : null;
+    } catch {
+      return null;
+    }
+  }
+
+  private writeStorage(key: string, value: unknown): void {
+    if (typeof localStorage === 'undefined') {
+      return;
+    }
+    try {
+      localStorage.setItem(key, JSON.stringify(value));
+    } catch {
+      // Ignore quota or storage restriction errors
+    }
   }
 
   private legacyRichCopy(html: string): boolean {

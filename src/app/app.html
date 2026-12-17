@@ -12,6 +12,9 @@
       <span class="file-pill" [title]="checklist.templateName()">
         {{ checklist.templateName() }}
       </span>
+      @if (checklist.hasTemplateOverride()) {
+        <span class="edited-pill" title="Saved locally in your browser">Edited</span>
+      }
     </div>
 
     <div class="toolbar">
@@ -98,11 +101,20 @@
             </p>
           </div>
           <div class="section-actions">
-            <button type="button" class="btn btn-ghost" (click)="loadSample()">
-              Load Sample
+            <button type="button" class="btn btn-secondary" (click)="downloadTemplate()">
+              Download .txt
             </button>
+            @if (checklist.hasTemplateOverride()) {
+              <button type="button" class="btn btn-ghost" (click)="restoreDefault()">
+                Restore Default
+              </button>
+            } @else {
+              <button type="button" class="btn btn-ghost" (click)="loadSample()">
+                Load Sample
+              </button>
+            }
             <button type="button" class="btn btn-primary" (click)="applyTemplateDraft()">
-              Apply Template
+              Apply &amp; Save
             </button>
           </div>
         </div>
@@ -116,6 +128,15 @@
         ></textarea>
       </section>
     }
+
+    <app-preset-bar
+      [presets]="checklist.currentTemplatePresets()"
+      [activePresetId]="checklist.activePresetId()"
+      [hasSelection]="checklist.activeCount() > 0"
+      (savePreset)="onSavePreset($event)"
+      (selectPreset)="onSelectPreset($event)"
+      (deletePreset)="onDeletePreset($event)"
+    />
 
     <main class="checklist-section no-print" aria-label="Interactive checklist">
       <div class="section-header">

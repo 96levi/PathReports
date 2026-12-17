@@ -55,6 +55,15 @@
   white-space: nowrap;
 }
 
+.edited-pill {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #b45309;
+  background: #fef3c7;
+  padding: 0.16rem 0.5rem;
+  border-radius: 999px;
+}
+
 .toolbar {
   display: flex;
   align-items: center;

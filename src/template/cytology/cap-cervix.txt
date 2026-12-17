@@ -1,0 +1,271 @@
+CAP v1.0.0.0 - Protocol for the Reporting of Cervicovaginal Cytology Specimens		
+The Bethesda System for Reporting Cervical Cytology, 3rd, 2015				
+THÔNG TIN BỆNH NHÂN						
+	Tuổi:						
+	Giới						
+		Nam					
+		Nữ					
+		Khác:					
+	Ngày lấy mẫu:						
+	Ngày đầu của kì kinh cuối:						
+	Chỉ định khám						
+		Tầm soát, định kỳ					
+		Tầm soát, nguy cơ cao					
+		Chẩn đoán					
+		Xét nghiệm tế bào học bổ sung sau khi có kết quả tầm soát HPV nguyên phát dương tính					
+	Thuốc đang sử dụng						
+		Không					
+		Không rõ					
+		Liệu pháp hormone thay thế (estrogen / progesterone)					
+		Liệu pháp androgen					
+		Thuốc tránh thai đường uống					
+		Các tác nhân hoá trị liệu					
+		Khác:					
+	Tiền sử - Bệnh sử						
+		Không rõ					
+		Đang mang thai					
+		Sau sinh					
+		Đã cắt tử cung					
+			Toàn bộ				
+			Bán phần (supracervical)				
+		Đã xạ trị					
+		Tiếp xúc Diethylstilbesterol (DES)					
+		Dụng cụ tránh thai (IUD)					
+		Ra máu sau mãn kinh					
+		Ra máu bất thường					
+		Khí hư (Vaginal discharge)					
+		Khác:					
+	Tiền sử Nghịch sản / Ác tính						
+		Không rõ					
+		Âm tính					
+		Dương tính					
+			Pap test bất thường / Nghịch sản, NOS				
+			Tổn thương nội biểu mô gai độ thấp (LSIL)				
+			Tổn thương nội biểu mô gai độ cao (HSIL)				
+			Adenocarcinoma cổ trong tại chỗ (AIS)				
+			Carcinoma tế bào gai				
+			Adenocarcinoma				
+			Khác:				
+			Carcinoma, NOS				
+	Tiền sử HPV nguy cơ cao 						
+		Không rõ					
+		Âm tính					
+		Dương tính với nguy cơ cao					
+		Dương tính genotype 16					
+		Dương tính genotype 18					
+		Dương tính genotype 16/18					
+		Dương tính genotype 18/45					
+		Loại nguy cơ cao khác (ghi rõ nếu có):					
+		Ngày đầu tiên có kết quả dương tính (nếu có):					
+		Ngày xét nghiệm HPV gần đây nhất (nếu có):					
+	Tiền sử tiêm vắc xin HPV						
+		Không rõ					
+		Chưa được tiêm					
+		Đã được tiêm					
+			Hoàn tất (đủ liều)				
+			Chưa hoàn tất (chưa đủ liều)				
+			Tứ giá (4 chủng HPV: 6, 11, 16, 18)				
+			Cửu giá (9 chủng HPV: 6, 11, 16, 18, 31, 33, 45, 52, 58)				
+			Khác:				
+	+Tình trạng HIV						
+		Không rõ					
+		Âm tính					
+		Dương tính					
+		Dương tính nhưng không phát hiện được (tải lượng thấp)					
+
+GIAI ĐOẠN TIỀN PHÂN TÍCH MẪU XÉT NGHIỆM
+	Vị trí lấy mẫu						
+		Cổ tử cung					
+		Âm đạo					
+		Khác:					
+	+Dụng cụ lấy mẫu						
+		Chổi lấy mẫu					
+		Que Spatula / Chổi lấy mẫu cổ trong					
+		Không rõ					
+		Khác:					
+	Xét nghiệm yêu cầu						
+		Chỉ làm Pap test					
+		Xét nghiệm phối hợp Pap-HPV (cotesting)					
+		Xét nghiệm Pap bổ sung sau khi có kết quả Tầm soát HPV nguyên phát dương tính					
+	Mô tả đại thể 						
+		Số lượng tiêu bản phết thường quy:					
+		Cố định bằng chất lỏng (LBP):					
+			Màu sắc:				
+			Thể tích (ml):				
+		Khác:					
+	Phương pháp cố định:
+		Để khô
+		Cố định ướt bằng Cồn
+		Liquid-based ThinPrep
+		Liquid-based SurePath
+		Khác:
+	Số lượng Tiêu bản được xử lý:						
+	+Công nghệ hình ảnh hỗ trợ Liquid-based:	
+		ThinPrep Imaging System
+		BD FocalPoint GS
+		Khác:	
+
+DIỄN GIẢI KẾT QUẢ					
+	Chất lượng bệnh phẫm / tiêu bản						
+		Đạt yêu cầu để phân tích					
+			Chỉ số đánh giá chất lượng				
+				Có thành phần vùng chuyển tiếp			
+				Không có thành phần vùng chuyển tiếp			
+				Không áp dụng			
+				Không thể xác định			
+		Không đạt yêu cầu để phân tích					
+			Đã xử lý bệnh phẩm và phân tích				
+				Không đủ mật độ tế bào gai			
+				Hồng cầu che khuất			
+				Tế bào viêm che khuất			
+				Tạp chất che khuất			
+				Khác:			
+			Bệnh phẩm chưa được xử lý (giải thích):				
+	Kết quả						
+		Âm tính với tổn thương Nội biểu mô gai hay Ác tính (NILM)					
+			+Biến đổi tế bào lành tính, không u				
+				Chuyển sản gai			
+				Thay đổi sừng hoá			
+				Chuyển sản ống vòi tử cung			
+				Teo			
+				Thay đổi liên quan tới thai kỳ			
+				Khác:			
+			Biến đổi tế bào phản ứng				
+				Có biểu hiện			
+					Viêm (gồm cả phản ứng sửa chữa)		
+					Viêm cổ tử cung lympho (dạng nang)		
+					Do xạ trị		
+					Do dụng cụ tránh thai (IUD)		
+					Tế bào tuyến sau khi đã cắt tử cung		
+					Khác:		
+				Không có			
+		Các bất thường tế bào gai					
+			Tế bào gai bất thường - chưa xác định ý nghĩa (ASC-US)				
+			Tế bào gai bất thường chưa loại từ HSIL (ASC-H)				
+			Tổn thương nội biểu mô gai độ thấp (LSIL)				
+			Tổn thương nội biểu mô gai độ cao (HSIL)				
+			Tổn thương nội biểu mô gai độ cao (HSIL) với đặc điểm nghi ngờ xâm lấn				
+			Carcinoma tế bào gai (SCC)				
+			Khác:				
+		Các bất thường tế bào tuyến					
+			Tế bào tuyến cổ trong không điển hình (NOS hoặc nêu rõ):				
+			Tế bào tuyến nội mạc không điển hình:				
+			Tế bào tuyến không điển hình (NOS hoặc nêu rõ):				
+			Tế bào tuyến không điển hình, hướng đến Tân sinh				
+			Tế bào tuyến cổ trong không điển hình, hướng đến Tân sinh				
+			Adenocarcinoma cổ trong tại chỗ				
+			Adenocarcinoma cổ trong				
+			Adenocarcinoma nội mạc tử cung				
+			Adenocarcinoma ngoài tử cung				
+			Adenocarcinoma NOS				
+			Khác:				
+		(Các) Tân sinh ác tính khác:					
+							
+	Các phát hiện quan trọng khác 						
+		Có tế bào tuyến nội mạc (ở bệnh nhân trên 45 tuổi)					
+		Trùng roi âm đạo (Trichomonas vaginalis)					
+		Nấm có hình thái phù hợp với Candida					
+		Thay đổi khuẩn chí gợi ý Viêm âm đạo do vi khuẩn					
+		Vi khuẩn có hình thái phù hợp với Actinomyces					
+		Biến đổi tế bào phù hợp với herpes simplex virus					
+		Biến đổi tế bào phù hợp với cytomegalovirus					
+		Khác:					
+		Không phát hiện					
+
+XÉT NGHIỆM BỔ TRỢ					
+	HPV nguy cơ cao 						
+		Không được thực hiện					
+		Âm tính					
+		Dương tính (NOS)					
+		Dương tính với genotype 16					
+		Dương tính với genotype 18					
+		Dương tính với genotype 18/45					
+		Dương tính với loại nguy cơ cao khác:					
+		Dương tính không rõ loại					
+		Đang đợi kết quả					
+							
+	Hệ thống xét nghiệm HPV nguy cơ cao						
+		BD Onclarity TM HPV Assay					
+		Hologic Cervista					
+		Hologic Aptima					
+		Qiagen Digene Hybrid Capture 2 (HC2)					
+		Roche cobas 4800					
+		Roche cobas 6800/8800					
+		Laboratory-developed method					
+			DNA				
+			RNA				
+			Khác:				
+		Khác:					
+	+Neisseria gonorrhoeae						
+		Âm tính					
+		Dương tính					
+	+Chlamydia trachomatis						
+		Âm tính					
+		Dương tính					
+	+Trichomonas vaginalis						
+		Âm tính					
+		Dương tính					
+	+Herpes Simplex Virus (HSV) 						
+		Âm tính					
+		Dương tính (NOS):					
+		Dương tính với HSV-1					
+		Dương tính với HSV-2					
+	+Hóa tế bào miễn dịch 						
+		P16:					
+		Ki-67:					
+		Khác:					
+	+Các xét nghiệm khác được thực hiện:						
+	+Sinh thiết đồng thời						
+		Có					
+		Không					
+
+ĐÁNH GIÁ TẾ BÀO HỌC CỔ TỬ CUNG CÓ MÁY TÍNH HỖ TRỢ"						
+	+Nêu rõ thiết bị:						
+	+Nêu rõ kết quả:						
+
+XỬ TRÍ ĐƯỢC KHUYẾN CÁO				
+	Tế bào học không đạt yêu cầu để chẩn đoán:						
+		Xét nghiệm lại sau 2-4 tháng					
+		Làm lại sớm hơn nếu mẫu không đạt do mật độ tế bào thấp và kết quả tầm soát gần đây âm tính					
+		Không khuyến cáo xét nghiệm hrHPV trên mẫu này					
+		Soi cổ tử cung (Colposcopy) nếu: 2 lần xét nghiệm không đạt liên tiếp; hoặc HPV dương tính 16/18; hoặc ≥30 tuổi + hrHPV dương tính					
+	Kết quả âm tính nhưng thiếu thành phần vùng cổ trong/chuyển tiếp:						
+		Xét nghiệm hrHPV nếu ≥ 30 tuổi					
+			Nếu âm tính: Tầm soát định kỳ				
+			Nếu dương tính: Xét nghiệm tế bào học lại sau 1 năm, hoặc phân loại HPV (genotyping)				
+			Nếu không thực hiện: Xét nghiệm tế bào học lại sau 3 năm				
+		21-29 tuổi:					
+			Tầm soát định kỳ				
+			Không khuyến cáo xét nghiệm hrHPV				
+	ASC-US:						
+		Xét nghiệm HPV (Reflex HPV testing)					
+			Nếu âm tính: Quay lại xét nghiệm tế bào học + HPV (co-testing) sau 3 năm				
+			Nếu dương tính: Soi cổ tử cung				
+				Nếu không phát hiện được CIN: Quay lại xét nghiệm tế bào học + HPV (co-testing) sau 12 tháng			
+			Nếu không có kết quả: Xét nghiệm tế bào học lại sau 1 năm. Nếu âm tính, theo dõi lại sau mỗi 3 năm.				
+		Mới chẩn đoán ASC-US không có HSIL (CIN 2+): LEEP không được khuyến cáo.					
+	ASC-H: Soi cổ tử cung. Xét nghiệm HPV (Reflex HPV testing) không được khuyến cáo.						
+	LSIL:						
+		<25 tuổi: Xét nghiệm tế bào học lại sau 12 tháng					
+		≥25 tuổi:					
+			Xét nghiệm tế bào học + HPV (co-testing) sau 3 năm nếu HPV âm tính				
+			Soi cổ tử cung nếu HPV dương tính				
+			Nếu tình trạng HPV không rõ: Xét nghiệm tế bào học lại sau 12 tháng				
+	HSIL:						
+		≥25 tuổi: Tiến hành sinh thiết khi soi cổ tử cung nếu thấy tổn thương					
+			Nếu không xác định được HSIL: Hội chẩn lại tế bào học và mô bệnh học, cắt lại và xét nghiệm hóa mô miễn dịch p16				
+	AGC:						
+		Soi cổ tử cung kèm sinh thiết mẫu ở cổ trong cổ tử cung					
+			Nếu không xác định được tổn thương xâm lấn: Phẫu thuật để chẩn đoán được khuyến cáo				
+		Xét nghiệm hrHPV không được khuyến cáo					
+	Endocervical AIS:						
+		Soi cổ tử cung kèm sinh thiết mẫu ở cổ trong cổ tử cung					
+			Nếu không xác định được tổn thương xâm lấn: Phẫu thuật để chẩn đoán được khuyến cáo				
+			Nếu mô học xác nhận AIS:				
+				Phẫu thuật cắt tử cung toàn bộ			
+				Nếu điều trị bảo tồn để duy trì khả năng sinh đẻ: Cold knife / LEEP + tiếp tục theo dõi.			
+		Xét nghiệm HPV không được khuyến cáo					
+	Khác:						
+
+BÀN LUẬN						
+	Bàn luận:___						

@@ -10,7 +10,23 @@ const dataDir = path.join(projectRoot, 'src', 'app', 'data');
 const generatedModulesDir = path.join(dataDir, 'templates');
 const outputFile = path.join(dataDir, 'template-catalog.ts');
 
-const ACRONYMS = new Set(['who', 'cap', 'issfc', 'ajcc', 'uicc', 'gi', 'gyn', 'ent', 'cns', 'gu']);
+const ACRONYMS = new Set([
+  'who',
+  'cap',
+  'issfc',
+  'ajcc',
+  'uicc',
+  'gi',
+  'gyn',
+  'ent',
+  'cns',
+  'gu',
+  'net',
+  'gist',
+  'dcis',
+  'hcc',
+  'rcc',
+]);
 
 function formatWord(word) {
   const lower = word.toLowerCase();
@@ -46,12 +62,14 @@ function formatTemplateName(baseName) {
 }
 
 function toSafeSlug(segment) {
-  return segment
-    .normalize('NFKD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-+|-+$/g, '') || 'template';
+  return (
+    segment
+      .normalize('NFKD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, '-')
+      .replace(/^-+|-+$/g, '') || 'template'
+  );
 }
 
 function collectTemplates(dir, relativeDir = '') {
@@ -94,35 +112,72 @@ function collectTemplates(dir, relativeDir = '') {
   return results;
 }
 
-const templates = collectTemplates(templateRoot);
-
-fs.rmSync(generatedModulesDir, { recursive: true, force: true });
-fs.mkdirSync(generatedModulesDir, { recursive: true });
-
-for (const item of templates) {
-  const rawContent = fs.readFileSync(item.sourcePath, 'utf8');
-  const modPath = path.join(generatedModulesDir, `${item.moduleRelPath}.ts`);
-  fs.mkdirSync(path.dirname(modPath), { recursive: true });
-  fs.writeFileSync(
-    modPath,
-    `// Auto-generated from src/template/${item.id}.txt\nconst content: string = ${JSON.stringify(rawContent)};\nexport default content;\n`,
-    'utf8'
-  );
+function collectExistingFiles(dir) {
+  if (!fs.existsSync(dir)) {
+    return [];
+  }
+  const files = [];
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const fullPath = path.join(dir, entry.name);
+    if (entry.isDirectory()) {
+      files.push(...collectExistingFiles(fullPath));
+    } else {
+      files.push(fullPath);
+    }
+  }
+  return files;
 }
 
-const catalogEntries = templates
-  .map(
-    (item) => `  {
+function writeIfChanged(filePath, content) {
+  if (fs.existsSync(filePath)) {
+    const current = fs.readFileSync(filePath, 'utf8');
+    if (current === content) {
+      return false;
+    }
+  }
+  fs.mkdirSync(path.dirname(filePath), { recursive: true });
+  fs.writeFileSync(filePath, content, 'utf8');
+  return true;
+}
+
+export function syncTemplates() {
+  const templates = collectTemplates(templateRoot);
+  fs.mkdirSync(generatedModulesDir, { recursive: true });
+
+  const expectedPaths = new Set();
+  let updatedCount = 0;
+
+  for (const item of templates) {
+    const rawContent = fs.readFileSync(item.sourcePath, 'utf8');
+    const modPath = path.join(generatedModulesDir, `${item.moduleRelPath}.ts`);
+    expectedPaths.add(modPath);
+    const modContent = `// Auto-generated from src/template/${item.id}.txt\nconst content: string = ${JSON.stringify(rawContent)};\nexport default content;\n`;
+    if (writeIfChanged(modPath, modContent)) {
+      updatedCount++;
+    }
+  }
+
+  // Remove stale generated modules for deleted .txt files
+  for (const existingPath of collectExistingFiles(generatedModulesDir)) {
+    if (!expectedPaths.has(existingPath)) {
+      fs.rmSync(existingPath, { force: true });
+      updatedCount++;
+    }
+  }
+
+  const catalogEntries = templates
+    .map(
+      (item) => `  {
     id: ${JSON.stringify(item.id)},
     name: ${JSON.stringify(item.name)},
     category: ${JSON.stringify(item.category)},
     fileName: ${JSON.stringify(item.fileName)},
     load: () => import('./templates/${item.moduleRelPath}').then((m) => m.default),
   }`
-  )
-  .join(',\n');
+    )
+    .join(',\n');
 
-const fileContent = `// Auto-generated from src/template/**/*.txt by scripts/generate-template-manifest.mjs
+  const fileContent = `// Auto-generated from src/template/**/*.txt by scripts/generate-template-manifest.mjs
 // Run "npm run sync-templates" after adding or renaming template files.
 
 export interface TemplateCatalogItem {
@@ -138,5 +193,36 @@ ${catalogEntries}
 ];
 `;
 
-fs.writeFileSync(outputFile, fileContent, 'utf8');
-console.log(`Synced ${templates.length} templates to ${path.relative(projectRoot, outputFile)}`);
+  if (writeIfChanged(outputFile, fileContent)) {
+    updatedCount++;
+  }
+
+  return { total: templates.length, updatedCount };
+}
+
+const isWatch = process.argv.includes('--watch');
+const initial = syncTemplates();
+console.log(
+  `Synced ${initial.total} templates (${initial.updatedCount} updated) to ${path.relative(projectRoot, outputFile)}`
+);
+
+if (isWatch && fs.existsSync(templateRoot)) {
+  let debounceTimer = null;
+  console.log(`Watching ${path.relative(projectRoot, templateRoot)}/**/*.txt for changes...`);
+  fs.watch(templateRoot, { recursive: true }, (_eventType, filename) => {
+    if (filename && !filename.toLowerCase().endsWith('.txt')) {
+      return;
+    }
+    clearTimeout(debounceTimer);
+    debounceTimer = setTimeout(() => {
+      try {
+        const res = syncTemplates();
+        if (res.updatedCount > 0) {
+          console.log(`[sync-templates] Synced ${res.total} templates (${res.updatedCount} updated)`);
+        }
+      } catch (err) {
+        console.error('[sync-templates] Failed to sync templates:', err);
+      }
+    }, 100);
+  });
+}

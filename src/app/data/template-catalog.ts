@@ -81,6 +81,13 @@ export const TEMPLATE_CATALOG: readonly TemplateCatalogItem[] = [
     load: () => import('./templates/cytology/who-soft-tissue').then((m) => m.default),
   },
   {
+    id: "histology/appendix-net",
+    name: "Appendix NET",
+    category: "Histology",
+    fileName: "appendix-net.txt",
+    load: () => import('./templates/histology/appendix-net').then((m) => m.default),
+  },
+  {
     id: "histology/appendix",
     name: "Appendix",
     category: "Histology",

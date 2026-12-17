@@ -1,0 +1,159 @@
+TÓM TẮT CA BỆNH: (U thần kinh nội tiết ở ruột thừa) 									
+    Tiêu chuẩn: AJCC-UICC 9 									
+    CAP v5.0.0.0 # https://www.cap.org/wp-content/uploads/2026/07/Appendix.NET_5.0.0.0.REL_CAPCP.pdf?download=true									
+									
+
+THÔNG TIN LÂM SÀNG - CẬN LÂM SÀNG								
+    Thông tin:									
+
+MẪU BỆNH PHẨM									
+    Thủ thuật/Phẫu thuật									
+        Cắt bỏ ruột thừa								
+        Cắt bỏ đạt tràng phải								
+        Khác (nêu rõ):								
+
+ĐẠI THỂ									
+    Bệnh phẩm:									
+    Tổn thương:									
+    Mã màu mực:									
+    Mã block:									
+
+KHỐI U								
+    +Vị trí khối u									
+        Nửa gần của ruột thừa								
+        Nửa xa của ruột thừa								
+        Lan tỏa toàn bộ ruột thừa								
+        Ở ruột thừa, NOS								
+        Khác (nêu rõ):								
+    Loại mô học và Độ mô học									# For poorly differentiated (high-grade) neuroendocrine carcinomas, the College of American Pathologists (CAP) checklist for carcinoma of the appendix should be used.
+        G1, u thần kinh nội tiết biệt hóa tốt (well-differentiated neuroendocrine tumor)								
+        G2, u thần kinh nội tiết biệt hóa tốt (well-differentiated neuroendocrine tumor)								
+        G3, u thần kinh nội tiết biệt hóa tốt (well-differentiated neuroendocrine tumor)								
+        Gx, không thể đánh giá độ mô học								
+        Khác: 								
+        Không áp dụng:								
+            +Bàn luận Loại mô học và Độ mô học: 							
+    Xác định độ mô học									# Mitotic rate and / or Ki-67 labeling index is required to determine histologic grade
+        Mật độ phân bào (chỉ áp dụng khi chỉ số Ki-67 không được báo cáo)								# Mitotic rate should be reported as number of mitoses per 2 mm2, by evaluating at least 10 mm2 in the most  mitotically active part of the tumor (e.g., if using a microscope with a field diameter of 0.55 mm, count 42 high power fields (10 mm2) and divide the resulting number of mitoses by 5 to determine the number of mitoses per 2 mm2 needed to a
+            Không áp dụng (chỉ số Ki-67 được báo cáo)							
+            Mật độ phân bào cụ thể trên 2 mm²							
+            Ít hơn 2 phân bào trên 2 mm²							
+            Từ 2 đến 20 phân bào trên 2 mm²							
+            Hơn 20 phân bào trên 2 mm²							
+            Không thể xác định: 							
+        Chỉ số Ki-67 (chỉ áp dụng khi mật độ phân bào không được báo cáo):								
+            Không áp dụng (mật độ phân bào được báo cáo)							
+            Tỷ lệ % cụ thể: 							
+            Dưới 3%							
+            3% đến 20%							
+            Hơn 20%							
+            Không thể xác định: 							
+    Kích thước u (cm): 									
+        Không thể xác định: 								
+    Phạm vi xâm lấn của u									
+        U xâm lấn lớp đệm								
+        U xâm lấn lớp dưới niêm mạc								
+        U xâm lấn lớp cơ chính								
+        U xâm lấn lớp dưới thanh mạc hoặc mô liên kết quanh ruột thừa (mesoappendix) nhưng chưa xâm lấn tới bề mặt phúc mạc tạng								
+        Thủng phúc mạng tạng (thanh mạc)								
+        U xâm lấn trực tiếp đến cơ quan/cấu trúc lân cận, ngoại trừ trường hợp xâm lấn trực tiếp đến lớp dưới thanh mạc của ruột kế cận: 								
+        Không thể xác định: 								
+        Không có bằng chứng khối u nguyên phát								
+    Xâm lấn mạch máu và/hoặc mạch bạch huyết									
+        Không thấy								
+        Có								
+        Không thể xác định: 								
+    +Xâm lấn quanh thần kinh									
+        Không thấy								
+        Có								
+        Không thể xác định: 								
+    +Bàn luận về khối u:									
+
+DIỆN CẮT									
+    Tình trạng diện cắt với Carcinoma xâm nhập									
+        Tất cả diện cắt âm tính với U								
+            +(Các) Diện cắt gần U nhất:							
+                Diện cắt gần						
+                Diện cắt xa						
+                Diện cắt chu vi (Radial)						
+                Diện cắt mạc treo						
+                Khác: 						
+                Không thể xác định: 						
+            +Khoảng cách từ U tới diện cắt gần nhất (cm): 							
+        Còn U tại diện cắt:								
+            Diện cắt gần							
+            Diện cắt xa							
+            Diện cắt chu vi (Radial)							
+            Diện cắt mạc treo							
+            Khác: 							
+            Không thể xác định: 							
+        Khác: 								
+        Không thể xác định: 								
+        Không áp dụng								
+    +Bàn luận về Diện cắt: 									
+
+HẠCH VÙNG									
+    Tình trạng hạch vùng									
+        Không áp dụng (không có hạch vùng được gửi đến hoặc tìm thấy)								
+        Có hạch vùng								
+            Tất cả hạch vùng âm tính với U							
+            Có U ở (các) hạch vùng, số lượng: 							
+            Khác: 							
+            Không thể xác định: 							
+            Tổng số hạch vùng được khảo sát: 							
+    +Bàn luận về Hạch vùng: 									
+
+DI CĂN XA									
+    (Các) Cơ quan di căn xa									
+        Không áp dụng								
+        Gan: 								
+        Phổi:								
+        Buồng trứng: 								
+        Hạch không phải vùng: 								
+        Phúc mạc: 								
+        Xương:								
+        Khác:  								
+        Không thể xác định: 								
+
+PHÂN LOẠI GIAI ĐOẠN BỆNH HỌC pTNM (AJCC 9th)									
+    Việc báo cáo phân loại pT, pN và pM (khi có thể) dựa trên thông tin mà bác sĩ Giải phẫu bệnh có được tại thời điểm lập báo cáo. Theo AJCC (chương 1, ấn bản số 8), bác sĩ điều trị có trách nhiệm xác định giai đoạn bệnh học cuối cùng dựa trên tất cả các thông tin liên quan, không chỉ giới hạn ở  mỗi báo cáo kết quả này.									
+    Phân loại sửa đổi									
+        Không áp dụng								
+        y (sau điều trị tân bổ trợ)								
+        r (tái phát)								
+    pT									# Multiple tumors should be designated as such (the largest tumor should be used to assign T category). Use T(#); e.g., pT3(4) N0 M0, OR use the m suffix, T(m); e.g., pT3(m) N0 M0
+        pT không được chỉ định (không thể xác định dựa trên các thông tin bệnh học hiện có)								
+        pT0: Không có bằng chứng u nguyên phát								
+        pT1: Đường kính lớn nhất của U nhỏ hơn hoặc bằng 2 cm								
+        pT2: Đường kính lớn nhất của U lớn hơn 2 cm nhưng nhỏ hơn hoặc bằng 4 cm								
+        pT3: Đường kính lớn nhất của U lớn hơn 4 cm, hoặc xâm lấn lớp dưới thanh mạc, hoặc đến mô liên kết quanh ruột thừa (mesoappendix)								
+        pT4: U làm thủng phúc mạc tạng, hoặc trực tiếp xâm lấn cơ (các) quan hoặc cấu trúc lân cận (ngoại trừ xâm lấn trực tiếp tới lớp dưới thanh mạc của ruột kế cận)								e.g., abdominal wall and skeletal muscle
+    Hậu tố T									
+        Không áp dụng								
+        (m) nhiều u nguyên phát đồng thời trong một cơ quan								
+    pN									
+        pN không phân loại (không có hạch được gửi đến hoặc tìm thấy)								
+        pN không phân loại (không thể xác định dựa trên các thông tin bệnh học hiện có)								
+        pN0: Không có di căn hạch vùng								
+        pN1: U di căn (các) hạch vùng								
+    pM									
+        Không áp dụng - Không áp dụng - pM không thể xác định trên các bệnh phẩm được gửi đến								
+        pM1a: Xác nhận trên vi thể có di căn xa ở gan								
+        pM1b: Xác nhận trên vi thể có di căn xa ở ít nhất một vị trí ngoài gan mật (vd. phổi, buồng trứng, hạch không ở vùng, phúc mạc, xương)								
+        pM1c: Xác nhận trên vi thể có di căn ở cả gan và ngoài gan mật								
+        pM1: (không thể xác định phân nhóm)								
+
+CÁC TỔN THƯƠNG KHÁC									
+    +Các tổn thương khác									
+        Không phát hiện								
+        Hoại tử u								
+        Viêm ruột thừa cấp								
+        Khác: 								
+
+CÁC XÉT NGHIỆM ĐẶC BIỆT									
+    +Các xét nghiệm bộ trợ									
+        Được thực hiện: 								
+        Không được thực hiện								
+
+BÀN LUẬN									
+    Bàn luận: 									

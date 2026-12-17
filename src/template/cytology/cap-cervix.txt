@@ -219,7 +219,7 @@ XÉT NGHIỆM BỔ TRỢ
 		Có					
 		Không					
 
-ĐÁNH GIÁ TẾ BÀO HỌC CỔ TỬ CUNG CÓ MÁY TÍNH HỖ TRỢ"						
+ĐÁNH GIÁ TẾ BÀO HỌC CỔ TỬ CUNG CÓ MÁY TÍNH HỖ TRỢ					
 	+Nêu rõ thiết bị:						
 	+Nêu rõ kết quả:						
 

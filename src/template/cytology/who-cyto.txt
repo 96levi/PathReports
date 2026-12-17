@@ -1,0 +1,12 @@
+IAC-IARC-WHO Cytopathology Reporting Systems	
+THÔNG TIN LÂM SÀNG & HÌNH ẢNH HỌC:	
+Loại bệnh phẩm:	
+Kết luận chẩn đoán:	
+	Vị trí:
+	Phân nhóm:
+	Chẩn đoán:
+Mẫu bệnh phẩm nhận được:	
+Đặc điểm vi thể:___	
+Bàn luận:___	
+Xử trí được khuyến cáo:___	
+Báo cáo bổ sung:___	

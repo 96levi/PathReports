@@ -242,6 +242,54 @@ describe('App & ChecklistService', () => {
     expect(links[0].target).toBe('_blank');
   });
 
+  it('should parse multi-option (ROM: ...; ...) pills, auto-check on click, format selected ROM, and persist in presets', () => {
+    const service = TestBed.inject(ChecklistService);
+    service.loadTemplate(
+      [
+        'Phân nhóm:',
+        '        KHÔNG ĐIỂN HÌNH (ATYPIA) (ROM: 22% [13-30]; Bệnh nhi: 28% [11-54])',
+        '        KHÔNG ĐỦ ĐỂ CHẨN ĐOÁN (ROM: FNAB 0-16%; Sputum 0–100%; BW 38–81%; BB 0–75%), lý do:',
+        '        LÀNH TÍNH (ROM: 5% [2-16])',
+      ].join('\n'),
+      'rom.txt'
+    );
+
+    const root = service.nodes()[0];
+    const [ausNode, ndNode, benignNode] = root.children;
+
+    expect(ausNode.romChoice?.options).toEqual(['22% [13-30]', 'Bệnh nhi: 28% [11-54]']);
+    expect(ndNode.romChoice?.options).toEqual([
+      'FNAB 0-16%',
+      'Sputum 0–100%',
+      'BW 38–81%',
+      'BB 0–75%',
+    ]);
+    expect(ndNode.inputType).toBe('text');
+    expect(benignNode.romChoice).toBeNull();
+
+    service.toggleNode(root.id, true);
+    service.selectRomOption(ausNode.id, 1);
+    service.selectRomOption(ndNode.id, 2);
+    service.updateNodeValue(ndNode.id, 'Ít tế bào');
+
+    expect(service.plainTextOutput()).toBe(
+      [
+        'Phân nhóm:',
+        '        KHÔNG ĐIỂN HÌNH (ATYPIA) (ROM: Bệnh nhi: 28% [11-54])',
+        '        KHÔNG ĐỦ ĐỂ CHẨN ĐOÁN (ROM: BW 38–81%), lý do: Ít tế bào',
+      ].join('\n')
+    );
+
+    const preset = service.savePreset('Pediatric + BW');
+    expect(preset).not.toBeNull();
+    service.resetSelections();
+    expect(service.activeCount()).toBe(0);
+
+    service.applyPreset(preset!.id);
+    expect(service.plainTextOutput()).toContain('(ROM: Bệnh nhi: 28% [11-54])');
+    expect(service.plainTextOutput()).toContain('(ROM: BW 38–81%), lý do: Ít tế bào');
+  });
+
   it('should omit inactive branches, auto-check on input, and format rich HTML & plain text output', () => {
     const service = TestBed.inject(ChecklistService);
     service.loadTemplate(

@@ -1,11 +1,10 @@
-https://tumourclassification.iarc.who.int/chapters/51		
-WHO Reporting System for Soft Tissue Cytopathology, 2025		
+WHO Reporting System for Soft Tissue Cytopathology, 2025		# https://tumourclassification.iarc.who.int/chapters/51	
 Thông tin lâm sàng & hình ảnh học:___		
 Loại bệnh phẩm:		
 
 Kết luận chẩn đoán		
 	Vị trí:	
-	Phân nhóm:	
+	Phân nhóm
 		KHÔNG ĐỦ ĐỂ CHẨN ĐOÁN	(ROM: 29.87%), lý do:	
 		LÀNH TÍNH (BENIGN)	(ROM: ≤5%)
 		KHÔNG ĐIỂN HÌNH (ATYPICAL)	(ROM: 39.62%)

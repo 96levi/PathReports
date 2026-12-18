@@ -1,11 +1,10 @@
-https://tumourclassification.iarc.who.int/chapters/49		
-WHO Reporting System for Lymph Node, Spleen, and Thymus Cytopathology, 2024		
+WHO Reporting System for Lymph Node, Spleen, and Thymus Cytopathology, 2024		# https://tumourclassification.iarc.who.int/chapters/49
 Thông tin lâm sàng & hình ảnh học:___		
 Loại bệnh phẩm:		
 
 Kết luận chẩn đoán		
 	Vị trí:	
-	Phân nhóm:	
+	Phân nhóm	
 		KHÔNG ĐỦ ĐỂ CHẨN ĐOÁN	(ROM: 34% [17–67]), lý do:
 		LÀNH TÍNH (BENIGN)	(ROM: 5% [2-16])
 		KHÔNG ĐIỂN HÌNH (ATYPICAL)	(ROM: 65% [29–77])

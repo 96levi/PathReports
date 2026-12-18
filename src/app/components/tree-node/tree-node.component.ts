@@ -22,13 +22,56 @@ import { ChecklistService, parseNoteSegments } from '../../services/checklist.se
           (change)="onToggle($event)"
         />
 
-        <label
-          class="node-label"
-          [for]="checkboxId()"
-          [class.is-bold]="node().indent === 0"
-        >
-          {{ node().label }}
-        </label>
+        @if (node().romChoice; as rom) {
+          @if (rom.before.trim()) {
+            <label
+              class="node-label"
+              [for]="checkboxId()"
+              [class.is-bold]="node().indent === 0"
+            >
+              {{ rom.before.trimEnd() }}
+            </label>
+          }
+
+          <span
+            class="rom-group"
+            role="radiogroup"
+            [attr.aria-label]="'ROM options for ' + rom.before.trim()"
+          >
+            <span class="rom-tag">(ROM:</span>
+            @for (opt of rom.options; track $index) {
+              <button
+                type="button"
+                role="radio"
+                class="rom-opt"
+                [class.is-selected]="node().checked && node().selectedRomIndex === $index"
+                [attr.aria-checked]="node().checked && node().selectedRomIndex === $index"
+                (click)="onSelectRom($index, $event)"
+              >
+                {{ opt }}
+              </button>
+            }
+            <span class="rom-tag">)</span>
+          </span>
+
+          @if (rom.after.trim()) {
+            <label
+              class="node-label"
+              [for]="checkboxId()"
+              [class.is-bold]="node().indent === 0"
+            >
+              {{ rom.after }}
+            </label>
+          }
+        } @else {
+          <label
+            class="node-label"
+            [for]="checkboxId()"
+            [class.is-bold]="node().indent === 0"
+          >
+            {{ node().label }}
+          </label>
+        }
 
         @if (node().note) {
           <span
@@ -231,6 +274,42 @@ import { ChecklistService, parseNoteSegments } from '../../services/checklist.se
         color: #dbeafe;
       }
 
+      .rom-group {
+        display: inline-flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 0.28rem;
+      }
+
+      .rom-tag {
+        font-size: 0.84rem;
+        color: var(--text-muted, #64748b);
+      }
+
+      .rom-opt {
+        padding: 0.14rem 0.5rem;
+        font-family: inherit;
+        font-size: 0.82rem;
+        font-weight: 500;
+        color: var(--text-primary, #0f172a);
+        background: var(--surface-muted, #f1f5f9);
+        border: 1px solid var(--border-input, #cbd5e1);
+        border-radius: 999px;
+        cursor: pointer;
+      }
+
+      .rom-opt:hover {
+        border-color: var(--accent, #2563eb);
+        background: var(--accent-soft, #eff6ff);
+      }
+
+      .rom-opt.is-selected {
+        background: var(--accent, #2563eb);
+        border-color: var(--accent, #2563eb);
+        color: #ffffff;
+        font-weight: 600;
+      }
+
       .inline-input {
         flex: 1 1 180px;
         min-width: 140px;
@@ -319,5 +398,10 @@ export class TreeNodeComponent {
   onValueInput(event: Event): void {
     const target = event.target as HTMLInputElement | HTMLTextAreaElement;
     this.checklistService.updateNodeValue(this.node().id, target.value);
+  }
+
+  onSelectRom(index: number, event: Event): void {
+    event.stopPropagation();
+    this.checklistService.selectRomOption(this.node().id, index);
   }
 }

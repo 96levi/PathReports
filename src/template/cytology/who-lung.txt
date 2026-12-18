@@ -1,5 +1,4 @@
-https://tumourclassification.iarc.who.int/chapters/48		
-WHO Reporting System for Lung Cytopathology, 2022		
+WHO Reporting System for Lung Cytopathology, 2022		# https://tumourclassification.iarc.who.int/chapters/48	
 Thông tin lâm sàng & hình ảnh học:___		
 Loại bệnh phẩm:		
 	FNAB
@@ -14,7 +13,7 @@ Loại bệnh phẩm:
 	
 Kết luận chẩn đoán:		
 	Vị trí:	
-	Phân nhóm:	
+	Phân nhóm
 		KHÔNG ĐỦ ĐỂ CHẨN ĐOÁN	(ROM: FNAB 0-16%; Sputum 0–100%; BW 38–81%; BB 0–75%), lý do:
 		LÀNH TÍNH (BENIGN)	(ROM: FNAB 19–64%; Sputum 0–42%; BW 38–42%; BB 32–38%)
 		KHÔNG ĐIỂN HÌNH (ATYPICAL)	(ROM: FNAB 46–55%; Sputum 86–100%; BW 62–86%; BB 79–100%)

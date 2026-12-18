@@ -3,7 +3,7 @@ THÔNG TIN LÂM SÀNG & HÌNH ẢNH HỌC:
 Loại bệnh phẩm:	
 Kết luận chẩn đoán:	
 	Vị trí:
-	Phân nhóm:
+	Phân nhóm
 	Chẩn đoán:
 Mẫu bệnh phẩm nhận được:	
 Đặc điểm vi thể:___	

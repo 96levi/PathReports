@@ -4,7 +4,7 @@ Loại bệnh phẩm:
 
 Kết luận chẩn đoán		
 	Vị trí:	
-	Phân nhóm:	
+	Phân nhóm
 		KHÔNG ĐỦ ĐỂ CHẨN ĐOÁN	Lý do:
 		LÀNH TÍNH (BENIGN)	(ROM: 4% [2-7]; Bệnh nhi: 6% [0-27])
 		KHÔNG ĐIỂN HÌNH (ATYPIA OF UNDETERMINED SIGNIFICANCE)	(ROM: 22% [13-30]; Bệnh nhi: 28% [11-54])

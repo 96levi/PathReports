@@ -1,10 +1,9 @@
-https://tumourclassification.iarc.who.int/chapters/70/5		
-WHO Reporting System for Breast Cytopathology, 2026		
+WHO Reporting System for Breast Cytopathology, 2026		# https://tumourclassification.iarc.who.int/chapters/70/5	
 Thông tin lâm sàng & hình ảnh học:___		
 Loại bệnh phẩm:		
 Kết luận chẩn đoán		
 	Vị trí:	
-	Phân nhóm:	
+	Phân nhóm
 		KHÔNG ĐỦ ĐỂ CHẨN ĐOÁN	(ROM: 0-60.9%), lý do:
 		LÀNH TÍNH (BENIGN)	(ROM: 0-11.7%)
 		KHÔNG ĐIỂN HÌNH (ATYPICAL)	(ROM: 13–40%)

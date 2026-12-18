@@ -6,6 +6,7 @@ import {
   NoteSegment,
   OutputLine,
   PresetNodeState,
+  RomChoice,
   SavedPreset,
 } from '../models/checklist.model';
 
@@ -147,6 +148,32 @@ export function parseNoteSegments(note: string): NoteSegment[] {
 }
 
 /**
+ * Detects a multi-option '(ROM: opt1; opt2; ...)' pattern inside a label.
+ * Single-value ROM annotations without ';' return null and stay plain text.
+ */
+export function parseRomChoice(label: string): RomChoice | null {
+  const match = /\(ROM:\s*([^()]+;[^()]+)\)/i.exec(label);
+  if (!match || match.index === undefined) {
+    return null;
+  }
+
+  const options = match[1]
+    .split(';')
+    .map((opt) => opt.trim())
+    .filter((opt) => opt.length > 0);
+
+  if (options.length < 2) {
+    return null;
+  }
+
+  return {
+    before: label.slice(0, match.index),
+    options,
+    after: label.slice(match.index + match[0].length),
+  };
+}
+
+/**
  * Parses a pure-indentation .txt template into a recursive tree of ChecklistNode items.
  *
  * Rules:
@@ -193,12 +220,15 @@ export function parseChecklistText(rawText: string): ChecklistNode[] {
       stack.pop();
     }
 
+    const romChoice = parseRomChoice(label);
     const parent = stack.length > 0 ? stack[stack.length - 1].node : null;
     const node: ChecklistNode = {
       id: `node-${++idCounter}`,
       pathKey: '',
       label,
       note,
+      romChoice,
+      selectedRomIndex: 0,
       indent,
       rawIndent,
       depth: parent ? parent.depth + 1 : 0,
@@ -543,6 +573,21 @@ export class ChecklistService {
     );
   }
 
+  selectRomOption(id: string, index: number): void {
+    this.nodes.update((tree) =>
+      this.updateNodeById(tree, id, (node) => {
+        if (!node.romChoice || index < 0 || index >= node.romChoice.options.length) {
+          return node;
+        }
+        return {
+          ...node,
+          selectedRomIndex: index,
+          checked: true,
+        };
+      })
+    );
+  }
+
   resetSelections(): void {
     this.activePresetId.set(null);
     this.nodes.update((tree) => this.resetTree(tree));
@@ -603,8 +648,12 @@ export class ChecklistService {
     acc: Record<string, PresetNodeState>
   ): void {
     for (const node of nodes) {
-      if (node.checked || node.value.length > 0) {
-        acc[node.pathKey] = { checked: node.checked, value: node.value };
+      if (node.checked || node.value.length > 0 || node.selectedRomIndex !== 0) {
+        acc[node.pathKey] = {
+          checked: node.checked,
+          value: node.value,
+          ...(node.romChoice ? { selectedRomIndex: node.selectedRomIndex } : {}),
+        };
       }
       if (node.children.length > 0) {
         this.collectPresetEntries(node.children, acc);
@@ -618,14 +667,31 @@ export class ChecklistService {
   ): ChecklistNode[] {
     return nodes.map((node) => {
       const saved = entries[node.pathKey];
+      const maxIdx = node.romChoice ? node.romChoice.options.length - 1 : 0;
+      const savedRom =
+        saved?.selectedRomIndex !== undefined &&
+        saved.selectedRomIndex >= 0 &&
+        saved.selectedRomIndex <= maxIdx
+          ? saved.selectedRomIndex
+          : 0;
       return {
         ...node,
         checked: saved ? saved.checked : false,
         value: saved ? saved.value : '',
+        selectedRomIndex: savedRom,
         children:
           node.children.length > 0 ? this.applyPresetToTree(node.children, entries) : [],
       };
     });
+  }
+
+  private resolveNodeLabel(node: ChecklistNode): string {
+    if (!node.romChoice) {
+      return node.label;
+    }
+    const chosen =
+      node.romChoice.options[node.selectedRomIndex] ?? node.romChoice.options[0] ?? '';
+    return `${node.romChoice.before}(ROM: ${chosen})${node.romChoice.after}`;
   }
 
   private collectActiveLines(nodes: ChecklistNode[], acc: OutputLine[]): void {
@@ -634,18 +700,19 @@ export class ChecklistService {
         continue;
       }
 
+      const resolvedLabel = this.resolveNodeLabel(node);
       const trimmedVal = node.value.trim();
       const text = node.hasInput
         ? trimmedVal
-          ? `${node.label}: ${trimmedVal}`
-          : `${node.label}:`
-        : node.label;
+          ? `${resolvedLabel}: ${trimmedVal}`
+          : `${resolvedLabel}:`
+        : resolvedLabel;
 
       let boldText = '';
       let normalText = text;
       if (node.indent === 0) {
         if (node.hasInput) {
-          boldText = `${node.label}:`;
+          boldText = `${resolvedLabel}:`;
           normalText = trimmedVal ? ` ${trimmedVal}` : '';
         } else {
           boldText = text;
@@ -696,6 +763,7 @@ export class ChecklistService {
       ...node,
       checked: false,
       value: '',
+      selectedRomIndex: 0,
       children: node.children.length > 0 ? this.resetTree(node.children) : [],
     }));
   }

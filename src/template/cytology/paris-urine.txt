@@ -8,7 +8,7 @@ Loại bệnh phẩm:
 	
 Kết luận chẩn đoán:		
 	Vị trí:	
-	Phân nhóm:
+	Phân nhóm
 		KHÔNG ĐỦ ĐỂ CHẨN ĐOÁN	(ROHM: 0-16%), lý do: 
 		ÂM TÍNH VỚI CARCINOMA ĐƯỜNG NIỆU ĐỘ CAO (NEGATIVE FOR HGUC)	(ROHM: 8-24%)
 		ÂM TÍNH VỚI CARCINOMA ĐƯỜNG NIỆU ĐỘ CAO (NEGATIVE FOR HGUC)	(ROHM: 8-24%)

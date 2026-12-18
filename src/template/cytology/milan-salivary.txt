@@ -4,7 +4,7 @@ Loại bệnh phẩm:
 
 Kết luận chẩn đoán	
 	Vị trí:	
-	Phân nhóm:	
+	Phân nhóm
 		KHÔNG ĐỦ ĐỂ CHẨN ĐOÁN	(ROM: 15%), lý do:
 		KHÔNG TÂN SINH (NON-NEOPLASTIC)	(ROM: 11%)
 		KHÔNG ĐIỂN HÌNH (ATYPIA OF UNDETERMINED SIGNIFICANCE)	(ROM: 30%)

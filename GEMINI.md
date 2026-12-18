@@ -19,6 +19,7 @@
    - Any line ending with a trailing `:___` (colon followed by 3+ underscores) strips the trailing `:___` from its label and attaches a larger multi-line `<textarea>` (auto-checking the box when typed).
    - Any other line ending with a trailing colon (`:`) strips the trailing `:` from its label and attaches an inline `<input type="text">` next to its checkbox (auto-checking the box when typed). Colons inside the middle of a label are ignored.
 4. **Inline Notes (`#`):** Any text following `#` (outside of a URL) is stripped from the label and report output and shown via an interactive `(i)` hover icon next to the item; URLs inside notes render as clickable links opening in a new tab.
+5. **Selectable ROM Options (`(ROM: ...; ...)`):** Any line containing `(ROM: opt1; opt2; ...)` with semicolon-separated options renders each option as a clickable pill inline; clicking an option auto-checks the item and outputs only `(ROM: <selected>)` in the live preview, print view, and clipboard copy (and persists with saved presets).
 
 ## Interactive, Print & Rich Text Output Rules
 - **Branch Visibility:** Child nodes stay hidden until every ancestor checkbox above them is checked.

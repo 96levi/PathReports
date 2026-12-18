@@ -93,5 +93,19 @@ export const TEMPLATE_CATALOG: readonly TemplateCatalogItem[] = [
     category: "Histology",
     fileName: "appendix.txt",
     load: () => import('./templates/histology/appendix').then((m) => m.default),
+  },
+  {
+    id: "histology/thyroid",
+    name: "Thyroid",
+    category: "Histology",
+    fileName: "thyroid.txt",
+    load: () => import('./templates/histology/thyroid').then((m) => m.default),
+  },
+  {
+    id: "histology/uterine-sarcoma",
+    name: "Uterine Sarcoma",
+    category: "Histology",
+    fileName: "uterine-sarcoma.txt",
+    load: () => import('./templates/histology/uterine-sarcoma').then((m) => m.default),
   }
 ];

@@ -4,7 +4,7 @@ Loại bệnh phẩm:
 
 Kết luận chẩn đoán:		
 	Vị trí:	
-	Phân nhóm:
+	Phân nhóm
 		KHÔNG ĐỦ ĐỂ CHẨN ĐOÁN	(ROM: 17% ± 8.9%), lý do:
 		ÂM TÍNH VỚI U ÁC (NEGATIVE FOR MALIGNANCY)	(ROM: 21% ± 0.3%)
 		KHÔNG ĐIỂN HÌNH (ATYPICAL)	(ROM: 66% ± 10.6%)

@@ -1,5 +1,14 @@
 export type ChecklistInputType = 'none' | 'text' | 'textarea';
 
+export interface RomChoice {
+  /** Text preceding the (ROM: ...) group */
+  before: string;
+  /** Semicolon-separated selectable ROM options */
+  options: string[];
+  /** Text following the closing ')' of (ROM: ...) */
+  after: string;
+}
+
 export interface ChecklistNode {
   /** Unique stable identifier for tracking in @for loops and state updates */
   id: string;
@@ -9,6 +18,10 @@ export interface ChecklistNode {
   label: string;
   /** Optional inline reference note parsed from text after '#' (shown on hover via (i), omitted from report output) */
   note: string;
+  /** Parsed multi-option (ROM: opt1; opt2; ...) metadata when present */
+  romChoice: RomChoice | null;
+  /** Index of the currently selected ROM option (when romChoice is present) */
+  selectedRomIndex: number;
   /** Normalized leading space count (tabs normalized to 8 spaces) */
   indent: number;
   /** Exact normalized leading spaces string (tabs normalized to 8 spaces) */
@@ -30,6 +43,7 @@ export interface ChecklistNode {
 export interface PresetNodeState {
   checked: boolean;
   value: string;
+  selectedRomIndex?: number;
 }
 
 export interface SavedPreset {

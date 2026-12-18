@@ -1,0 +1,341 @@
+TÓM TẮT CA BỆNH: (Tuyến giáp) 									
+	Tiêu chuẩn: AJCC-UICC 8 									
+	CAP v4.4.0.0 #	https://www.cap.org/wp-content/uploads/2026/07/Thyroid_4.4.0.0.REL_CAPCP.pdf?download=true								
+									
+THÔNG TIN LÂM SÀNG - CẬN LÂM SÀNG									
+	+Các yếu tố nguy cơ 									
+		Phơi nhiễm bức xạ: 								
+		Tiền sử gia đình mắc ung thư tuyến giáp: 								
+		Khác: 								
+	+Chẩn đoán sinh thiết trước phẫu thuật: 									
+	+Kết quả dấu ấn huyết thanh trước phẫu thuật: 									
+	+Kết quả dấu ấn huyết thanh sau phẫu thuật: 									
+	+Tiền sử lâm sàng: 									
+
+MẪU BỆNH PHẨM									
+	Phẫu thuật: 									
+		Cắt một phần thùy phải
+		Cắt một phần thùy trái
+		Cắt một phần: 
+		Cắt thùy phải
+		Cắt thùy trái
+		Cắt thùy phải kèm cắt eo
+		Cắt thùy trái kèm cắt eo
+		Cắt thùy phải kèm eo và một phần thùy trái
+		Cắt thùy trái kèm eo và một phần thùy phải
+		Cắt toàn bộ tuyến giáp
+		Hoàn thiện cắt toàn bộ tuyến giáp (phẫu thuật lại)
+		Khác: 
+		Không có thông tin
+	
+ĐẠI THỂ									
+	Bệnh phẩm:									
+	Tổn thương:									
+	Mã màu mực:									
+	Mã block:									
+
+KHỐI U								
+	Số lượng khối u:
+		Đơn ổ
+		Đa ổ, số lượng: 
+		Không thể xác định: 
+	Đặc điểm khối u									# Đối với nhiều khối u cùng dòng tế bào (ví dụ: carcinoma tuyến giáp thể nhú đa ổ, carcinoma tuyến giáp thể nang, v.v.), có thể chọn lặp lại 10 yếu tố sau (Vị trí u, Loại và phân nhóm mô học, Kích thước u, Hoạt động tăng sinh u, Hoại tử u, Xâm nhập mạch máu, Xâm nhập bạch huyết, Xâm nhập thần kinh, Xâm lấn ngoài tuyến giáp, và Tình trạng diện cắt) cho các khối u có ý nghĩa lâm sàng. Đối với carcinoma tuyến giáp thể tủy, vui lòng sử dụng báo cáo tóm tắt riêng.
+		Mã khối u: 								# chỉ yêu cầu đối với các trường hợp có nhiều u
+		Vị trí khối u: 		
+			Thùy phải
+			Thùy trái
+			Eo
+			Thùy tháp
+			Khác: 
+			Không thể xác định: 			
+		Kích thước khối u (cm): 								
+		Phân loại mô học:								
+			U tuyến giáp nguồn gốc tế bào nang tuyến nguy cơ thấp (Low-risk follicular cell-derived thyroid neoplasms)							
+				U tuyến giáp thể nang có tiềm năng ác tính chưa rõ (Thyroid follicular tumor of uncertain malignant potential)						
+				U tuyến giáp biệt hóa tốt có tiềm năng ác tính chưa rõ (Thyroid well-differentiated tumor of uncertain malignant potential)						
+				U bè hyalin hóa (Hyalinizing trabecular tumor)						
+				U tuyến giáp thể nang không xâm lấn với đặc điểm nhân giống nhú (NIFTP)						
+				U tuyến giáp nguồn gốc tế bào nang tuyến nguy cơ thấp khác: 						
+			U tuyến giáp ác tính nguồn gốc tế bào nang tuyến (Malignant follicular cell-derived thyroid neoplasms)							
+				Carcinoma tuyến giáp thể nang (Follicular thyroid carcinoma)						
+					Carcinoma thể nang xâm nhập tối thiểu (Minimally invasive subtype)					
+					Carcinoma thể nang có vỏ bao xâm nhập mạch (Encapsulated angioinvasive subtype)					
+					Carcinoma thể nang xâm nhập rộng rãi (Widely invasive subtype)					
+					Carcinoma tuyến giáp thể nang khác: 					
+				Carcinoma tuyến giáp thể nhú biến thể nang có vỏ bao xâm nhập (Invasive encapsulated follicular variant papillary thyroid carcinoma)						
+					Carcinoma thể nhú biến thể nang xâm nhập tối thiểu (Minimally invasive subtype)					
+					Carcinoma thể nhú biến thể nang tế bào ưa toan xâm nhập tối thiểu (Minimally invasive subtype)					
+					Carcinoma thể nhú biến thể nang có vỏ bao xâm nhập mạch (Encapsulated angioinvasive subtype)					
+					Carcinoma thể nhú biến thể nang tế bào ưa toan có vỏ bao xâm nhập mạch (Encapsulated angioinvasive subtype)					
+					Carcinoma thể nhú biến thể nang xâm nhập rộng rãi (Widely invasive subtype)					
+					Carcinoma thể nhú biến thể nang tế bào ưa toan xâm nhập rộng rãi (Widely invasive subtype)					
+					Carcinoma tuyến giáp thể nhú biến thể nang có vỏ bao xâm nhập khác <ghi rõ>: ________					
+				Carcinoma tuyến giáp thể nhú (Papillary thyroid carcinomas)						# Tất cả các vi carcinoma thể nhú (nhỏ hơn hoặc bằng 1 cm) nên được phân nhóm dựa trên ấn bản thứ 5 của phân loại u tuyến giáp của WHO. Vi carcinoma thể nhú không đứng một mình như một phân nhóm và không nên được sử dụng một mình mà không có định danh phân nhóm.
+					Carcinoma thể nhú kinh điển (Classic subtype)					
+					Carcinoma thể nhú kinh điển có vỏ bao (Encapsulated classic subtype)					
+					Carcinoma thể nhú kinh điển tế bào ưa toan (Oncocytic classic subtype)					
+					Carcinoma thể nhú dạng nang thâm nhiễm (Infiltrative follicular subtype)					
+					Carcinoma thể nhú tế bào cao (Tall cell subtype)					
+					Carcinoma thể nhú tế bào đinh tán (Hobnail subtype)					
+					Carcinoma thể nhú tế bào trụ (Columnar cell subtype)					
+					Carcinoma thể nhú tế bào sáng (Clear cell subtype)					
+					Carcinoma thể nhú tế bào hình thoi (Spindle cell subtype)					
+					Carcinoma thể nhú đặc (Solid subtype)					
+					Carcinoma thể nhú xơ hóa lan tỏa (Diffuse sclerosing subtype)					
+					Carcinoma thể nhú với mô đệm dạng u xơ / viêm cân mạc / dạng desmoid					
+					Carcinoma thể nhú giống u Warthin (Warthin-like subtype)					
+					Carcinoma thể nhú, thể khác:  					
+				Carcinoma tế bào ưa toan của tuyến giáp (Oncocytic carcinoma of the thyroid)						
+					Carcinoma tế bào ưa toan xâm nhập tối thiểu (Minimally invasive subtype)					
+					Carcinoma tế bào ưa toan có vỏ bao xâm nhập mạch (Encapsulated angioinvasive subtype)					
+					Carcinoma tế bào ưa toan xâm nhập rộng rãi (Widely invasive subtype)					
+					Carcinoma tế bào ưa toan, loại khác: 					
+				Carcinoma tuyến giáp biệt hóa nguồn gốc tế bào nang tuyến độ cao (High-grade follicular cell-derived differentiated thyroid carcinoma)						
+					Carcinoma tuyến giáp thể nang độ cao: 					
+					Carcinoma tuyến giáp thể nhú biến thể nang có vỏ bao xâm nhập độ cao: 					
+					Carcinoma tuyến giáp thể nhú độ cao: 					
+					Carcinoma tế bào ưa toan của tuyến giáp độ cao: 					
+					Carcinoma tuyến giáp biệt hóa độ cao, NOS					
+				Carcinoma tuyến giáp kém biệt hóa (Poorly differentiated thyroid carcinoma)						
+					Carcinoma tuyến giáp kém biệt hóa, NOS					
+					Carcinoma tuyến giáp kém biệt hóa tế bào ưa toan					
+					Carcinoma tuyến giáp kém biệt hóa, loại khác: 					
+				Carcinoma tuyến giáp không biệt hóa nguồn gốc tế bào nang tuyến (Anaplastic follicular cell-derived thyroid carcinoma)						# Trước đây được gọi là carcinoma tế bào vảy của tuyến giáp, hiện được coi là một mô hình hình thái của carcinoma tuyến giáp không biệt hóa trong ấn bản thứ 5 của phân loại u tuyến giáp của WHO.
+					Carcinoma tuyến giáp không biệt hóa, NOS					
+					Carcinoma tuyến giáp không biệt hóa, khu trú hoặc chiếm thành phần nhỏ không xâm lấn ra ngoài tuyến giáp					
+					Carcinoma tuyến giáp không biệt hóa, thành phần chính					
+					Carcinoma tuyến giáp không biệt hóa nguồn gốc tế bào nang tuyến khác: 					
+				U tuyến giáp ác tính nguồn gốc tế bào nang tuyến khác: 						
+			Carcinoma tuyến giáp nguồn gốc tế bào C (C cell-derived thyroid carcinoma)							
+				Carcinoma tuyến giáp thể tủy (Medullary thyroid carcinoma)						
+				Carcinoma tuyến giáp thể tủy khác: 						
+			Carcinoma tuyến giáp hỗn hợp nguồn gốc tế bào nang tuyến và tủy (Mixed medullary and follicular cell-derived thyroid carcinomas)							
+				Hỗn hợp carcinoma thể tủy và carcinoma tuyến giáp thể nang: 						
+				Hỗn hợp carcinoma thể tủy và carcinoma thể nhú biến thể nang: 						
+				Hỗn hợp carcinoma thể tủy và carcinoma tuyến giáp thể nhú: 						
+				Carcinoma tuyến giáp hỗn hợp nguồn gốc tế bào nang tuyến và tủy khác: 						
+			Carcinoma tuyến giáp kiểu tuyến nước bọt (Salivary gland-type carcinomas of the thyroid)							
+				Carcinoma biểu bì nhầy của tuyến giáp (Mucoepidermoid carcinoma of the thyroid gland)						
+				Carcinoma chế tiết kiểu tuyến nước bọt (Secretory carcinoma of salivary gland type)						
+				Carcinoma tuyến giáp kiểu tuyến nước bọt khác: 						
+			U tuyến ức trong tuyến giáp (Thymic neoplasms within the thyroid)							
+				Họ u tuyến ức: 						
+				Họ carcinoma tuyến ức: 						
+				U biểu mô hình thoi với các yếu tố giống tuyến ức (SETTLE)						
+				U tuyến ức trong tuyến giáp khác: 						
+			U tuyến giáp chưa rõ nguồn gốc tế bào (Thyroid neoplasms of uncertain cytogenesis)							
+				Carcinoma tuyến giáp dạng sàng-dâu tằm (Cribriform-morular thyroid carcinoma)						
+				Carcinoma biểu bì nhầy xơ hóa kèm tăng bạch cầu ái toan (SMECE)						
+				U tuyến giáp chưa rõ nguồn gốc tế bào khác: 						
+			U tuyến giáp phôi, u nguyên bào tuyến giáp (Embryonal thyroid neoplasm, thyroblastoma)							
+			Loại mô học khác: 							
+			U tuyến giáp ác tính, không thể xác định loại: 							
+			+Bàn luận về mô học: 							
+		Hoạt động tăng sinh u								
+			Tỷ lệ phân bào: 	
+				Dưới 3 nhân chia trên 2 mm²
+				Từ 3 đến dưới 5 nhân chia trên 2 mm²
+				Từ 5 nhân chia trở lên trên 2 mm²
+				Khác: 
+				Không thể xác định: 
+			+Ghi rõ mật độ nhân chia trên 2 mm²: 							
+			Chỉ số Ki-67: 							# Báo cáo chỉ số tăng sinh Ki-67 là bắt buộc đối với tất cả các carcinoma tuyến giáp thể tủy cũng như thành phần carcinoma tuyến giáp thể tủy trong các carcinoma tuyến giáp hỗn hợp nguồn gốc tế bào nang và tủy. Việc đánh giá sự tăng sinh Ki-67 nên tuân theo hướng dẫn của IARC / WHO. Không cho phép ước lượng bằng mắt thường dựa trên kiểm tra vi thể thường quy (còn gọi là eyeballing).
+				Không áp dụng
+				Tỷ lệ (%): 
+				Đang chờ kết quả: 
+				Phương pháp tính:
+					Đếm thủ công
+					Phân tích hình ảnh tự động
+					Khác: 
+		Hoại tử u:
+			Không tìm thấy
+			Có
+			Khác: 
+			Không thể xác định: 
+		Xâm nhập mạch máu: 								# Trước đây, ít hơn 4 mạch máu bị xâm nhập được coi là khu trú và từ 4 mạch máu trở lên được gọi là xâm nhập mạch máu lan rộng trong các carcinoma tuyến giáp nguồn gốc tế bào nang. Tuy nhiên, ấn bản thứ 5 của phân loại WHO đã đặt câu hỏi về tính hợp lệ của điểm cắt được áp dụng cho sự phân biệt này. Vì lý do này, các nhà giải phẫu bệnh được khuyến khích ghi lại mức độ xâm nhập mạch máu dựa trên số lượng mạch máu bị xâm nhập.
+			Không tìm thấy
+			Có, ghi rõ mức độ/số lượng: 
+			Có, mức độ không được ghi rõ
+			Có, mức độ không thể xác định: 
+			Không thể xác định được: 
+		Xâm nhập bạch huyết: 								
+			Không tìm thấy
+			Có
+			Không thể xác định được: 
+		Xâm nhập quanh thần kinh: 
+			Không tìm thấy
+			Có
+			Không thể xác định được: 		
+		Xâm lấn ngoài tuyến giáp: 								
+			Không tìm thấy							
+			Có, chỉ xâm lấn vi thể vào cơ dưới xương móng (strap muscle), không có bằng chứng lâm sàng / đại thể về sự xâm lấn							
+			Có, xác nhận trên lâm sàng / đại thể VÀ mô học							
+				Chỉ xâm lấn các cơ dưới xương móng (strap muscle) (tức là pT3b)						
+				Xâm lấn mô mềm dưới da, thanh quản, khí quản, thực quản hoặc thần kinh thanh quản quặt ngược (tức là pT4a)						
+				Xâm lấn cân trước sống hoặc bao quanh động mạch cảnh hoặc các mạch máu trung thất (tức là pT4b)						
+			Diện cắt có u, không thấy xâm lấn ngoài tuyến giáp vi thể (xâm lấn cơ dưới xương móng) trên các lát cắt được kiểm tra, và KHÔNG CÓ bằng chứng lâm sàng (trong mổ và / hoặc chẩn đoán hình ảnh) hoặc đại thể về xâm lấn ngoài tuyến giáp							
+			Diện cắt có u, không thấy xâm lấn ngoài tuyến giáp đại thể / vi thể (xâm lấn cơ dưới xương móng) trên các lát cắt được kiểm tra, và CÓ bằng chứng lâm sàng (trong mổ và / hoặc chẩn đoán hình ảnh) về xâm lấn ngoài tuyến giáp: 							
+			Diện cắt có u, không thấy xâm lấn ngoài tuyến giáp đại thể / vi thể trên các lát cắt được kiểm tra, và không có dữ liệu được ghi lại về bằng chứng lâm sàng (trong mổ và / hoặc chẩn đoán hình ảnh) về xâm lấn ngoài tuyến giáp							
+			Khác: 							
+			Không thể xác định được: 							
+		+Bàn luận về khối u: 		
+	Tình trạng diện cắt								
+			Tất cả các diện cắt âm tính với carcinoma							
+				+Khoảng cách từ Carcinoma xâm nhập đến diện cắt gần nhất (mm): 						
+			Có carcinoma tại diện cắt: 							
+			Khác: 							
+			Không thể xác định được: 							
+			+Bàn luận về diện cắt: 							
+	
+HẠCH VÙNG									
+	Tình trạng hạch vùng									
+		Không áp dụng (không có hạch vùng được gửi hoặc tìm thấy)								
+		Có hạch vùng								
+			Tất cả các hạch vùng âm tính với u							
+			Có u trong (các) hạch vùng							
+				Số lượng hạch có u: 						
+				(Các) nhóm hạch bị xâm nhập: 
+					Nhóm VI - trước khí quản, cạnh khí quản và trước thanh quản / Delphian, quanh tuyến giáp (nạo vét khoang trung tâm)
+					Nhóm VII (hạch trung thất trên)
+					Nhóm I bên phải
+					Nhóm II bên phải
+					Nhóm III bên phải
+					Nhóm IV bên phải
+					Nhóm V bên phải
+					Nhóm I bên trái
+					Nhóm II bên trái
+					Nhóm III bên trái
+					Nhóm IV bên trái
+					Nhóm V bên trái
+					Khác: 
+					Không thể xác định: 					
+				Kích thước ổ di căn lớn nhất (cm): 						
+				Xâm nhập ra ngoài vỏ bao hạch (ENE):
+					Không tìm thấy
+					Có
+					Không thể xác định được:
+			Khác: 							
+			Không thể xác định được: 							
+			Số lượng hạch được khảo sát: 							
+				(Các) nhóm hạch được khảo sát:
+					Nhóm VI - trước khí quản, cạnh khí quản và trước thanh quản / Delphian, quanh tuyến giáp (nạo vét khoang trung tâm)
+					Nhóm VII (hạch trung thất trên)
+					Nhóm I bên phải
+					Nhóm II bên phải
+					Nhóm III bên phải
+					Nhóm IV bên phải
+					Nhóm V bên phải
+					Nhóm I bên trái
+					Nhóm II bên trái
+					Nhóm III bên trái
+					Nhóm IV bên trái
+					Nhóm V bên trái
+					Khác: 
+					Không thể xác định:				
+	+Bàn luận về hạch vùng: 									
+	
+DI CĂN XA									
+	(Các) vị trí di căn xa, nếu có: 
+		Không áp dụng
+		Phổi:
+		Xương: 
+		Khác: 
+		Không thể xác định: 
+		
+PHÂN LOẠI GIAI ĐOẠN BỆNH HỌC pTNM (AJCC 8th)									
+	Việc báo cáo các phân loại pT, pN và (khi áp dụng) pM dựa trên thông tin có sẵn cho bác sĩ giải phẫu bệnh tại thời điểm phát hành báo cáo. Theo AJCC (Chương 1, Ấn bản thứ 8), trách nhiệm của bác sĩ điều trị là thiết lập giai đoạn bệnh học cuối cùng dựa trên tất cả các thông tin thích hợp, bao gồm nhưng có thể không giới hạn ở báo cáo giải phẫu bệnh này.
+	Phân loại sửa đổi:
+		Không áp dụng
+		y (sau điều trị tân bổ trợ)
+		r (tái phát)
+	pT									# Các carcinoma kiểu tuyến nước bọt, u tuyến ức trong tuyến giáp và carcinoma tuyến giáp chưa rõ nguồn gốc tế bào có thể được phân giai đoạn bằng lược đồ này, thừa nhận sự thiếu xác nhận cho các u tân sinh như vậy. Các u tuyến giáp nguồn gốc tế bào nang nguy cơ thấp không bắt buộc phải phân giai đoạn.
+		Đối với các u tuyến giáp ác tính nguồn gốc tế bào nang tuyến								# Không có phân loại carcinoma tại chỗ (pTis) đối với carcinoma tuyến giáp."
+			pT chưa được xác định (không thể xác định dựa trên thông tin bệnh học hiện có)							
+			pT0: Không có bằng chứng về u nguyên phát							
+			pT1: Kích thước u nhỏ hơn hoặc bằng 2 cm ở chiều lớn nhất, giới hạn trong tuyến giáp							
+				pT1a: U nhỏ hơn hoặc bằng 1 cm ở chiều lớn nhất, giới hạn trong tuyến giáp.						
+				pT1b: U lớn hơn 1 cm nhưng nhỏ hơn hoặc bằng 2 cm ở chiều lớn nhất, giới hạn trong tuyến giáp						
+				pT1 (không thể xác định phân nhóm)						
+			pT2: U lớn hơn 2 cm nhưng nhỏ hơn hoặc bằng 4 cm ở chiều lớn nhất, giới hạn trong tuyến giáp							
+			pT3: U lớn hơn 4 cm giới hạn trong tuyến giáp, hoặc xâm lấn ngoài tuyến giáp đại thể chỉ xâm lấn các cơ dưới xương móng							
+				pT3a: U lớn hơn 4 cm giới hạn trong tuyến giáp						
+				pT3b: Xâm lấn ngoài tuyến giáp đại thể chỉ xâm lấn các cơ dưới xương móng (cơ ức móng, cơ ức giáp, cơ giáp móng, hoặc cơ vai móng) từ một khối u có kích thước bất kỳ						
+				pT3 (không thể xác định phân nhóm)						
+			pT4: Bao gồm xâm lấn ngoài tuyến giáp đại thể vượt ra ngoài các cơ dưới xương móng							
+				pT4a: Xâm lấn ngoài tuyến giáp đại thể vào mô mềm dưới da, thanh quản, khí quản, thực quản, hoặc thần kinh thanh quản quặt ngược từ một khối u có kích thước bất kỳ						
+				pT4b: Xâm lấn ngoài tuyến giáp đại thể vào cân trước sống hoặc bao quanh động mạch cảnh hoặc các mạch máu trung thất từ một khối u có kích thước bất kỳ						
+				pT4 (không thể xác định phân nhóm)						
+			Hậu tố T:
+				Không áp dụng
+				(m) nhiều u nguyên phát đồng thời trong một cơ quan
+		Đối với carcinoma tuyến giáp thể tủy								
+			pT chưa được xác định (không thể xác định dựa trên thông tin bệnh học hiện có)							
+			pT0: Không có bằng chứng về u nguyên phát							
+			pT1: Kích thước u nhỏ hơn hoặc bằng 2 cm ở chiều lớn nhất, giới hạn trong tuyến giáp							
+				pT1a: U nhỏ hơn hoặc bằng 1 cm ở chiều lớn nhất, giới hạn trong tuyến giáp.						
+				pT1b: U lớn hơn 1 cm nhưng nhỏ hơn hoặc bằng 2 cm ở chiều lớn nhất, giới hạn trong tuyến giáp						
+				pT1 (không thể xác định phân nhóm)						
+			pT2: U lớn hơn 2 cm nhưng nhỏ hơn hoặc bằng 4 cm ở chiều lớn nhất, giới hạn trong tuyến giáp							
+			pT3: U lớn hơn 4 cm hoặc có xâm lấn ngoài tuyến giáp							
+				pT3a: U lớn hơn 4 cm ở chiều lớn nhất giới hạn trong tuyến giáp						
+				pT3b: U kích thước bất kỳ có xâm lấn ngoài tuyến giáp đại thể chỉ xâm lấn các cơ dưới xương móng (cơ ức móng, cơ ức giáp, cơ giáp móng, hoặc cơ vai móng)						
+				pT3 (không thể xác định phân nhóm)						
+			pT4: Bệnh tiến triển							
+				pT4a: Bệnh tiến triển vừa; u kích thước bất kỳ với xâm lấn ngoài tuyến giáp đại thể vào các mô lân cận vùng cổ, bao gồm mô mềm dưới da, thanh quản, khí quản, thực quản, hoặc thần kinh thanh quản quặt ngược						
+				pT4b: Bệnh rất tiến triển; u kích thước bất kỳ xâm lấn về phía cột sống hoặc vào các mạch máu lớn lân cận, xâm lấn ngoài tuyến giáp đại thể vào cân trước sống, hoặc bao quanh động mạch cảnh hoặc các mạch máu trung thất						
+				pT4 (không thể xác định phân nhóm)						
+			Hậu tố T: 	
+				Không áp dụng
+				(m) nhiều u nguyên phát đồng thời trong một cơ quan
+	pN									
+		pN chưa được xác định (không có hạch được gửi hoặc tìm thấy)								
+		pN chưa được xác định (không thể xác định dựa trên thông tin bệnh học hiện có)								
+		pN0: Không có bằng chứng di căn hạch vùng								
+			pN0a: Một hoặc nhiều hạch bạch huyết lành tính đã được xác nhận bằng tế bào học hoặc mô học							
+			pN0 (không thể xác định phân nhóm)							
+										
+		pN1: Di căn hạch vùng								
+			pN1a: Di căn hạch nhóm VI hoặc VII (trước khí quản, cạnh khí quản, hoặc trước thanh quản / Delphian, hoặc trung thất trên). Có thể là bệnh một bên hoặc hai bên.							
+			pN1b: Di căn hạch cổ bên cùng bên, hai bên, hoặc đối bên (nhóm I, II, III, IV, hoặc V) hoặc hạch sau họng							
+			pN1 (không thể xác định phân nhóm)							
+	pM									
+		Không áp dụng - pM không thể xác định từ bệnh phẩm được gửi								
+		pM1: Di căn xa								
+									
+CÁC TỔN THƯƠNG KHÁC									
+	+Các tổn thương khác: 									
+		Không tìm thấy								
+		U tuyến nang (Follicular adenoma)								
+		U tuyến nang với cấu trúc nhú								
+		U tuyến tế bào ưa toan (Oncocytic adenoma)								
+		Bệnh nốt nang tuyến giáp (Thyroid follicular nodular disease)								
+		Tăng sản lan tỏa (Bệnh Graves)								
+		Viêm tuyến giáp: 								
+		Có tuyến cận giáp								
+			+Số lượng: 							
+			+Vị trí tuyến cận giáp: 
+				Trái trên
+				Trái dưới
+				Phải trên
+				Phải dưới
+				Khác: 
+			Trái trên							
+			Trái dưới							
+			Phải trên							
+			Phải dưới							
+			Khác: 							
+			+Đặc điểm tuyến cận giáp: 	
+				Trong giới hạn bình thường
+				Giàu tế bào / Quá sản tế bào (Hypercellular)
+				Khác: 
+			Trong giới hạn bình thường							
+			Giàu tế bào / Quá sản tế bào (Hypercellular)							
+			Khác: 							
+		Tăng sản tế bào C: 								# ghi rõ loại và tính chất ổ
+		Khác: 								
+
+CÁC XÉT NGHIỆM ĐẶC BIỆT									# Để báo cáo kết quả xét nghiệm phân tử và các xét nghiệm dấu ấn sinh học ung thư khác, nên sử dụng Mẫu Báo cáo Dấu ấn Sinh học Tuyến giáp của CAP. Các xét nghiệm dấu ấn sinh học đang chờ kết quả nên được liệt kê trong phần Bàn luận/Ghi chú của báo cáo này.
+	Các xét nghiệm đặc biệt: 									
+
+BÀN LUẬN / GHI CHÚ								
+	Ghi chú: 									

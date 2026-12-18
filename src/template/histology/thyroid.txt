@@ -1,4 +1,4 @@
-TÓM TẮT CA BỆNH: (Tuyến giáp) 									
+TÓM TẮT CA BỆNH: (TUYẾN GIÁP) 									
 	Tiêu chuẩn: AJCC-UICC 8 									
 	CAP v4.4.0.0 #	https://www.cap.org/wp-content/uploads/2026/07/Thyroid_4.4.0.0.REL_CAPCP.pdf?download=true								
 									
@@ -253,18 +253,18 @@ PHÂN LOẠI GIAI ĐOẠN BỆNH HỌC pTNM (AJCC 8th)
 			pT chưa được xác định (không thể xác định dựa trên thông tin bệnh học hiện có)							
 			pT0: Không có bằng chứng về u nguyên phát							
 			pT1: Kích thước u nhỏ hơn hoặc bằng 2 cm ở chiều lớn nhất, giới hạn trong tuyến giáp							
-				pT1a: U nhỏ hơn hoặc bằng 1 cm ở chiều lớn nhất, giới hạn trong tuyến giáp.						
-				pT1b: U lớn hơn 1 cm nhưng nhỏ hơn hoặc bằng 2 cm ở chiều lớn nhất, giới hạn trong tuyến giáp						
-				pT1 (không thể xác định phân nhóm)						
+			pT1a: U nhỏ hơn hoặc bằng 1 cm ở chiều lớn nhất, giới hạn trong tuyến giáp.						
+			pT1b: U lớn hơn 1 cm nhưng nhỏ hơn hoặc bằng 2 cm ở chiều lớn nhất, giới hạn trong tuyến giáp						
+			pT1 (không thể xác định phân nhóm)						
 			pT2: U lớn hơn 2 cm nhưng nhỏ hơn hoặc bằng 4 cm ở chiều lớn nhất, giới hạn trong tuyến giáp							
 			pT3: U lớn hơn 4 cm giới hạn trong tuyến giáp, hoặc xâm lấn ngoài tuyến giáp đại thể chỉ xâm lấn các cơ dưới xương móng							
-				pT3a: U lớn hơn 4 cm giới hạn trong tuyến giáp						
-				pT3b: Xâm lấn ngoài tuyến giáp đại thể chỉ xâm lấn các cơ dưới xương móng (cơ ức móng, cơ ức giáp, cơ giáp móng, hoặc cơ vai móng) từ một khối u có kích thước bất kỳ						
-				pT3 (không thể xác định phân nhóm)						
+			pT3a: U lớn hơn 4 cm giới hạn trong tuyến giáp						
+			pT3b: Xâm lấn ngoài tuyến giáp đại thể chỉ xâm lấn các cơ dưới xương móng (cơ ức móng, cơ ức giáp, cơ giáp móng, hoặc cơ vai móng) từ một khối u có kích thước bất kỳ						
+			pT3 (không thể xác định phân nhóm)						
 			pT4: Bao gồm xâm lấn ngoài tuyến giáp đại thể vượt ra ngoài các cơ dưới xương móng							
-				pT4a: Xâm lấn ngoài tuyến giáp đại thể vào mô mềm dưới da, thanh quản, khí quản, thực quản, hoặc thần kinh thanh quản quặt ngược từ một khối u có kích thước bất kỳ						
-				pT4b: Xâm lấn ngoài tuyến giáp đại thể vào cân trước sống hoặc bao quanh động mạch cảnh hoặc các mạch máu trung thất từ một khối u có kích thước bất kỳ						
-				pT4 (không thể xác định phân nhóm)						
+			pT4a: Xâm lấn ngoài tuyến giáp đại thể vào mô mềm dưới da, thanh quản, khí quản, thực quản, hoặc thần kinh thanh quản quặt ngược từ một khối u có kích thước bất kỳ						
+			pT4b: Xâm lấn ngoài tuyến giáp đại thể vào cân trước sống hoặc bao quanh động mạch cảnh hoặc các mạch máu trung thất từ một khối u có kích thước bất kỳ						
+			pT4 (không thể xác định phân nhóm)						
 			Hậu tố T:
 				Không áp dụng
 				(m) nhiều u nguyên phát đồng thời trong một cơ quan
@@ -272,18 +272,18 @@ PHÂN LOẠI GIAI ĐOẠN BỆNH HỌC pTNM (AJCC 8th)
 			pT chưa được xác định (không thể xác định dựa trên thông tin bệnh học hiện có)							
 			pT0: Không có bằng chứng về u nguyên phát							
 			pT1: Kích thước u nhỏ hơn hoặc bằng 2 cm ở chiều lớn nhất, giới hạn trong tuyến giáp							
-				pT1a: U nhỏ hơn hoặc bằng 1 cm ở chiều lớn nhất, giới hạn trong tuyến giáp.						
-				pT1b: U lớn hơn 1 cm nhưng nhỏ hơn hoặc bằng 2 cm ở chiều lớn nhất, giới hạn trong tuyến giáp						
-				pT1 (không thể xác định phân nhóm)						
+			pT1a: U nhỏ hơn hoặc bằng 1 cm ở chiều lớn nhất, giới hạn trong tuyến giáp.						
+			pT1b: U lớn hơn 1 cm nhưng nhỏ hơn hoặc bằng 2 cm ở chiều lớn nhất, giới hạn trong tuyến giáp						
+			pT1 (không thể xác định phân nhóm)						
 			pT2: U lớn hơn 2 cm nhưng nhỏ hơn hoặc bằng 4 cm ở chiều lớn nhất, giới hạn trong tuyến giáp							
 			pT3: U lớn hơn 4 cm hoặc có xâm lấn ngoài tuyến giáp							
-				pT3a: U lớn hơn 4 cm ở chiều lớn nhất giới hạn trong tuyến giáp						
-				pT3b: U kích thước bất kỳ có xâm lấn ngoài tuyến giáp đại thể chỉ xâm lấn các cơ dưới xương móng (cơ ức móng, cơ ức giáp, cơ giáp móng, hoặc cơ vai móng)						
-				pT3 (không thể xác định phân nhóm)						
+			pT3a: U lớn hơn 4 cm ở chiều lớn nhất giới hạn trong tuyến giáp						
+			pT3b: U kích thước bất kỳ có xâm lấn ngoài tuyến giáp đại thể chỉ xâm lấn các cơ dưới xương móng (cơ ức móng, cơ ức giáp, cơ giáp móng, hoặc cơ vai móng)						
+			pT3 (không thể xác định phân nhóm)						
 			pT4: Bệnh tiến triển							
-				pT4a: Bệnh tiến triển vừa; u kích thước bất kỳ với xâm lấn ngoài tuyến giáp đại thể vào các mô lân cận vùng cổ, bao gồm mô mềm dưới da, thanh quản, khí quản, thực quản, hoặc thần kinh thanh quản quặt ngược						
-				pT4b: Bệnh rất tiến triển; u kích thước bất kỳ xâm lấn về phía cột sống hoặc vào các mạch máu lớn lân cận, xâm lấn ngoài tuyến giáp đại thể vào cân trước sống, hoặc bao quanh động mạch cảnh hoặc các mạch máu trung thất						
-				pT4 (không thể xác định phân nhóm)						
+			pT4a: Bệnh tiến triển vừa; u kích thước bất kỳ với xâm lấn ngoài tuyến giáp đại thể vào các mô lân cận vùng cổ, bao gồm mô mềm dưới da, thanh quản, khí quản, thực quản, hoặc thần kinh thanh quản quặt ngược						
+			pT4b: Bệnh rất tiến triển; u kích thước bất kỳ xâm lấn về phía cột sống hoặc vào các mạch máu lớn lân cận, xâm lấn ngoài tuyến giáp đại thể vào cân trước sống, hoặc bao quanh động mạch cảnh hoặc các mạch máu trung thất						
+			pT4 (không thể xác định phân nhóm)						
 			Hậu tố T: 	
 				Không áp dụng
 				(m) nhiều u nguyên phát đồng thời trong một cơ quan
@@ -291,13 +291,13 @@ PHÂN LOẠI GIAI ĐOẠN BỆNH HỌC pTNM (AJCC 8th)
 		pN chưa được xác định (không có hạch được gửi hoặc tìm thấy)								
 		pN chưa được xác định (không thể xác định dựa trên thông tin bệnh học hiện có)								
 		pN0: Không có bằng chứng di căn hạch vùng								
-			pN0a: Một hoặc nhiều hạch bạch huyết lành tính đã được xác nhận bằng tế bào học hoặc mô học							
-			pN0 (không thể xác định phân nhóm)							
+		pN0a: Một hoặc nhiều hạch bạch huyết lành tính đã được xác nhận bằng tế bào học hoặc mô học							
+		pN0 (không thể xác định phân nhóm)							
 										
 		pN1: Di căn hạch vùng								
-			pN1a: Di căn hạch nhóm VI hoặc VII (trước khí quản, cạnh khí quản, hoặc trước thanh quản / Delphian, hoặc trung thất trên). Có thể là bệnh một bên hoặc hai bên.							
-			pN1b: Di căn hạch cổ bên cùng bên, hai bên, hoặc đối bên (nhóm I, II, III, IV, hoặc V) hoặc hạch sau họng							
-			pN1 (không thể xác định phân nhóm)							
+		pN1a: Di căn hạch nhóm VI hoặc VII (trước khí quản, cạnh khí quản, hoặc trước thanh quản / Delphian, hoặc trung thất trên). Có thể là bệnh một bên hoặc hai bên.							
+		pN1b: Di căn hạch cổ bên cùng bên, hai bên, hoặc đối bên (nhóm I, II, III, IV, hoặc V) hoặc hạch sau họng							
+		pN1 (không thể xác định phân nhóm)							
 	pM									
 		Không áp dụng - pM không thể xác định từ bệnh phẩm được gửi								
 		pM1: Di căn xa								

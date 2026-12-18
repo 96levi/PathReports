@@ -100,6 +100,7 @@ Once the server is running, open your browser and navigate to `http://localhost:
 
 ## Build
 ```bash
+npm run sync-templates
 ng build --configuration=production --base-href /tools/report/
 ```
 

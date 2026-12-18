@@ -208,21 +208,27 @@ console.log(
 
 if (isWatch && fs.existsSync(templateRoot)) {
   let debounceTimer = null;
-  console.log(`Watching ${path.relative(projectRoot, templateRoot)}/**/*.txt for changes...`);
-  fs.watch(templateRoot, { recursive: true }, (_eventType, filename) => {
-    if (filename && !filename.toLowerCase().endsWith('.txt')) {
-      return;
-    }
-    clearTimeout(debounceTimer);
-    debounceTimer = setTimeout(() => {
-      try {
-        const res = syncTemplates();
-        if (res.updatedCount > 0) {
-          console.log(`[sync-templates] Synced ${res.total} templates (${res.updatedCount} updated)`);
-        }
-      } catch (err) {
-        console.error('[sync-templates] Failed to sync templates:', err);
+  const runSync = () => {
+    try {
+      const res = syncTemplates();
+      if (res.updatedCount > 0) {
+        console.log(`[sync-templates] Synced ${res.total} templates (${res.updatedCount} updated)`);
       }
-    }, 100);
-  });
+    } catch (err) {
+      console.error('[sync-templates] Failed to sync templates:', err);
+    }
+  };
+
+  console.log(`Watching ${path.relative(projectRoot, templateRoot)}/**/*.txt for changes...`);
+  try {
+    fs.watch(templateRoot, { recursive: true }, () => {
+      clearTimeout(debounceTimer);
+      debounceTimer = setTimeout(runSync, 100);
+    });
+  } catch {
+    // Fall back to polling below on platforms without recursive fs.watch
+  }
+
+  // Safety poll to catch atomic editor saves or newly created subdirectories
+  setInterval(runSync, 1500);
 }

@@ -47,7 +47,7 @@ KHỐI U                                    
             Loại khác (nêu rõ):                                
             Carcinoma, chưa thể xác định loại:                                
                     +Bàn luận loại mô học:                        
-    Độ mô học                                        
+    Độ mô học # The grade of the appendiceal and peritoneal tumors is concordant in most instances but can be discordant in some cases. In case of discordance of grades, the final grade should be assigned based on the peritoneal metastasis. Goblet cell adenocarcinoma is graded according to the relative proportions of low- and high-grade growth patterns. If grading a Goblet cell adenocarcinoma, please use the “Other (specify)” to reference the grade.                                       
             G1, biệt hóa tốt (well differentiated)                                
             G2, biệt hóa trung gian (moderately differentiated)                                
             G3, biệt hóa kém (poorly differentiated)                                
@@ -60,7 +60,7 @@ KHỐI U                                    
             Có                                
                     Số ổ:                        
             Không thể xác định:                                
-    Phạm vi xâm lấn của u                                        
+    Phạm vi xâm lấn của u # Please only select the greatest extent of tumor or acellular mucin invasion                                       
             U xâm lấn lớp đệm hoặc cơ niêm                                
             Ổ chất nhầy không có tế bào xâm lấn lớp dưới niêm mạc                                
             U xâm lấn lớp dưới niêm mạc                                
@@ -96,7 +96,7 @@ DIỆN CẮT                                  
             Khác:                                
             Không thể xác định:                                
             Không áp dụng                                
-    Tình trạng diện cắt đối với U không xâm nhập (bao gồm cả LAMN và HAMN)                                        
+    Tình trạng diện cắt đối với U không xâm nhập (bao gồm cả LAMN và HAMN) # Presence of acellular mucin is not considered a positive margin in the context of LAMN or HAMN but should be recorded in a comment or note.                                        
             Tất cả diện cắt âm tính với U không xâm nhập                                
             Còn Nghịch sản độ thấp ở diện cắt gần                                
             Còn Nghịch sản độ cao ở diện cắt gần                                
@@ -127,14 +127,14 @@ HẠCH VÙNG                                  
     +Bàn luận về Hạch vùng:                                        
 
 DI CĂN XA                                        
-    (Các) Cơ quan di căn xa                                        
+    (Các) Cơ quan di căn xa # For specimens containing acellular mucin without identifiable tumor cells, efforts should be made to obtain additional tissue for thorough histologic examination to evaluate for cellularity                                        
             Không áp dụng                                
             Hạch ngoài vùng:                                
             Các ổ nhầy trong phúc mạc không có tế bào:                                
             Chỉ có di căn phúc mạc (gồm các các ổ nhầy ở phúc mạc có tế bào u):                                
-            Buồng trứng:                                
-            Vòi tử cung:                                
-            Lách:                                
+            Buồng trứng: # Involvement of organs such as ovary, fallopian tube, liver or spleen underlying involved peritoneum is still considered intraperitoneal metastasis. Involvement of lung or hepatic parenchyma distinct from peritoneal involvement is considered extraperitoneal distant metastasis.                               
+            Vòi tử cung: # Involvement of organs such as ovary, fallopian tube, liver or spleen underlying involved peritoneum is still considered intraperitoneal metastasis. Involvement of lung or hepatic parenchyma distinct from peritoneal involvement is considered extraperitoneal distant metastasis.                              
+            Lách: # Involvement of organs such as ovary, fallopian tube, liver or spleen underlying involved peritoneum is still considered intraperitoneal metastasis. Involvement of lung or hepatic parenchyma distinct from peritoneal involvement is considered extraperitoneal distant metastasis.                               
             Di căn trong phúc mạc khác, gồm cả các ổ nhầy trong phúc mạc có tế bào u:                                
             Gan:                                
             Phổi:                                
@@ -151,13 +151,13 @@ PHÂN LOẠI GIAI ĐOẠN BỆNH HỌC pTNM (AJCC 9th)             
             pT không được chỉ định (không thể xác định dựa trên các thông tin bệnh học hiện có)                                
             pT0: Không có bằng chứng u nguyên phát                                
             pTis: Carcinoma in situ (carcinoma trong niêm mạc; xâm nhập lớp đệm hoặc xâm lấn nhưng chưa qua hết cơ niêm)                                
-            pTis (LAMN): Tân sinh nhầy ruột thừa độ thấp giới hạn tới lớp cơ chính thức; ổ nhầy không có tế bào hoặc biểu mô chế nhầy có thể xâm lấn tới lớp cơ chính thức. (T1 và T2 không áp dụng cho LAMN; Các ổ nhầy không có tế bào hoặc biểu mô chế nhầy mà xâm lấn tới lớp dưới thanh mạc hoặc thanh mạc nên được phân loại thành T3 hoặc T4).                                
+            pTis (LAMN): Tân sinh nhầy ruột thừa độ thấp giới hạn tới lớp cơ chính thức; ổ nhầy không có tế bào hoặc biểu mô chế nhầy có thể xâm lấn tới lớp cơ chính thức. (T1 và T2 không áp dụng cho LAMN; Các ổ nhầy không có tế bào hoặc biểu mô chế nhầy mà xâm lấn tới lớp dưới thanh mạc hoặc thanh mạc nên được phân loại thành T3 hoặc T4). # pTis LAMN is applicable only to LAMN. High-grade appendiceal mucinous neoplasms (HAMN) are staged similar to mucinous adenocarcinoma, even though robust data on HAMN are lacking.                               
             pT1: U xâm lấn lớp dưới niêm mạc (qua lớp cơ niêm nhưng chưa đến lớp cơ chính thức)                                
             pT2: U xâm lấn lớp cơ chính thức                                
             pT3: U xâm lấn qua lớp cơ chính thức tới lớp dưới thanh mạc hoặc mô liên kết quanh ruột thừa (mesoappendix)                                
             pT4: U xâm lấn qua phúc mạc tạng, gồm cả các ổ nhầy không tế bào hoặc biểu mô chế nhầy xâm lấn thanh mạc hoặc mô liên kết quanh ruột thừa (mesoappendix), và/hoặc trực tiếp xâm lấn cơ (các) quan hoặc cấu trúc lân cận.                                
             pT4a: U xâm lấn qua phúc mạc tạng, gồm cả các ổ nhầy không tế bào hoặc biểu mô chế nhầy xâm lấn thanh mạc của ruột thừa hoặc thanh mạc của mô liên kết quanh ruột rừa.                                
-            pT4b: U xâm lấn trực tiếp (hoặc dính với) (các) cơ quan hoặc cấu trúc lân cận                                
+            pT4b: U xâm lấn trực tiếp (hoặc dính với) (các) cơ quan hoặc cấu trúc lân cận # The text in parentheses is not applicable to pT determination. A tumor grossly adherent to other organs or structures is classified as cT4b; however, if no tumor is identified on pathological examination of the adhesion, the T category assigned is based on the depth of wall invasion observed on microscopic examination (typically pT1-3).                               
             pT4 (phân nhóm không thể xác định)                                
     Hậu tố T                                        
             Không áp dụng                                
@@ -172,7 +172,7 @@ PHÂN LOẠI GIAI ĐOẠN BỆNH HỌC pTNM (AJCC 9th)             
             pN1c: Không có di căn hạch vùng, nhưng có các ổ lắng đọng u (tumor deposits) ở lớp dưới thanh mạc hoặc mạc treo                                
             pN1 (phân nhóm không thể xác định)                                
             pN2: Di căn bốn hạch vùng hoặc hơn                                
-    pM                                        
+    pM # For specimens containing acellular mucin without identifiable tumor cells, efforts should be made to obtain additional tissue for thorough histologic examination to evaluate for cellularity.                                       
             Không áp dụng - Không áp dụng - pM không thể xác định trên các bệnh phẩm được gửi đến                                
             pM1: Xác nhận trên vi thể có di căn xa                                
             pM1a: Ổ nhầy không có tế bào u trong phúc mạc                                

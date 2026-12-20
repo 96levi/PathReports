@@ -27,12 +27,6 @@ MẪU BỆNH PHẨM
 		Hoàn thiện cắt toàn bộ tuyến giáp (phẫu thuật lại)
 		Khác: 
 		Không có thông tin
-	
-ĐẠI THỂ									
-	Bệnh phẩm:									
-	Tổn thương:									
-	Mã màu mực:									
-	Mã block:									
 
 KHỐI U								
 	Số lượng khối u:

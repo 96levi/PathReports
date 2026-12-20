@@ -10,13 +10,7 @@ MẪU BỆNH PHẨM                              �
             Cắt bỏ ruột thừa                                
             Cắt bỏ đạt tràng phải                                
             Cắt bỏ manh tràng                                
-            Khác (nêu rõ):                                
-
-ĐẠI THỂ                                        
-    Bệnh phẩm:                                        
-    Tổn thương:                                        
-    Mã màu mực:                                        
-    Mã block:                                        
+            Khác (nêu rõ):                                                                    
 
 KHỐI U                                        
     +Vị trí khối u                                        

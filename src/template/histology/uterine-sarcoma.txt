@@ -38,13 +38,7 @@ MẪU BỆNH PHẨM									# For information about lymph node sampling, please 
 		Còn nguyên vẹn								
 		Đã xẻ								
 		Bị cắt nhỏ								
-		Khác: 								
-
-ĐẠI THỂ									
-	Bệnh phẩm:									
-	Tổn thương:									
-	Mã màu mực:									
-	Mã block:									
+		Khác: 																
 
 KHỐI U									
 	Vị trí khối U									

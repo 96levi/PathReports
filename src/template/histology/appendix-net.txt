@@ -12,12 +12,6 @@ MẪU BỆNH PHẨM
         Cắt bỏ đạt tràng phải								
         Khác (nêu rõ):								
 
-ĐẠI THỂ									
-    Bệnh phẩm:									
-    Tổn thương:									
-    Mã màu mực:									
-    Mã block:									
-
 KHỐI U								
     +Vị trí khối u									
         Nửa gần của ruột thừa								

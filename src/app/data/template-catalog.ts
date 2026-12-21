@@ -109,6 +109,13 @@ export const TEMPLATE_CATALOG: readonly TemplateCatalogItem[] = [
     load: () => import('./templates/histology/breast-res').then((m) => m.default),
   },
   {
+    id: "histology/esophagus",
+    name: "Esophagus",
+    category: "Histology",
+    fileName: "esophagus.txt",
+    load: () => import('./templates/histology/esophagus').then((m) => m.default),
+  },
+  {
     id: "histology/thyroid",
     name: "Thyroid",
     category: "Histology",

@@ -83,7 +83,7 @@ KHỐI U
         Kích thước u					# The size of the invasive carcinoma should take into consideration the gross and imaging findings correlated with the microscopic examination and be based on the tissue sampling strategy and cassette map. The size does not include adjacent ductal carcinoma in situ (DCIS) or separate satellites of invasion (greater than 5 mm apart). If multifocal, use the largest contiguous focus for pT category. If there has been a prior core needle biopsy or incisional biopsy showing a larger area of invasion than in the excisional specimen, the largest dimension of the invasive carcinoma in the prior specimen, if known, should be used for determining the T category. This also applies if the entire tumor has been removed by prior biopsy. The size of the largest foci in the two specimens should not be added together. If there has been prior neoadjuvant treatment and no invasive carcinoma is present, the cancer is classified as ypTis if there is residual DCIS and ypT0 if there is no remaining carcinoma. A cancer protocol is recommended (but not required) in this scenario
             Không còn carcinoma xâm nhập tồn dư				
             Chỉ có vi xâm nhập (nhỏ hơn hoặc bằng 1 mm)				
-            Vùng carcinoma xâm nhập liên tục có kích thước lớn nhất (theo mm): 	1.2			
+            Vùng carcinoma xâm nhập liên tục có kích thước lớn nhất (theo mm): 			
             Không thể xác định kích thước của vùng xâm nhập lớn nhất: 				
                 +Kích thước và vị trí của ổ khác có cùng đặc điểm với ổ lớn nhất: 			# Values may be recorded on a single line using units (mm) and semicolons (;) as separators
             +Bàn luận về kích thước u: 				
@@ -229,9 +229,9 @@ DIỆN CẮT
         Không thể xác định: 					
         +Bàn luận về Diện cắt đối với Carcinoma xâm nhập: 					
     Tình trạng diện cắt cuối cùng đối với DCIS 						# Final margin status should be determined based on findings in any additional separately submitted final margins, as well as margins that are considered final in the primary resection specimen (i.e., a final margin status summary). If the final margin status is not clear based on the specimen(s) received (i.e., additional margins without a clear relationship to initial margins), the distances to each can be stated in the “Other” reporting section with a recommendation for surgical correlation.
-        ___ Không áp dụng (không có DCIS tồn dư trên mẫu bệnh phẩm)					
-        ___ Tất cả diện cắt cuối cùng đều cách DCIS trên 2 mm					
-        ___ DCIS còn trong vòng 0-2 mm ở các diện cắt					
+        Không áp dụng (không có DCIS tồn dư trên mẫu bệnh phẩm)					
+        Tất cả diện cắt cuối cùng đều cách DCIS trên 2 mm					
+        DCIS còn trong vòng 0-2 mm ở các diện cắt					
             (Các) Diện cắt còn DCIS (ở dấu mực): 				
                 Không thấy			
                 Nếu rõ: 			
@@ -244,16 +244,16 @@ DIỆN CẮT
             +(Các) Diện cắt cách DCIS trên 2 mm: 				
                 Không thấy			
                 Nếu rõ: 			
-        ___ Khác: 					
-        ___ Không thể xác định: 					
+        Khác: 					
+        Không thể xác định: 					
         +Bàn luận về Diện cắt đối với DCIS: 					#  (consider using for pleiomorphic or florid LCIS)
 
 HẠCH VÙNG						# For multiple separate primary cancers with different features, it may be relevant to describe the histologic features of the lymph node metastases in the "Regional Lymph Node Comment"
     Tình trạng hạch vùng						
-        ___ Không áp dụng (không có hạch được gửi hoặc tìm thấy)					
-        ___ Có hạch vùng					
-            ___ Tất cả các hạch vùng âm tính với U				
-            ___ U có ở hạch vùng				
+        Không áp dụng (không có hạch được gửi hoặc tìm thấy)					
+        Có hạch vùng					
+            Tất cả các hạch vùng âm tính với U				
+            U có ở hạch vùng				
                 Số lượng hạch có di căn đại thể (Macrometastases – trên 2 mm):			
                 Số lượng hạch có di căn vi thể (Micrometastases – từ trên 0.2 đến 2 mm và/hoặc trên 200 tế bào) :			
                 Số lượng hạch có tế bào u đơn lẻ (Isolated Tumor Cells – ≤0.2 mm HOẶC ≤200 tế bào):			# Reporting the number of lymph nodes with isolated tumor cells is required only in the absence of macrometastasis or micrometastasis in other lymph nodes.
@@ -262,10 +262,10 @@ HẠCH VÙNG						# For multiple separate primary cancers with different feature
                 Xâm nhập ra ngoài hạch (Extranodal Extesion - ENE): 			# The measurement of extranodal extent can be performed either perpendicular to the lymph node capsule or in another dimension. As a general principle, the larger measurement can be preferentially used but there is no evidence to support a specific method. It is optional to report the specific measurement of extranodal extension, which may not be feasible when extensive (details of extranodal extension can also be described in the "Regional Lymph Node Comment" or the "Khác" sections).
                     Không thấy		
                     Có		
-            ___ Khác: 		+Kích thước của ổ xâm nhập ra ngoài hạch lớn nhất (mm): 		
-            ___ Không thể xác định: 		+Số lượng hạch có xâm nhập ra ngoài hạch: 		
-        ___ Khác: 					
-        ___ Không thể xác định: 					
+            Khác: 		+Kích thước của ổ xâm nhập ra ngoài hạch lớn nhất (mm): 		
+            Không thể xác định: 		+Số lượng hạch có xâm nhập ra ngoài hạch: 		
+        Khác: 					
+        Không thể xác định: 					
         Tổng số hạch được khảo sát (kể cả hạch sentinel và non-sentinel): 					
         +Bàn luận về hạch vùng: 					
 
@@ -308,8 +308,7 @@ PHÂN LOẠI GIAI ĐOẠN BỆNH HỌC pTNM (AJCC 8th)"
         Hậu tố T: 					
             Không áp dụng				
             (m) nhiều u nguyên phát đồng thời trong một cơ quan				
-    pN						# Choose a category based on lymph nodes received with the specimen; immunohistochemistry and / or molecular studies are not required.
-    If internal mammary lymph nodes, infraclavicular nodes, or supraclavicular lymph nodes are included in the specimen, consult the AJCC Cancer Staging Manual for additional lymph node categories.						
+    pN						# Choose a category based on lymph nodes received with the specimen; immunohistochemistry and / or molecular studies are not required. If internal mammary lymph nodes, infraclavicular nodes, or supraclavicular lymph nodes are included in the specimen, consult the AJCC Cancer Staging Manual for additional lymph node categories.						
         pN không phân loại (không có hạch được gửi đến hoặc tìm thấy)					
         pN không phân loại (không thể xác định dựa trên các thông tin bệnh học hiện có)					
         pN0: Không có di căn hạch vùng hoặc chỉ có tế bào u đơn lẻ (ITCs only) 					# Isolated tumor cells (ITCs) are defined as small clusters of cells not greater than 0.2 mm or single tumor cells, or a cluster of fewer than 200 cells in a single histologic cross-section. ITCs may be detected by routine histology or by immunohistochemical (IHC) methods. Nodes containing only ITCs are excluded from the total positive node count when determining the N category but should be included in the total number of nodes evaluated.

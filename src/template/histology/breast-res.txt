@@ -1,0 +1,344 @@
+TÓM TẮT CA BỆNH: (Carcinoma xâm nhập của tuyến vú: Phẫu thuật) 						
+    CAP v4.11.0.0	# https://www.cap.org/wp-content/uploads/2026/06/Breast.Invasive.Res_4.11.0.0.REL_CAPCP.pdf?download=true					
+    Tiêu chuẩn: AJCC 8						
+THÔNG TIN LÂM SÀNG - CẬN LÂM SÀNG						
+    Thông tin:						
+
+MẪU BỆNH PHẨM
+    Thủ thuật: 						
+        Phẫu thuật cắt bỏ (nhỏ hơn cắt toàn bộ tuyến vú, bao gồm phẫu thuật cắt bỏ u, cắt một phần tuyến vú)					
+        Phẫu thuật cắt toàn bộ vú (kể cả phẫu thuật cắt bỏ vú bảo tồn núm vú và bảo tồn da)					
+        Khác:					
+        Không có thông tin					
+    Phía bên: 						
+        Vú phải					
+        Vú trái					
+        Không xác định		
+
+KHỐI U						
+    Số lượng						
+        Đơn ổ					
+        Đa ổ					# Nếu nhiều ổ giống nhau thì chỉ cần điền 1 lần đặc điểm khối u bên dưới. Còn nhiều ổ mà đặc điểm khác nhau thì điền nhiều phần riêng biệt
+            Đa ổ carcinoma xâm nhập có đặc điểm giống nhau				
+            Đa ổ carcinoma xâm nhập có đặc điểm khác nhau				
+            Khác: 				
+            Không thể xác định: 				
+            +Số lượng ổ:				
+        Không còn carcinoma xâm nhập tồn dư					
+        Không thể xác định: 					
+    Đặc điểm khối u						# Separate invasive cancers in the same breast should be included in a single cancer summary protocol using the option to report multiple separate foci. The American Joint Committee on Cancer (AJCC) pT stage is assigned based on the largest focus (and the “m” modifier is used only if they are also macroscopically distinct). If a patient has bilateral breast carcinomas, the cancers are reported in separate case summaries. For multifocal tumors with different features, one may choose to repeat the following 4 elements (Tumor Site, Histologic Type, Histologic Grade, and Tumor Size). For this scenario, assign a unique Tumor Identifier to each invasive cancer you want to report the additional features for (e.g., “Lesion 1” or other more specific descriptor). May be repeated up to 5 times for invasive carcinomas.
+        Mã khối u: 					# required only for cases with multiple tumors
+        +Vị trí u: 					# Tumor Site descriptor should specify the location of the invasive cancer based on correlation with radiology designation and / or gross findings (e.g., “R1, 3:00, 2 cm from nipple” or “upper outer quadrant”).
+        Loại mô học: 					
+            Carcinoma xâm nhập loại không đặc biệt (IBC-NST) (ống)				
+            Carcinoma xâm nhập loại không đặc biệt (IBC-NST) (ống) với kiểu hình:				
+            "Carcinoma thể thùy xâm nhập, kinh điển (ILC, classic)"				
+            "Carcinoma thể thùy xâm nhập (ILC), biến thể:"				
+            Hỗn hợp loại mô học:				
+            "Carcinoma ống nhỏ, đơn thuần hoặc trên 90% (Tubular carcinoma, pure or greater than 90%)"				
+            "Carcinoma dạng sàng xâm nhập, đơn thuần hoặc trên 90% (Invasive cribriform carcinoma, pure or greater than 90%)"				
+            "Carcinoma nhầy, đơn thuần hoặc trên 90% (Mucinous carcinoma, pure or greater than 90%)"				
+            "Carcinoma vi nhú xâm nhập, đơn thuần hoặc trên 90% (Invasive micropapillary carcinoma, pure or greater than 90%))"				
+            Carcinoma đỉnh tiết xâm nhập (Invasive apocrine carcinoma)				
+            "Carcinoma dị sản, tế bào hình thoi (Metaplastic carcinoma, spindle cell)"				
+            "Carcinoma dị sản, với biệt hóa khác loại / sự tạo chất nền (Metaplastic carcinoma, with heterologous differentiation / matrix production)"				
+            "Carcinoma dị sản, tế bào vảy (Metaplastic carcinoma, squamous cell)"				
+            "Carcinoma dị sản, hỗn hợp (Metaplastic carcinoma, mixed):"				
+            "Carcinoma dị sản, thể thuận lợi, tuyến-vảy độ thấp (Metaplastic carcinoma, favorable type, low-grade adenosquamous)"				
+            "Carcinoma dị sản, thể thuận lợi, dạng xơ hóa độ thấp (Metaplastic carcinoma, favorable type, low-grade fibromatosis-like)"				
+            "Carcinoma dị sản, loại: "				
+            Carcinoma nhú đặc xâm nhập (Invasive solid papillary carcinoma)				
+            "Carcinoma nang dạng tuyến, kinh điển (Adenoid cystic carcinoma, classic)"				
+            Carcinoma chế tiết (Secretory carcinoma)				
+            Loại khác chưa được liệt kê:				
+        +Bàn luận loại mô học					
+        Độ mô học (Nottingham Histologic Score)					
+            Không áp dụng (Không còn carcinoma tồn dư / Chỉ có vi xâm nhập)				
+            Điểm Nottingham				
+                Sự tạo ống: 			
+                    1 điểm (trên 75% vùng u tạo cấu trúc ống/tuyến)		
+                    2 điểm (10-75% vùng u tạo cấu trúc ống/tuyến		
+                    3 điểm (dưới 10% vùng u tạo cấu trúc ống/tuyến		
+                    Chỉ có vi xâm nhập (không tính điểm)		
+                    Không thể xác định:		
+                Sự đa hình thái nhân: 			
+                    1 điểm (giống/dưới 1.5x kích thước của nhân tế bào biểu mô lành tính, đa hình thái hạn chế, chất nhiễm sắc đều, hạt nhân không có hoặc rất kín đáo)		
+                    2 điểm (lớn hơn/1.5-2x kích thước của nhân tế bào biểu mô lành tính,  đa hình thái nhẹ-trung gian và hạt nhân nhỏ, kín đáo)		
+                    3 điểm (lớn hơn/trên 2x nhân tế bào biểu mô lành tính, chất nhiễm sắc dạng túi, đa hình dạng và kích thước rõ rệt, hạt nhân nổi rõ)		
+                    Chỉ có vi xâm nhập (không tính điểm)		
+                    Không thể xác định:		
+                Mật độ phân bào			
+                    1 điểm		
+                    2 điểm		
+                    3 điểm		
+                    Chỉ có vi xâm nhập (không tính điểm)		
+                    Không thể xác định:		
+                Tổng điểm			
+                    Độ 1 (tổng điểm 3, 4, hoặc 5)		
+                    Độ 2 (tổng điểm 6 hoặc 7)		
+                    Độ 3 (tổng điểm 8 hoặc 9)		
+                    Chỉ có vi xâm nhập (không tính điểm)		
+                    Không thể xác định:		
+                +Bàn luận độ mô học:			
+        Kích thước u					# The size of the invasive carcinoma should take into consideration the gross and imaging findings correlated with the microscopic examination and be based on the tissue sampling strategy and cassette map. The size does not include adjacent ductal carcinoma in situ (DCIS) or separate satellites of invasion (greater than 5 mm apart). If multifocal, use the largest contiguous focus for pT category. If there has been a prior core needle biopsy or incisional biopsy showing a larger area of invasion than in the excisional specimen, the largest dimension of the invasive carcinoma in the prior specimen, if known, should be used for determining the T category. This also applies if the entire tumor has been removed by prior biopsy. The size of the largest foci in the two specimens should not be added together. If there has been prior neoadjuvant treatment and no invasive carcinoma is present, the cancer is classified as ypTis if there is residual DCIS and ypT0 if there is no remaining carcinoma. A cancer protocol is recommended (but not required) in this scenario
+            Không còn carcinoma xâm nhập tồn dư				
+            Chỉ có vi xâm nhập (nhỏ hơn hoặc bằng 1 mm)				
+            Vùng carcinoma xâm nhập liên tục có kích thước lớn nhất (theo mm): 	1.2			
+            Không thể xác định kích thước của vùng xâm nhập lớn nhất: 				
+                +Kích thước và vị trí của ổ khác có cùng đặc điểm với ổ lớn nhất: 			# Values may be recorded on a single line using units (mm) and semicolons (;) as separators
+            +Bàn luận về kích thước u: 				
+        Carcinoma thể ống tại chỗ (DCIS)					
+            Không thấy				
+            Có				
+                Sự lan rộng của DCIS			
+                    Nằm xen lẫn với carcinoma xâm nhập. Tỷ lệ DCIS so với toàn bộ u (%):		
+                    Lan rộng qua cả carcinoma xâm nhập		
+                    Khác:		
+                    Không thể xác định:		
+                +Kích thước của DCIS (mm): 			
+                +Kiểu cấu trúc: 			# Reporting all architectural patterns present may not always be clinically relevant. The dominant pattern can also be selected. Solid papillary carcinoma in situ and Encapsulated papillary carcinoma patterns ideally should be reported if present in association with invasive cancers. These forms of papillary DCIS / encapsulated carcinoma may lack myoepithelial staining but if they meet criteria otherwise for these diagnoses they are not considered a part of the invasive cancer size (note that invasive forms of solid papillary carcinoma also exist).
+                    Dạng trứng cá (comedo)		
+                    Dạng sàng (cribriform)		
+                    Vi nhú		
+                    Nhú		
+                    Đặc		
+                    Carcinoma nhú đặc tại chỗ		
+                    Carcinoma nhú có vỏ tại chỗ		
+                    Bệnh Paget (DCIS liên quan da núm vú)		
+                    Khác:		
+                +Độ của nhân: 			
+                    Độ I (thấp)		
+                    Độ II (trung gian)		
+                    Độ III (cao)		
+                    Khác:		
+                    Không thể xác định: 		
+                +Hoại tử: 	Không thấy		
+            Không thể loại trừ: 				
+            +Bàn luận về DCIS: 				
+        +(Các) Tổn thương đi kèm: 					
+            Không thấy				
+            "Carcinoma thể thùy tại chỗ, kinh điển (LCIS, classic)"				
+            "Carcinoma thể thùy tại chỗ, đa hình thái (LCIS, pleomorphic)"				
+            Carcinoma thể thùy tại chỗ:				
+            Quá sản thùy không điển hình (ALH)				
+            Quá sản ống không điển hình (ADH)				
+            Bất thường biểu mô phẳng (FEA)				
+            Khác:				
+            +Mức độ lan rộng của LCIS (nếu có): 				
+            +Bàn luận về các tổn thương đi kèm: 				
+        Sự xâm lấn của khối u 					# (required only if nipple, skin, or skeletal muscle are present and involved)
+            Không áp dụng (không có da, núm vú cũng như cơ vân HOẶC chưa bị xâm lấn và không cần thiết phải báo cáo)				
+            Áp dụng 				# (núm vú, da hoặc cơ vân bị xâm lấn HOẶC chưa bị xâm lấn nhưng vẫn muốn báo cáo)
+                Tình trạng núm vú: 			
+                    Không có trong mẫu bệnh phẩm		
+                    Có nhưng chưa bị xâm lấn		
+                    Có bệnh Paget		
+                    Có Carcinoma xâm nhập		
+                    Có Carcinoma ống tại chỗ (DCIS) ở ống dẫn sữa chính		
+                    Khác:		
+                    Không thể xác định:		
+                Tình trạng da: 			
+                    Không có trong mẫu bệnh phẩm 		
+                    Có nhưng chưa bị xâm lấn 		
+                    Carcinoma xâm lấn trực tiếp vào trung bì/thượng bì nhưng không có loét da trên đại thể (không làm thay đổi phân loại T) 		
+                    Carcinoma xâm lấn trực tiếp vào trung bì/thượng bì kèm có loét da trên đại thể (xếp loại T4b) 		
+                    Khác: 		
+                    Không thể xác định: 		
+                Ổ vệ tinh ở da trên đại thể (Macroscopic Skin Satellite Foci)			# Satellite skin nodules must be separate from the primary tumor and macroscopically identified to assign a category as T4b. Skin nodules identified only on microscopic examination and in the absence of epidermal ulceration or skin edema (clinical peau d'orange) do not qualify as T4b. Such tumors should be categorized based on tumor size.
+                    Không thấy		
+                    Có (T4b)		
+                    Không thể xác định: 		
+                Cơ vân: 			# Invasion into pectoralis muscle is not considered chest wall invasion, and cancers are not classified as T4a unless there is invasion deeper than this muscle which typically requires surgical / clinical correlation.
+                    Không có trong mẫu bệnh phẩm		
+                    Có nhưng chưa bị xâm lấn		
+                    Carcinoma xâm lấn cơ vân		
+                    Carcinoma xâm lấn vào thành ngực sâu bên dưới cơ ngực (xếp loại T4a)		
+                    Khác: 		
+                    Không thể xác định: 		
+                +Bàn luận về sự xâm lấn của khối u: 			
+        Xâm nhập mạch máu và/hoặc bạch mạch: 					
+            Không thấy				
+            Có, rải rác (giới hạn 1-2 mạch máu trong 1 block)				
+            Có, lan rộng (nhiều hơn 2 mạch máu trong 1 block hoặc có trong ≥2 blocks)				
+            Khác: 				
+            Không thể xác định: 				
+            +Bàn luận về xâm nhập mạch máu và/hoặc bạch bạch: 				
+        Xâm nhập mạch máu và/hoặc bạch mạch ở da: 					
+            Không áp dụng (không có da)				
+            Không thấy				
+            Có				
+            Khác: 				
+            Không thể xác định: 				
+        +Vi vôi hóa:					
+            Không thấy				
+            Có trong Carcinoma ống tại chỗ (DCIS)				
+            Có trong Carcinoma xâm nhập				
+            Có trong mô không phải u				
+            Khác:				
+        Hiệu quả điều trị ở vú: 					
+            Không rõ điều trị trước phẫu thuật				
+            Không có đáp ứng ở Carcinoma xâm nhập				
+            Có bằng chứng đáp ứng với điều trị trước mổ ở Carcinoma xâm nhập (xem bàn luận)				
+            Không còn Carcinoma xâm nhập tồn dư ở mô vú sau điều trị trước mổ				
+            Khác: 				
+            Không thể xác định: 				
+            +Bàn luận về hiệu quả điều trị ở vú: 				
+        Hiệu quả điều trị ở (các) hạch: 					# (required if nodes are submitted and it is known that the patient had presurgical therapy) The largest contiguous focus of residual tumor in the lymph nodes, if present, is used to determine ypN category. Treatment-related fibrosis adjacent to residual nodal deposits is not included in determining ypN dimension.
+            Không áp dụng				
+            Không có đáp ứng với điều trị trước mổ ở carcinoma di căn				
+            Có carcinoma di căn và có bằng chứng đáp ứng với điều trị trước mổ (xem bàn luận)				
+            Không có di căn hạch. Có sẹo xơ hoặc các đám mô bào, có khả năng liên quan tới hạch trước đây.				
+            Không có di căn hạch và không có sẹo xơ hay các đám mô bào ở trong hạch.				
+            Không thể xác định: 				
+            +Bàn luận về hiệu quả điều trị ở (các) hạch: 				
+        Thông số Gánh nặng ung thư tồn dư (Residual Cancer Burden)					# (NCCN recommends reporting RCB parameters in all post-neoadjuvant chemotherapy cases (category 2B) and cancer registries currently collect the RCB Score and Class). The RCB calculator can be found at the MD Anderson website: http://www3.mdanderson.org/app/medcalc/index.cfm?pagename=jsconvert3
+            Giường khối u nguyên phát				# Primary Tumor Bed. Note that RCB score and class in the pathology report is the only treatment response parameter that can be collected by most cancer registries (if you report only the individual RCB parameters without calculating and reporting the RCB score and class, the parameters are not used by registries to calculate RCB). If you need to report more than one RCB score (when more than one biologically distinct invasive cancer is / was present), use the "RCB Comment" to describe additional details.
+                +Kích thước lớn nhất của Giường khối u nguyên phát (mm): 			
+                +Kích thước lớn thứ hai của Giường khối u nguyên phát (mm):			
+                +Tỷ lệ của Mật độ ung thư toàn bộ (%): 			
+                +Tỷ lệ của Ung thư tại chỗ (%): 			
+            Hạch lympho				
+                +Số lượng hạch dương tính: 			
+                +Đường kính của vùng di căn hạch lớn nhất (mm): 			
+            Tính điểm RCB				
+                +Điểm Gánh nặng ung thư tồn dư: 			
+                +Nhóm điểm Gánh nặng ung thư tồn dư: 			
+                    RCB-0 (pCR)		
+                    RCB-I		
+                    RCB-II		
+                    RCB-III		
+            +Bàn luận về RCB:  				
+DIỆN CẮT						
+    Tình trạng diện cắt cuối cùng đối với Carcinoma xâm nhập						# Final margin status should be determined based on findings in any additional separately submitted final margins, as well as margins that are considered final in the primary resection specimen (i.e., a final margin status summary). If the final margin status is not clear based on the specimens received (i.e., additional margins without a clear relationship to initial margins), the distances to each can be stated in the “Other” reporting section with a recommendation for surgical correlation.
+        Không áp dụng (không có carcinoma xâm nhập trên bệnh phẩm)					
+        Tất cả diện cắt cuối cùng đều cách Carcinoma xâm nhập trên 2 mm					
+        Carcinoma xâm nhập còn trong vòng 0-2 mm từ diện cắt					
+            (Các) Diện cắt còn Carcinoma xâm nhập (ở dấu mực): 				
+                Không thấy			
+                Nếu rõ: 			
+            +(Các) Diện cắt cách Carcinoma xâm nhập dưới 1 mm (nhưng không ở dấu mực): 				
+                Không thấy			
+                Nếu rõ: 			
+            +(Các) Diện cắt cách Carcinoma xâm nhập từ 1-2 mm: 				
+                Không thấy			
+                Nếu rõ: 			
+            +(Các) Diện cắt cách Carcinoma xâm nhập trên 2 mm: 				
+                Không thấy			
+                Nếu rõ: 			
+        Khác: 					
+        Không thể xác định: 					
+        +Bàn luận về Diện cắt đối với Carcinoma xâm nhập: 					
+    Tình trạng diện cắt cuối cùng đối với DCIS 						# Final margin status should be determined based on findings in any additional separately submitted final margins, as well as margins that are considered final in the primary resection specimen (i.e., a final margin status summary). If the final margin status is not clear based on the specimen(s) received (i.e., additional margins without a clear relationship to initial margins), the distances to each can be stated in the “Other” reporting section with a recommendation for surgical correlation.
+        ___ Không áp dụng (không có DCIS tồn dư trên mẫu bệnh phẩm)					
+        ___ Tất cả diện cắt cuối cùng đều cách DCIS trên 2 mm					
+        ___ DCIS còn trong vòng 0-2 mm ở các diện cắt					
+            (Các) Diện cắt còn DCIS (ở dấu mực): 				
+                Không thấy			
+                Nếu rõ: 			
+            (Các) Diện cắt cách DCIS dưới 1 mm (nhưng không ở dấu mực): 				
+                Không thấy			
+                Nếu rõ: 			
+            (Các) Diện cắt cách DCIS từ 1-2 mm: 				
+                Không thấy			
+                Nếu rõ: 			
+            +(Các) Diện cắt cách DCIS trên 2 mm: 				
+                Không thấy			
+                Nếu rõ: 			
+        ___ Khác: 					
+        ___ Không thể xác định: 					
+        +Bàn luận về Diện cắt đối với DCIS: 					#  (consider using for pleiomorphic or florid LCIS)
+
+HẠCH VÙNG						# For multiple separate primary cancers with different features, it may be relevant to describe the histologic features of the lymph node metastases in the "Regional Lymph Node Comment"
+    Tình trạng hạch vùng						
+        ___ Không áp dụng (không có hạch được gửi hoặc tìm thấy)					
+        ___ Có hạch vùng					
+            ___ Tất cả các hạch vùng âm tính với U				
+            ___ U có ở hạch vùng				
+                Số lượng hạch có di căn đại thể (Macrometastases – trên 2 mm):			
+                Số lượng hạch có di căn vi thể (Micrometastases – từ trên 0.2 đến 2 mm và/hoặc trên 200 tế bào) :			
+                Số lượng hạch có tế bào u đơn lẻ (Isolated Tumor Cells – ≤0.2 mm HOẶC ≤200 tế bào):			# Reporting the number of lymph nodes with isolated tumor cells is required only in the absence of macrometastasis or micrometastasis in other lymph nodes.
+                +Tổng số lượng hạch dương tính đại thể và vi thể được đếm cho pN: 			# If only micrometastasis is present, count them as pN1mi regardless of how many are present
+                Kích thước của ổ di căn hạch lớn nhất (mm):			# The size of a tumor deposit is determined by measuring the largest dimension of any group of cells that are touching one another (confluent or contiguous tumor cells), regardless of whether the deposit is confined to the lymph node, extends outside the node (extranodal extension), is totally present outside the lymph node and invading adipose tissue, or is present within a lymphatic channel adjacent to the node.
+                Xâm nhập ra ngoài hạch (Extranodal Extesion - ENE): 			# The measurement of extranodal extent can be performed either perpendicular to the lymph node capsule or in another dimension. As a general principle, the larger measurement can be preferentially used but there is no evidence to support a specific method. It is optional to report the specific measurement of extranodal extension, which may not be feasible when extensive (details of extranodal extension can also be described in the "Regional Lymph Node Comment" or the "Khác" sections).
+                    Không thấy		
+                    Có		
+            ___ Khác: 		+Kích thước của ổ xâm nhập ra ngoài hạch lớn nhất (mm): 		
+            ___ Không thể xác định: 		+Số lượng hạch có xâm nhập ra ngoài hạch: 		
+        ___ Khác: 					
+        ___ Không thể xác định: 					
+        Tổng số hạch được khảo sát (kể cả hạch sentinel và non-sentinel): 					
+        +Bàn luận về hạch vùng: 					
+
+DI CĂN XA					
+    Vị trí di căn xa: 						
+        Không áp dụng					
+        Hạch ngoài vùng:					
+        Phổi:					
+        Gan:					
+        Xương:					
+        Não:					
+        Khác:					
+        Không thể xác định:					
+
+PHÂN LOẠI GIAI ĐOẠN BỆNH HỌC pTNM (AJCC 8th)"						
+    Việc báo cáo phân loại pT, pN và pM (khi có thể) dựa trên thông tin mà bác sĩ Giải phẫu bệnh có được tại thời điểm lập báo cáo. Theo AJCC (chương 1, ấn bản số 8), bác sĩ điều trị có trách nhiệm xác định giai đoạn bệnh học cuối cùng dựa trên tất cả các thông tin liên quan, không chỉ giới hạn ở  mỗi báo cáo kết quả này.						
+    Phân loại sửa đổi: 						
+        Không áp dụng					
+        y (sau điều trị tân bổ trợ)					
+        r (tái phát)					
+    pT						
+        pT không được chỉ định (không thể xác định dựa trên các thông tin bệnh học hiện có)					
+        pT0: Không có bằng chứng u nguyên phát					# For the purposes of this checklist, these categories should only be used in the setting of preoperative (neoadjuvant) therapy for which a previously diagnosed invasive carcinoma is no longer present after treatment. Patients with pathological complete response (absence of residual invasive carcinoma in both the breast and lymph nodes) should be categorized as ypT0N0 or ypTisN0, not ypTX.
+        pTis (DCIS): Carcinoma ống tại chỗ					# For the purposes of this checklist, these categories should only be used in the setting of preoperative (neoadjuvant) therapy for which a previously diagnosed invasive carcinoma is no longer present after treatment. Patients with pathological complete response (absence of residual invasive carcinoma in both the breast and lymph nodes) should be categorized as ypT0N0 or ypTisN0, not ypTX.
+        pTis (Paget): Bệnh Paget của núm vú KHÔNG liên quan với Carcinoma xâm nhập và/hoặc DCIS ở nhu mô vú bên dưới					# Carcinomas in the breast parenchyma associated with Paget disease are categorized based on the size and characteristics of the parenchymal disease, although the presence of Paget disease should still be noted.
+        pT1: Kích thước lớn nhất của u nhỏ hơn hoặc bằng 20 mm					
+            pT1mi: Kích thước lớn nhất của u nhỏ hơn hoặc bằng 1 mm				
+            pT1a: Kích thước lớn nhất của u lớn hơn 1 mm nhưng nhỏ hơn hoặc bằng 5 mm				# Round any measurement greater than 1.0-1.9 mm to 2 mm
+            pT1b: Kích thước lớn nhất của u lớn hơn 5 mm nhưng nhỏ hơn hoặc bằng 10 mm				
+            pT1c: Kích thước lớn nhất của u lớn hơn 10 mm nhưng nhỏ hơn hoặc bằng 20 mm				
+            pT1 (phân nhóm không thể xác định)				
+        pT2: Kích thước lớn nhất của u lớn hơn 20 mm nhưng nhỏ hơn hoặc bằng 50 mm					
+        pT3: Kích thước lớn nhất của u lớn hơn 50 mm					
+        pT4: U với kích thước bất kỳ xâm nhập trực tiếp đến thành ngực và/hoặc da (có loét hoặc là nốt đại thể)					# Invasion of the dermis alone does not qualify as pT4.
+            pT4a: Xâm nhập đến thành ngực; xâm nhập hoặc dính với cơ ngực nhưng không đến các cấu trúc của thành ngực thì chưa đủ để phân nhóm T4				
+            pT4b: Da có loét và/hoặc nốt vệ tinh cùng bên và/hoặc phù (gồm cả dấu da quả cam - peau d'orange) nhưng chưa đủ tiêu chuẩn của carcinoma thể viêm				
+            pT4c: Có cả T4a và T4b				
+            pT4d: Carcinoma thể viêm				# Inflammatory carcinoma requires the presence of clinical findings of erythema and edema involving at least one-third or more of the skin of the breast. (Note N)
+            pT4 (phân nhóm không thể xác định)				
+        Hậu tố T: 					
+            Không áp dụng				
+            (m) nhiều u nguyên phát đồng thời trong một cơ quan				
+    pN						# Choose a category based on lymph nodes received with the specimen; immunohistochemistry and / or molecular studies are not required.
+    If internal mammary lymph nodes, infraclavicular nodes, or supraclavicular lymph nodes are included in the specimen, consult the AJCC Cancer Staging Manual for additional lymph node categories.						
+        pN không phân loại (không có hạch được gửi đến hoặc tìm thấy)					
+        pN không phân loại (không thể xác định dựa trên các thông tin bệnh học hiện có)					
+        pN0: Không có di căn hạch vùng hoặc chỉ có tế bào u đơn lẻ (ITCs only) 					# Isolated tumor cells (ITCs) are defined as small clusters of cells not greater than 0.2 mm or single tumor cells, or a cluster of fewer than 200 cells in a single histologic cross-section. ITCs may be detected by routine histology or by immunohistochemical (IHC) methods. Nodes containing only ITCs are excluded from the total positive node count when determining the N category but should be included in the total number of nodes evaluated.
+        pN0 (i+): Chỉ có tế bào u đơn lẻ (ITCs – cụm tế bào không quá 0.2 mm) ở trong các hạch vùng					
+        pN0 (mol+): Kết quả xét nghiệm phân tử dương tính (RT-PCR); không có tế bào u đơn lẻ (no ITCs)					
+        pN1mi: Di căn vi thể (Micrometastases – Khoảng 200 tế bào, lớn hơn 0.2 mm nhưng không quá 2.0 mm)					
+        pN1a: Di căn từ 1-3 hạch nách, có ít nhất 1 ổ di căn trên 2.0 mm 					# Approximately 1000 tumor cells are contained in a 3-dimensional 0.2 mm cluster. Thus, if more than 200 individual tumor cells are identified as single dispersed tumor cells or as a nearly confluent elliptical or spherical focus in a single histologic section of a lymph node, there is a high probability that more than 1000 cells are present in the lymph node. In these situations, the node should be classified as containing a micrometastasis (pN1mi). Cells in different lymph node cross-sections or longitudinal sections or levels of the block are not added together; the 200 cells must be in a single node profile even if the node has been thinly sectioned into multiple slices. It is recognized that there is substantial overlap between the upper limit of the ITC and the lower limit of the micrometastasis categories due to inherent limitations in pathologic nodal evaluation and detection of minimal tumor burden in lymph nodes. Thus, the threshold of 200 cells in a single cross-section is a guideline to help pathologists distinguish between these 2 categories. The pathologist should use judgment regarding whether it is likely that the cluster of cells represents a true micrometastasis or is simply a small group of isolated tumor cells.
+        pN1b: Di căn ở hạch sentinel vú trong cùng bên, loại trừ tế bào u đơn lẻ (ITCs)					
+        pN1c: Phối hợp pN1a và pN1b					
+        pN2a: Di ăn từ 4-9 hạch nách (có ít nhất 1 ổ di căn trên 2.0 mm)##					# Approximately 1000 tumor cells are contained in a 3-dimensional 0.2 mm cluster. Thus, if more than 200 individual tumor cells are identified as single dispersed tumor cells or as a nearly confluent elliptical or spherical focus in a single histologic section of a lymph node, there is a high probability that more than 1000 cells are present in the lymph node. In these situations, the node should be classified as containing a micrometastasis (pN1mi). Cells in different lymph node cross-sections or longitudinal sections or levels of the block are not added together; the 200 cells must be in a single node profile even if the node has been thinly sectioned into multiple slices. It is recognized that there is substantial overlap between the upper limit of the ITC and the lower limit of the micrometastasis categories due to inherent limitations in pathologic nodal evaluation and detection of minimal tumor burden in lymph nodes. Thus, the threshold of 200 cells in a single cross-section is a guideline to help pathologists distinguish between these 2 categories. The pathologist should use judgment regarding whether it is likely that the cluster of cells represents a true micrometastasis or is simply a small group of isolated tumor cells.
+        pN2b: Di căn xác định trên lâm sàng ở hạch vú trong đã/chưa xác nhận trên vi thể; với các hạch nách đều âm tính về mặt giải phẫu bệnh					
+        pN3a: Di căn từ 10 hạch nách trở lên (có ít nhất 1 ổ di căn trên 2.0 mm)##; hoặc di căn tới hạch dưới đòn (hạch nách nhóm III)					# Approximately 1000 tumor cells are contained in a 3-dimensional 0.2 mm cluster. Thus, if more than 200 individual tumor cells are identified as single dispersed tumor cells or as a nearly confluent elliptical or spherical focus in a single histologic section of a lymph node, there is a high probability that more than 1000 cells are present in the lymph node. In these situations, the node should be classified as containing a micrometastasis (pN1mi). Cells in different lymph node cross-sections or longitudinal sections or levels of the block are not added together; the 200 cells must be in a single node profile even if the node has been thinly sectioned into multiple slices. It is recognized that there is substantial overlap between the upper limit of the ITC and the lower limit of the micrometastasis categories due to inherent limitations in pathologic nodal evaluation and detection of minimal tumor burden in lymph nodes. Thus, the threshold of 200 cells in a single cross-section is a guideline to help pathologists distinguish between these 2 categories. The pathologist should use judgment regarding whether it is likely that the cluster of cells represents a true micrometastasis or is simply a small group of isolated tumor cells.
+        pN3b: pN1a hoặc pN2a, và có cN2b (hạch vú trong dương tính trên hình ảnh); hoặc pN2a và có pN1b					
+        pN3c: Di căn ở hạch thượng đòn cùng bên					
+        Hậu tố N: 					
+            Không áp dụng				
+            "(sn): Hạch sentinel được đánh giá. Nếu từ 6 hạch trở lên được bóc, không nên sử dụng hậu tố này."				
+            (f): Di căn hạch xác nhận bởi FNA hoặc CNB				
+    pM						
+        Không áp dụng - pM không thể xác định trên các bệnh phẩm được gửi đến					
+        pM1: Mô học đã xác nhận ổ di căn trên 0.2 mm					
+        +Thông tin di căn cụ thể (nếu được lấy từ những lần trước): 					
+
+CÁC TỔN THƯƠNG KHÁC
+    +Các tổn thương khác: 						
+						
+
+CÁC XÉT NGHIỆM ĐẶC BIỆT
+    Các xét nghiệm đặc biệt được xét nghiệm trước đó: 						# Ghi rõ mã khối u nếu có nhiều khối u
+
+BÀN LUẬN / GHI CHÚ
+    Ghi chú: 						

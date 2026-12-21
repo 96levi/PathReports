@@ -1,0 +1,278 @@
+TÓM TẮT CA BỆNH: (THỰC QUẢN) 									
+    Tiêu chuẩn: AJCC-UICC 8									
+    CAP v4.3.0.0	# https://www.cap.org/wp-content/uploads/2026/12/Esophagus_4.3.0.0.REL_CAPCP.pdf?download=true								
+									
+
+THÔNG TIN LÂM SÀNG - CẬN LÂM SÀNG									
+    Thông tin:___									
+
+MẪU BỆNH PHẨM								
+    Thủ thuật/Phẫu thuật									
+        Cắt bỏ qua nội soi (Endoscopic resection)								
+        Phẫu thuật cắt thực quản (Esophagectomy)								
+        Phẫu thuật cắt thực quản dạ dày (Esophagogastrectomy)								
+        Khác:								
+        Không có thông tin								
+
+KHỐI U							
+    Vị trí khối u						
+        Thực quản 1/3 trên (đoạn cổ):								
+        Thực quản 1/3 giữa (trung thất trên)								
+        Thực quản 1/3 giữa (trung thất giữa):								
+        Thực quản 1/3 giữa, NOS:								
+        Thực quản 1/3 dưới (trung thất dưới):								
+        Vùng nối thực quản - dạ dày (EGJ):								
+        Phần trên dạ dày / tâm vị:								
+        Khác:								
+        Thực quản, NOS:								
+    Liên quan giữa khối u và vùng nối thực quản - dạ dày:									
+        Khối u nằm hoàn toàn ở ống thực quản và không liên quan với vùng nối								
+        Trung tâm u nằm ở đầu dưới thực quản VÀ u có liên quan với vùng nối								
+        Trung tâm u nằm ở vùng nối								
+        Trung tâm u cách xa ≤ 2 cm về phía dạ dày / tâm vị và u liên quan với vùng nối								# Sử dụng bảng báo cáo của dạ dày nếu: (1) u liên quan với vùng nối nhưng trung tâm u cách xa hơn 2cm về phía dạ dạy hoặc (2) trung tâm u cách xa dưới 2cm nhưng u không liên quan với vùng nối
+        Không có thông tin								
+        Không thể xác định:								
+    Khoảng cách từ vùng nối đến trung tâm u									
+        Ghi rõ bằng centimet (cm):								
+        Khác:								
+        Không thể xác định:								
+        Không áp dụng								
+    Loại mô học									
+        Adenocarcinoma, NOS	
+        Adenocarcinoma dạng ống (Tubular adenocarcinoma)	
+        Adenocarcinoma dạng nhú (Papillary adenocarcinoma)						
+        Carcinoma kém liên kiết (Gồm cả loại tế bào nhẫn và không phải tế bào nhẫn)(Poorly cohesive carcinoma)
+        Adenocarcinoma dạng nhầy (trên 50% nhầy) (Mucinous adenocarcinoma)
+        Carcinoma hỗn hợp (hỗn hợp thành phần tuyến (ống/nhú) và tế bào nhẫn/kém liên kết) (nêu rõ các thành phần): 
+        Carcinoma tế bào gai, NOS (Squamous cell carcinoma, NOS)								
+        Carcinoma tế bào gai dạng đáy (Basaloid squamous cell carcinoma)								
+        Carcinoma tế bào gai hình thoi (Spindle cell squamous cell carcinoma)								
+        Carcinoma tế bào gai dạng sarcoma (Sarcomatiod squamous cell carcinoma)
+        Carcinoma tế bào gai dạng mụn cóc (Verrucous squamous cell carcinoma)
+        Carcinoma tuyến-gai (Adenosquamous carcinoma)
+        Carcinoma nang dạng tuyến (Adenoid cystic carcinoma)
+        Carcinoma dạng nhầy-bì (Mucoepidermoid carcinoma)
+        Carcinoma không biệt hóa (Gồm cả carcinoma không biệt hóa thiếu phức hợp SWI/SNF) (Undifferentiated carcinoma)								
+        Adenocarcinoma dạng gan (Hepatoid adenocarcinoma)
+        Adenocarcinoma với biệt hóa nguyên bào ruột (Adenocarcinoma with enteroblastic differentiation)
+        Carcinoma dạng lympho-biểu mô (Lymphoepithelioma-like carcinoma)								
+        Carcinoma thần kinh nội tiết tế bào lớn (Large cell neuroendocrine carcinoma)								
+        Carcinoma thần kinh nội tiết tế bào nhỏ (Small cell neuroendocrine carcinoma)								
+        Carcinoma thần kinh nội tiết (kém biệt hóa) [Neuroendocrine carcinoma (poorly differentiated)]								# Chọn mục này nếu không thể xác định tế bào lớn hay tế bào nhỏ
+        Adenocarcinoma dạng lưỡng tính (Amphicrine-like adenocarcinoma)
+        Carcinoma tế bào gai dạng lưỡng tính (Amphicrine-like squamous cell carcinoma)
+        Carcinoma hỗn hợp thần kinh nội tiết-tế bào gai (Mixed squamous cell carcinoma-neuroendocrine carcinoma)								
+        Carcinoma hỗn hợp thần kinh nội tiết-adenocarcinoma (Mixed adenocarcinoma-neuroendocrine carcinoma)								
+        U hỗn hợp thần kinh nội tiết-adenocarcinoma (Mixed adenocarcinoma-neuroendocrine tumor)								
+        U thần kinh nội tiết biệt hóa tốt, độ 1 (G1, well-differentiated neuroendocrine tumor)								
+        U thần kinh nội tiết biệt hóa tốt, độ 2 (G2, well-differentiated neuroendocrine tumor)								
+        U thần kinh nội tiết biệt hóa tốt, độ 3 (G3, well-differentiated neuroendocrine tumor)								
+        Loại mô học khác:								
+        Carcinoma, không thể xác định loại mô học:								
+            +Bàn luận về loại mô học:							
+    Độ mô học	# Phân độ này không áp dụng cho adenoid cystic carcinoma, mucoepidermoid carcinoma, well-differentiated neuroendocrine tumor và high-grade neuroendocrine carcinoma. Histologic grading applies to tubular, papillary, mucinous, and mixed adenocarcinomas and not to any of the other adenocarcinoma subtypes.
+        Không áp dụng
+        G1, biệt hóa tốt (well differentiated)								
+        G2, biệt hóa trung gian (moderately differentiated)								
+        G3, biệt hóa kém, không biệt hóa (poorly differentiated, undifferentiated)								
+        Khác:								
+        GX, không thể đánh giá:															
+    Kích thước u									
+        Đường kính lớn nhất (cm):								
+            +Đường kính bổ sung (cm):							
+        Không thể đánh giá:								
+    Xâm lấn của u									
+        Loạn sản độ cao / Carcinoma tại chỗ (High-grade dysplasia / carcinoma in situ) # (defined as malignant cells confined to the epithelium by the basement membrane) 								Carcinoma in situ được định nghĩa là các tế bào ác tính nằm gọn trong lớp biểu mô trên màng đáy
+        Xâm lấn lớp đệm (Invades lamina propria)								
+        Xâm lấn lớp cơ niêm (Invades muscularis mucosae)								
+        Xâm lấn dưới niêm mạc (Invades submucosa)
+            +Độ sâu xâm nhập dưới niêm mạc (mm): 								
+        Xâm lấn lớp cơ chính (Invades muscularis propria)								
+        Xâm lấn mô liên kết ngoài thực quản (Invades adventitia)
+        Xâm lấn thanh mạc # The stomach and intra-abdominal segment of the esophagus are covered by visceral peritoneum								
+        Xâm lấn (các) cấu trúc, cơ quan lân cận								
+            Màng phổi:							
+            Màng ngoài tim:							
+            Tĩnh mạch đơn (Azygos vein):							
+            Cơ hoành:							
+            Phúc mạc:							
+            Động mạch chủ:							
+            Thân đốt sống:							
+            Đường thở:							
+            Khác:							
+        Không thể xác định:								
+        Không có bằng chứng u nguyên phát								
+    Đáp ứng điều trị									
+        Không phát hiện
+        Không rõ tiền sử điều trị trước phẫu thuật								
+        Có đáp ứng, không còn tế bào u còn sống (Đáp ứng hoàn toàn, 0 điểm) (complete response, score 0) 								
+        Có đáp ứng, còn các tế bào u đơn lẻ hoặc các đám nhỏ hiếm gặp (Đáp ứng gần như hoàn toàn, 1 điểm) (near complete response, score 1) 								
+        Có đáp ứng, phân u tồn dư có bằng chứng u thoái triển, nhưng còn nhiều mô u hơn là các tế bào u đơn lẻ hoặc các đám nhỏ hiếm gặp (Đáp ứng một phần, 2 điểm) (partial response, score 2) 								
+        Có đáp ứng (NOS)								
+        Không có, mô u lan rộng và không thấy bằng chứng u thoái triển (Không đáp ứng / đáp ứng kém, 3 điểm) (poor or no response, score 3) 								
+        Không thể xác định:								
+    Xâm lấn mạch máu / mạch bạch huyết									
+        Không tìm thấy								
+        Có								
+        Không thể xác định:								
+    Xâm lấn quanh thần kinh									
+        Không tìm thấy								
+        Có								
+        Không thể xác định:								
+    +Bàn luận về khối u:									
+
+
+
+
+
+
+
+
+
+
+
+DIỆN CẮT								
+Tình trạng diện cắt đối với carcinoma xâm nhập									
+	Tất cả diện cắt âm tính với carcinoma xâm nhập								
+		+Diện cắt gần với ung thư xâm nhập nhất							(select all that apply)
+			Diện cắt gần (Proximal):						
+			Diện cắt xa (Distal):						
+			Diện cắt vòng (Radial):						
+			Diện cắt niêm mạc (Mucosal):						
+			Diện cắt sâu (Deep):						
+			Khác:						
+			Không thể xác định:						
+		Khoảng cách từ Carcinoma xâm nhập đến Diện cắt gần nhất							
+			Khoảng cách chính xác tính bằng cm:						
+			Lớn hơn 1 cm						
+			Khoảng cách chính xác tính bằng mm:						
+			Lớn hơn 10 mm						
+			Khác:						
+			Không thể xác định:						
+	Còn carcinoma xâm nhập tại diện cắt								
+		(Các) Diện cắt còn Carcinoma xâm nhập							(select all that apply)
+			Diện cắt gần (Proximal):						
+			Diện cắt xa (Distal):						
+			Diện cắt vòng (Radial):						
+			Diện cắt niêm mạc (Mucosal):						
+			Diện cắt sâu (Deep):						
+			Khác:						
+			Không thể xác định:						
+	Khác:								
+	Không thể xác định:								
+	Không áp dụng								
+									
+Tình trạng diện cắt đối với loạn sản và dị sản ruột									 (select all that apply)
+	Tất cả diện cắt âm tính với loạn sản								
+	Còn loạn sản biểu mô vảy độ thấp tại diện cắt								 (select all that apply)
+		Diện cắt gần (Proximal):							
+		Diện cắt xa (Distal):							
+		Diện cắt niêm mạc (Mucosal):							
+		Khác:							
+		Không thể xác định:							
+	Còn loạn sản biểu mô vảy độ cao tại diện cắt								 (select all that apply)
+		Diện cắt gần (Proximal):							
+		Diện cắt xa (Distal):							
+		Diện cắt niêm mạc (Mucosal):							
+		Khác:							
+		Không thể xác định:							
+	Còn loạn sản biểu mô tuyến độ thấp tại diện cắt								
+		Diện cắt gần (Proximal):							
+		Diện cắt xa (Distal):							
+		Diện cắt niêm mạc (Mucosal):							
+		Khác:							
+		Không thể xác định:							
+	Còn loạn sản biểu mô tuyến độ cao tại diện cắt								
+		Diện cắt gần (Proximal):							
+		Diện cắt xa (Distal):							
+		Diện cắt niêm mạc (Mucosal):							
+		Khác:							
+		Không thể xác định:							
+	Còn dị sản ruột (Barrett) tại diện cắt, không kèm loạn sản								
+		Diện cắt gần (Proximal):							
+		Diện cắt xa (Distal):							
+		Diện cắt niêm mạc (Mucosal):							
+		Khác:							
+		Không thể xác định:							
+	Khác:								
+	Không thể xác định:								
+	Không áp dụng								
+									
++Bàn luận về diện cắt									
+"
+HẠCH VÙNG"									
+Tình trạng hạch vùng									
+	Không áp dụng (Không có hạch được gửi đến hoặc tìm thấy)								
+	Có hạch vùng								
+		Tất cả hạch vùng âm tính với u							
+		Có u ở hạch vùng							Number of Lymph Nodes with Tumor 
+			Số lượng chính xác:		hạch				
+			Tối thiểu:		hạch				
+			Khác:						
+			Không thể xác định:						
+	Khác:								
+	Không thể xác định:								
+	Tổng số hạch khảo sát								
+		Số lượng chính xác:		hạch					
+		Tối thiểu:		hạch					
+		Khác:							
+		Không thể xác định:							
+									
++Bàn luận về hạch vùng:									
+"
+DI CĂN XA"									
+Vị trí di căn xa:									(select all that apply)
+	Không áp dụng								
+	Hạch ngoài vùng:								
+	Gan:								
+	Khác:								
+	Không thể xác định:								
+"
+PHÂN LOẠI GIAI ĐOẠN BỆNH HỌC pTNM (AJCC 8th)"									
+Ký hiệu mô tả TNM									(select all that apply)
+	Không áp dụng								
+	m (nhiều u nguyên phát) 								
+	r (tái phát) 								
+	y (sau điều trị) 								
+pT									
+	pT không xác định (không thể đánh giá dựa trên các thông tin bệnh học hiện có)								
+	pT0: Không có bằng chứng u nguyên phát								
+	pTis: Loạn sản độ cao, được định nghĩa là tế bào ác tính nằm giới hạn trên lớp biểu mô bởi màng đáy								
+	pT1: U xâm nhập lớp đệm, lớp cơ niêm hoặc lớp dưới niêm mạch								
+	pT1a: U xâm nhập lớp đệm hoặc lớp cơ niêm								
+	pT1b: U xâm nhập lớp dưới niêm mạc								
+	pT1 (không thể xác định phân nhóm cụ thể)								
+	pT2: U xâm nhập lớp cơ chính								
+	pT3: U xâm nhập lớp vỏ ngoài (adventitia)								
+	pT4: U xâm nhập các cấu trúc lân cận								
+	pT4a: U xâm nhập màng phổi, màng ngoài tim, tĩnh mạch đơn, cơ hoành, hoặc phúc mạc								
+	pT4b: U xâm nhập các cấu trúc lân cận khác, như là động mạch chủ, thân đốt sống, đường thở								
+	pT4 (không thể xác định phân nhóm cụ thể)								
+pN									
+	pN không xác định (không có hạch được gửi đến hoặc tìm thấy)								
+	pN không xác định (không đánh giá được dựa trên các thông tin bệnh học hiện có)								
+	pN0: Không có di căn hạch vùng								
+	pN1: Di căn ở một hoặc hai hạch vùng								
+	pN2: Di căn từ ba đến sáu hạch vùng								
+	pN3: Di căn từ bảy hạch vùng trở lên								
+pM 									(required only if confirmed pathologically) 
+	Không áp dụng, pM không thể đánh giá dựa trên mẫu bệnh phẩm được gửi đến								
+	pM1: Di căn xa								
+"
+(CÁC) TỔN THƯƠNG KHÁC"									Nếu có
++Các tổn thương khác kèm theo									(select all that apply)
+	Không phát hiện								
+	Dị sản ruột (Barrett's thực quản)								
+	Loạn sản biểu mô vảy độ thấp								
+	Loạn sản biểu mô vảy độ cao								
+	Loạn sản biểu mô tuyến độ thấp								
+	Loạn sản biểu mô tuyến độ cao								
+	Viêm thực quản:								
+	Viêm dạ dày:								
+	Khác:								
+"
+CÁC XÉT NGHIỆM CHUYÊN SÂU"									For HER2 reporting, the CAP Gastric HER2 template should be used. Pending biomarker studies should be listed in the Comments section of this report. 
+Xét nghiệm:									
+"
+BÀN LUẬN"									
+Bàn luận:									

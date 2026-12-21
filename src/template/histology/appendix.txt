@@ -3,7 +3,7 @@ TÓM TẮT CA BỆNH: (Ruột thừa)                     �
     CAP v5.1.0.0 # https://www.cap.org/wp-content/uploads/2026/12/Appendix_5.2.0.0.REL_CAPCP.pdf?download=true                                                                                  
 
 THÔNG TIN LÂM SÀNG - CẬN LÂM SÀNG                                        
-    Thông tin:                                        
+    Thông tin:___                                        
 
 MẪU BỆNH PHẨM                                        
     Thủ thuật/Phẫu thuật # Right colectomy or cecectomy often includes appendectomy but sometimes follows appendectomy and may need staging                                        
@@ -186,8 +186,8 @@ CÁC TỔN THƯƠNG KHÁC                           �
 
 CÁC XÉT NGHIỆM ĐẶC BIỆT                                        
     +Các xét nghiệm bộ trợ                                        
-            Được thực hiện:                                
+            Được thực hiện:___                                
             Không được thực hiện                                
 
 BÀN LUẬN                                        
-    Bàn luận:                                        
+    Bàn luận:___                                       

@@ -95,6 +95,20 @@ export const TEMPLATE_CATALOG: readonly TemplateCatalogItem[] = [
     load: () => import('./templates/histology/appendix').then((m) => m.default),
   },
   {
+    id: "histology/breast-bx",
+    name: "Breast Bx",
+    category: "Histology",
+    fileName: "breast-bx.txt",
+    load: () => import('./templates/histology/breast-bx').then((m) => m.default),
+  },
+  {
+    id: "histology/breast-res",
+    name: "Breast Res",
+    category: "Histology",
+    fileName: "breast-res.txt",
+    load: () => import('./templates/histology/breast-res').then((m) => m.default),
+  },
+  {
     id: "histology/thyroid",
     name: "Thyroid",
     category: "Histology",

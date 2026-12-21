@@ -4,7 +4,7 @@ TÓM TẮT CA BỆNH: (U thần kinh nội tiết ở ruột thừa) 
 									
 
 THÔNG TIN LÂM SÀNG - CẬN LÂM SÀNG								
-    Thông tin:									
+    Thông tin:___									
 
 MẪU BỆNH PHẨM									
     Thủ thuật/Phẫu thuật									
@@ -146,8 +146,8 @@ CÁC TỔN THƯƠNG KHÁC
 
 CÁC XÉT NGHIỆM ĐẶC BIỆT									
     +Các xét nghiệm bộ trợ									
-        Được thực hiện: 								
+        Được thực hiện:___ 								
         Không được thực hiện								
 
 BÀN LUẬN									
-    Bàn luận: 									
+    Bàn luận:___ 									

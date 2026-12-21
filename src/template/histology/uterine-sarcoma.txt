@@ -3,7 +3,7 @@ TÓM TẮT CA BỆNH: (Tử cung (Sarcoma)) 
 	CAP v4.4.0.0 # https://www.cap.org/wp-content/uploads/protocols/Uterus.Sarc_4.4.0.0.REL_CAPCP.pdf?download=true									
 									
 THÔNG TIN LÂM SÀNG - CẬN LÂM SÀNG									
-	Thông tin:									
+	Thông tin:___									
 
 MẪU BỆNH PHẨM									# For information about lymph node sampling, please refer to the Regional Lymph Node section.
 	Thủ thuật/Phẫu thuật									
@@ -229,8 +229,8 @@ FIGO STAGE
 
 CÁC XÉT NGHIỆM ĐẶC BIỆT									
 	+Các xét nghiệm bộ trợ									
-		Được thực hiện: 								
+		Được thực hiện:___ 								
 		Không được thực hiện								
 
 BÀN LUẬN									
-	Bàn luận: 									
+	Bàn luận:___									

@@ -329,7 +329,7 @@ CÁC TỔN THƯƠNG KHÁC
 		Khác: 								
 
 CÁC XÉT NGHIỆM ĐẶC BIỆT									# Để báo cáo kết quả xét nghiệm phân tử và các xét nghiệm dấu ấn sinh học ung thư khác, nên sử dụng Mẫu Báo cáo Dấu ấn Sinh học Tuyến giáp của CAP. Các xét nghiệm dấu ấn sinh học đang chờ kết quả nên được liệt kê trong phần Bàn luận/Ghi chú của báo cáo này.
-	Các xét nghiệm đặc biệt: 									
+	Các xét nghiệm đặc biệt:___									
 
 BÀN LUẬN / GHI CHÚ								
-	Ghi chú: 									
+	Ghi chú:___									

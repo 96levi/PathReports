@@ -2,7 +2,7 @@ TÓM TẮT CA BỆNH: (CARCINOMA XÂM NHẬP CỦA TUYẾN VÚ: SINH THIẾT) 
     CAP v1.3.0.0	# https://www.cap.org/wp-content/uploads/2026/06/Breast.Invasive.Bx_1.3.0.0.REL_CAPCP.pdf?download=true								
 
 THÔNG TIN LÂM SÀNG - CẬN LÂM SÀNG				
-    Thông tin:					
+    Thông tin:___					
 
 MẪU BỆNH PHẨM					
     Thủ thuật:					
@@ -12,8 +12,8 @@ MẪU BỆNH PHẨM
         Không có thông tin				
 
 KHỐI U				
-    +Vị trí sinh thiết:	Vú phải 10h/1.5cm 				# Tumor Site descriptor should specify the location of the biopsy site as designated by radiology or clinical note (e.g., “R1, 3:00, 2 cm from nipple” or “upper outer quadrant”).
-    Loại mô học					The latest WHO Breast Tumours criteria should be used to classify histologic type. For favorable histologic types that require greater than 90% for the diagnosis of the pure / non-mixed form (such as mucinous, tubular and cribriform), these histologic types should only be used if the material in the biopsy sample would be consistent with this diagnosis if it all looked similar on surgical excision (e.g., not high-grade and not mixed with non-special type cancer histology). Invasive cancers with histology that is considered a “specific morphologic pattern” of invasive breast cancer of no special type / ductal include: invasive carcinoma with neuroendocrine differentiation, medullary pattern, and other rare patterns such as osteoclast-like stromal giant cell rich. For carcinomas with some features of a specific type that are not definitive, or rare tumor types not otherwise listed, use “Other histologic type” and specify / describe. Microinvasion is not considered a histologic type.
+    +Vị trí sinh thiết:				# Tumor Site descriptor should specify the location of the biopsy site as designated by radiology or clinical note (e.g., “R1, 3:00, 2 cm from nipple” or “upper outer quadrant”).
+    Loại mô học					# The latest WHO Breast Tumours criteria should be used to classify histologic type. For favorable histologic types that require greater than 90% for the diagnosis of the pure / non-mixed form (such as mucinous, tubular and cribriform), these histologic types should only be used if the material in the biopsy sample would be consistent with this diagnosis if it all looked similar on surgical excision (e.g., not high-grade and not mixed with non-special type cancer histology). Invasive cancers with histology that is considered a “specific morphologic pattern” of invasive breast cancer of no special type / ductal include: invasive carcinoma with neuroendocrine differentiation, medullary pattern, and other rare patterns such as osteoclast-like stromal giant cell rich. For carcinomas with some features of a specific type that are not definitive, or rare tumor types not otherwise listed, use “Other histologic type” and specify / describe. Microinvasion is not considered a histologic type.
         Carcinoma xâm nhập loại không đặc biệt (IBC-NST) (ống)				
         Carcinoma xâm nhập loại không đặc biệt (IBC-NST) (ống) với kiểu hình:				
         Carcinoma thể thùy xâm nhập, kinh điển (ILC, classic)			
@@ -35,7 +35,7 @@ KHỐI U
         Carcinoma nang dạng tuyến, kinh điển (Adenoid cystic carcinoma, classic)			
         Carcinoma chế tiết (Secretory carcinoma)				
         Loại khác chưa được liệt kê:				
-    +Bàn luận loại mô học					
+    +Bàn luận loại mô học:					
     Độ mô học (Nottingham Histologic Score)					
         Không áp dụng (Không còn carcinoma tồn dư / Chỉ có vi xâm nhập)				
         Điểm Nottingham				
@@ -124,7 +124,7 @@ CÁC PHÁT HIỆN KHÁC
     +Các phát hiện khác: 					
 
 XÉT NGHIỆM ĐẶC BIỆT				# For hormone receptor and HER2 reporting, the CAP Breast Biomarker Template should be used. www.cap.org/cancerprotocols
-    +Các xét nghiệm dấu ấn sinh học: 					
+    +Các xét nghiệm dấu ấn sinh học:___ 					
 
 BÀN LUẬN					
-    Bàn luận:					
+    Bàn luận:___					

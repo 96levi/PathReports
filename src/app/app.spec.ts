@@ -129,8 +129,8 @@ describe('App & ChecklistService', () => {
     const compiled = fixture.nativeElement as HTMLElement;
     const cards = compiled.querySelectorAll('.template-card');
     expect(cards.length).toBeGreaterThanOrEqual(11);
-    expect(compiled.textContent).toContain('Cytology');
-    expect(compiled.textContent).toContain('Histology');
+    expect(compiled.textContent).toContain('Tế bào học');
+    expect(compiled.textContent).toContain('Mô bệnh học');
     expect(compiled.textContent).toContain('Appendix');
 
     const service = TestBed.inject(ChecklistService);

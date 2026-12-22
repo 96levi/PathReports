@@ -14,9 +14,9 @@ interface TemplateGroup {
     '(document:keydown.escape)': 'closeMenu.emit()',
   },
   template: `
-    <section class="menu-panel no-print" aria-label="Template library menu">
+    <section class="menu-panel no-print" aria-label="Danh sách mẫu báo cáo">
       <div class="menu-top">
-        <div class="category-tabs" role="tablist" aria-label="Template categories">
+        <div class="category-tabs" role="tablist" aria-label="Nhóm mẫu báo cáo">
           @for (cat of categories(); track cat) {
             <button
               type="button"
@@ -26,7 +26,7 @@ interface TemplateGroup {
               [attr.aria-selected]="selectedCategory() === cat"
               (click)="selectedCategory.set(cat)"
             >
-              {{ cat }}
+              {{ formatCategoryLabel(cat) }}
               <span class="cat-count">{{ countForCategory(cat) }}</span>
             </button>
           }
@@ -36,15 +36,15 @@ interface TemplateGroup {
           <input
             type="search"
             class="search-input"
-            placeholder="Search templates..."
-            aria-label="Search templates"
+            placeholder="Tìm mẫu báo cáo..."
+            aria-label="Tìm mẫu báo cáo"
             [value]="searchQuery()"
             (input)="onSearch($event)"
           />
           <button
             type="button"
             class="close-btn"
-            aria-label="Close template menu"
+            aria-label="Đóng danh sách mẫu"
             (click)="closeMenu.emit()"
           >
             ✕
@@ -53,12 +53,12 @@ interface TemplateGroup {
       </div>
 
       @if (groupedTemplates().length === 0) {
-        <p class="no-results">No templates match "{{ searchQuery() }}".</p>
+        <p class="no-results">Không tìm thấy mẫu phù hợp với "{{ searchQuery() }}".</p>
       } @else {
         <div class="groups">
           @for (group of groupedTemplates(); track group.category) {
             <div class="group-block">
-              <h3 class="group-title">{{ group.category }}</h3>
+              <h3 class="group-title">{{ formatCategoryLabel(group.category) }}</h3>
               <div class="template-grid">
                 @for (item of group.items; track item.id) {
                   <button
@@ -71,7 +71,7 @@ interface TemplateGroup {
                     <span class="card-name">
                       {{ item.name }}
                       @if (item.id === activeId()) {
-                        <span class="active-mark" aria-label="Active">✓</span>
+                        <span class="active-mark" aria-label="Đang chọn">✓</span>
                       }
                     </span>
                     <span class="card-file">{{ item.fileName }}</span>
@@ -312,6 +312,19 @@ export class TemplateMenuComponent {
       .sort(([a], [b]) => a.localeCompare(b))
       .map(([category, items]) => ({ category, items }));
   });
+
+  protected formatCategoryLabel(category: string): string {
+    switch (category) {
+      case 'All':
+        return 'Tất cả';
+      case 'Cytology':
+        return 'Tế bào học';
+      case 'Histology':
+        return 'Mô bệnh học';
+      default:
+        return category;
+    }
+  }
 
   protected countForCategory(category: string): number {
     if (category === 'All') {

@@ -13,6 +13,9 @@ import { ChecklistService } from './services/checklist.service';
   templateUrl: './app.html',
   styleUrl: './app.css',
   changeDetection: ChangeDetectionStrategy.OnPush,
+  host: {
+    '(window:scroll)': 'onWindowScroll()',
+  },
 })
 export class App implements OnInit {
   protected readonly checklist = inject(ChecklistService);
@@ -21,6 +24,7 @@ export class App implements OnInit {
   protected readonly isMenuOpen = signal(true);
   protected readonly isEditorOpen = signal(false);
   protected readonly isDonationOpen = signal(false);
+  protected readonly showScrollTop = signal(false);
   protected readonly editorDraft = signal(this.checklist.rawTemplate());
   protected readonly copyStatus = signal<'idle' | 'copied' | 'error'>('idle');
   protected readonly isDraggingFile = signal(false);
@@ -48,6 +52,19 @@ export class App implements OnInit {
     this.isDonationOpen.set(false);
   }
 
+  protected onWindowScroll(): void {
+    const shouldShow = typeof window !== 'undefined' && window.scrollY > 240;
+    if (this.showScrollTop() !== shouldShow) {
+      this.showScrollTop.set(shouldShow);
+    }
+  }
+
+  protected scrollToTop(): void {
+    if (typeof window !== 'undefined') {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  }
+
   protected async onSelectCatalogTemplate(item: TemplateCatalogItem): Promise<void> {
     this.fileError.set(null);
     try {
@@ -56,7 +73,7 @@ export class App implements OnInit {
       this.isMenuOpen.set(false);
       this.isPrintPreview.set(false);
     } catch {
-      this.fileError.set(`Could not load template "${item.name}" (${item.fileName}).`);
+      this.fileError.set(`Không thể tải mẫu "${item.name}" (${item.fileName}).`);
     }
   }
 
@@ -183,7 +200,7 @@ export class App implements OnInit {
 
   private readTemplateFile(file: File): void {
     if (!file.name.toLowerCase().endsWith('.txt') && file.type && file.type !== 'text/plain') {
-      this.fileError.set('Please select a plain-text (.txt) checklist template file.');
+      this.fileError.set('Vui lòng chọn tệp văn bản thuần (.txt).');
       return;
     }
 
@@ -197,7 +214,7 @@ export class App implements OnInit {
       this.isPrintPreview.set(false);
     };
     reader.onerror = () => {
-      this.fileError.set(`Could not read "${file.name}". Please try again.`);
+      this.fileError.set(`Không thể đọc tệp "${file.name}". Vui lòng thử lại.`);
     };
     reader.readAsText(file, 'utf-8');
   }

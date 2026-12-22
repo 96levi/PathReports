@@ -6,19 +6,19 @@ import { SavedPreset } from '../../models/checklist.model';
   standalone: true,
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
-    <section class="preset-bar no-print" aria-label="Prefilled versions">
+    <section class="preset-bar no-print" aria-label="Mẫu điền sẵn">
       <div class="preset-header">
         <div class="preset-title-group">
-          <span class="preset-title">Prefilled Versions</span>
-          <span class="preset-count">{{ presets().length }} saved</span>
+          <span class="preset-title">Mẫu điền sẵn</span>
+          <span class="preset-count">{{ presets().length }} đã lưu</span>
         </div>
 
         <form class="save-form" (submit)="onSubmit($event)">
           <input
             type="text"
             class="preset-input"
-            placeholder="Name this prefilled version..."
-            aria-label="Prefilled version name"
+            placeholder="Đặt tên mẫu điền sẵn..."
+            aria-label="Tên mẫu điền sẵn"
             [value]="nameDraft()"
             (input)="onNameInput($event)"
           />
@@ -27,14 +27,14 @@ import { SavedPreset } from '../../models/checklist.model';
             class="save-btn"
             [disabled]="!canSave()"
           >
-            {{ isUpdatingExisting() ? 'Update' : 'Save Prefilled' }}
+            {{ isUpdatingExisting() ? 'Cập nhật' : 'Lưu mẫu điền sẵn' }}
           </button>
         </form>
       </div>
 
       @if (presets().length === 0) {
         <p class="preset-empty">
-          Check items and fill fields below, then enter a name and click <strong>Save Prefilled</strong> to reuse it anytime for this template.
+          Chọn các mục và điền thông tin bên dưới, sau đó đặt tên và bấm <strong>Lưu mẫu điền sẵn</strong> để dùng lại cho các ca tương tự.
         </p>
       } @else {
         <div class="preset-chips" role="list">
@@ -60,26 +60,26 @@ import { SavedPreset } from '../../models/checklist.model';
                   <button
                     type="button"
                     class="confirm-yes"
-                    aria-label="Confirm delete"
+                    aria-label="Xác nhận xóa"
                     (click)="onConfirmDelete(preset.id)"
                   >
-                    Delete
+                    Xóa
                   </button>
                   <button
                     type="button"
                     class="confirm-no"
-                    aria-label="Cancel delete"
+                    aria-label="Hủy xóa"
                     (click)="confirmDeleteId.set(null)"
                   >
-                    Cancel
+                    Hủy
                   </button>
                 </span>
               } @else {
                 <button
                   type="button"
                   class="chip-delete"
-                  [attr.aria-label]="'Delete ' + preset.name"
-                  title="Delete prefilled version"
+                  [attr.aria-label]="'Xóa ' + preset.name"
+                  title="Xóa mẫu điền sẵn"
                   (click)="confirmDeleteId.set(preset.id)"
                 >
                   ✕

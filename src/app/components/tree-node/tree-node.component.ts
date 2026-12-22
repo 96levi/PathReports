@@ -82,7 +82,7 @@ import { ChecklistService, parseNoteSegments } from '../../services/checklist.se
             <button
               type="button"
               class="note-trigger"
-              [attr.aria-label]="'Note for ' + node().label"
+              [attr.aria-label]="'Ghi chú cho ' + node().label"
               [attr.aria-expanded]="isNotePinned()"
               (click)="toggleNotePin($event)"
             >
@@ -114,7 +114,7 @@ import { ChecklistService, parseNoteSegments } from '../../services/checklist.se
             class="inline-input"
             [value]="node().value"
             [attr.aria-label]="node().label"
-            placeholder="Enter value..."
+            placeholder="Nhập nội dung..."
             (input)="onValueInput($event)"
           />
         }
@@ -132,7 +132,7 @@ import { ChecklistService, parseNoteSegments } from '../../services/checklist.se
           rows="3"
           [value]="node().value"
           [attr.aria-label]="node().label"
-          placeholder="Enter details..."
+          placeholder="Nhập chi tiết..."
           (input)="onValueInput($event)"
         ></textarea>
       }

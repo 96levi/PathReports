@@ -13,7 +13,7 @@
         {{ checklist.templateName() }}
       </span>
       @if (checklist.hasTemplateOverride()) {
-        <span class="edited-pill" title="Saved locally in your browser">Edited</span>
+        <span class="edited-pill" title="Đã lưu trên trình duyệt của bạn">Đã chỉnh sửa</span>
       }
     </div>
 
@@ -27,11 +27,11 @@
           [attr.aria-expanded]="isMenuOpen()"
           (click)="toggleMenu()"
         >
-          Templates {{ isMenuOpen() ? '▴' : '▾' }}
+          Mẫu báo cáo {{ isMenuOpen() ? '▴' : '▾' }}
         </button>
 
         <label class="btn btn-secondary" for="template-file-input">
-          Upload .txt
+          Tải lên .txt
         </label>
         <input
           id="template-file-input"
@@ -42,7 +42,7 @@
         />
 
         <button type="button" class="btn btn-secondary" (click)="toggleEditor()">
-          {{ isEditorOpen() ? 'Close Editor' : 'Edit Template' }}
+          {{ isEditorOpen() ? 'Đóng sửa mẫu' : 'Sửa mẫu' }}
         </button>
 
         <button
@@ -51,7 +51,7 @@
           [disabled]="checklist.activeCount() === 0"
           (click)="resetSelections()"
         >
-          Clear
+          Xóa chọn
         </button>
       }
 
@@ -62,7 +62,7 @@
         [class.btn-secondary]="!isPrintPreview()"
         (click)="togglePrintPreview()"
       >
-        {{ isPrintPreview() ? 'Exit Print Preview' : 'Preview Clean Print' }}
+        {{ isPrintPreview() ? 'Thoát xem in' : 'Xem bản in' }}
       </button>
 
       <button
@@ -71,7 +71,7 @@
         [disabled]="checklist.activeCount() === 0"
         (click)="printReport()"
       >
-        Print
+        In báo cáo
       </button>
     </div>
   </header>
@@ -92,29 +92,29 @@
     }
 
     @if (isEditorOpen()) {
-      <section class="editor-panel no-print" aria-label="Raw template editor">
+      <section class="editor-panel no-print" aria-label="Chỉnh sửa nội dung mẫu">
         <div class="section-header">
           <div>
-            <h2>Template Source (.txt)</h2>
+            <h2>Nội dung mẫu (.txt)</h2>
             <p class="hint">
-              Indentation defines nesting (tabs = 8 spaces). End with <code>:</code> for an input, <code>:___</code> for a textarea, or add <code># note</code> for an <code>(i)</code> tooltip.
+              Thụt lề để phân cấp (1 Tab = 8 khoảng trắng). Kết thúc bằng <code>:</code> để nhập ngắn, <code>:___</code> để nhập nhiều dòng, hoặc thêm <code># ghi chú</code> để hiện biểu tượng <code>(i)</code>.
             </p>
           </div>
           <div class="section-actions">
             <button type="button" class="btn btn-secondary" (click)="downloadTemplate()">
-              Download .txt
+              Tải xuống .txt
             </button>
             @if (checklist.hasTemplateOverride()) {
               <button type="button" class="btn btn-ghost" (click)="restoreDefault()">
-                Restore Default
+                Khôi phục mặc định
               </button>
             } @else {
               <button type="button" class="btn btn-ghost" (click)="loadSample()">
-                Load Sample
+                Tải mẫu ví dụ
               </button>
             }
             <button type="button" class="btn btn-primary" (click)="applyTemplateDraft()">
-              Apply &amp; Save
+              Áp dụng &amp; Lưu
             </button>
           </div>
         </div>
@@ -124,7 +124,7 @@
           spellcheck="false"
           [value]="editorDraft()"
           (input)="onDraftInput($event)"
-          aria-label="Checklist template text"
+          aria-label="Nội dung mẫu văn bản"
         ></textarea>
       </section>
     }
@@ -138,17 +138,17 @@
       (deletePreset)="onDeletePreset($event)"
     />
 
-    <main class="checklist-section no-print" aria-label="Interactive checklist">
+    <main class="checklist-section no-print" aria-label="Bảng chọn báo cáo">
       <div class="section-header">
-        <h2>Interactive Checklist</h2>
+        <h2>Bảng chọn báo cáo</h2>
         <span class="meta-count">
-          {{ checklist.activeCount() }} / {{ checklist.totalCount() }} selected
+          Đã chọn {{ checklist.activeCount() }} / {{ checklist.totalCount() }}
         </span>
       </div>
 
       @if (checklist.nodes().length === 0) {
         <div class="empty-state">
-          No items found in template. Upload a <code>.txt</code> file or open the editor to add lines.
+          Không có mục nào trong mẫu. Hãy tải tệp <code>.txt</code> lên hoặc mở <strong>Sửa mẫu</strong> để thêm nội dung.
         </div>
       } @else {
         <div class="tree-root">
@@ -163,12 +163,12 @@
   <section
     class="output-section"
     [class.a4-preview]="isPrintPreview()"
-    aria-label="Formatted report output"
+    aria-label="Kết quả báo cáo"
   >
     <div class="section-header no-print">
       <div class="output-title-group">
-        <h2>{{ isPrintPreview() ? 'Clean Print Preview (A4)' : 'Live Report Output' }}</h2>
-        <span class="meta-count">{{ checklist.activeCount() }} active lines</span>
+        <h2>{{ isPrintPreview() ? 'Xem trước bản in (A4)' : 'Kết quả báo cáo' }}</h2>
+        <span class="meta-count">{{ checklist.activeCount() }} dòng</span>
       </div>
 
       <button
@@ -179,13 +179,13 @@
       >
         @switch (copyStatus()) {
           @case ('copied') {
-            Copied!
+            Đã sao chép!
           }
           @case ('error') {
-            Copy Failed
+            Sao chép thất bại
           }
           @default {
-            Copy Result
+            Sao chép kết quả
           }
         }
       </button>
@@ -194,7 +194,7 @@
     <div class="report-sheet" id="printable-report">
       @if (checklist.activeOutputLines().length === 0) {
         <p class="empty-output no-print">
-          Select items in the checklist above to generate the clean report output.
+          Chọn các mục ở bảng phía trên để tạo nội dung báo cáo.
         </p>
       } @else {
         <div class="output-lines">
@@ -213,6 +213,18 @@
     <span class="footer-sep" aria-hidden="true">·</span>
     <button type="button" class="footer-link" (click)="openDonation()">Ủng hộ dự án</button>
   </footer>
+
+  @if (showScrollTop()) {
+    <button
+      type="button"
+      class="scroll-top-btn no-print"
+      aria-label="Lên đầu trang"
+      title="Lên đầu trang"
+      (click)="scrollToTop()"
+    >
+      ↑
+    </button>
+  }
 
   @if (isDonationOpen()) {
     <app-donation (close)="closeDonation()" />

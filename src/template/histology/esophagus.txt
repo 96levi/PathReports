@@ -196,15 +196,15 @@ HẠCH VÙNG
   		Tất cả hạch vùng âm tính với u							
   		Có u ở hạch vùng
         Số lượng hạch có u:
-    			Số lượng chính xác:		hạch				
-    			Tối thiểu:		hạch				
+    			Số lượng chính xác:						
+    			Tối thiểu:				
     			Khác:						
     			Không thể xác định:						
     	Khác:								
     	Không thể xác định:								
     	Tổng số hạch khảo sát								
-    		Số lượng chính xác:		hạch					
-    		Tối thiểu:		hạch					
+    		Số lượng chính xác:					
+    		Tối thiểu:							
     		Khác:							
     		Không thể xác định:													
   +Bàn luận về hạch vùng:									

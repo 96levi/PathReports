@@ -292,19 +292,19 @@ PHÂN LOẠI GIAI ĐOẠN BỆNH HỌC pTNM (AJCC 8th)"
         pTis (DCIS): Carcinoma ống tại chỗ					# For the purposes of this checklist, these categories should only be used in the setting of preoperative (neoadjuvant) therapy for which a previously diagnosed invasive carcinoma is no longer present after treatment. Patients with pathological complete response (absence of residual invasive carcinoma in both the breast and lymph nodes) should be categorized as ypT0N0 or ypTisN0, not ypTX.
         pTis (Paget): Bệnh Paget của núm vú KHÔNG liên quan với Carcinoma xâm nhập và/hoặc DCIS ở nhu mô vú bên dưới					# Carcinomas in the breast parenchyma associated with Paget disease are categorized based on the size and characteristics of the parenchymal disease, although the presence of Paget disease should still be noted.
         pT1: Kích thước lớn nhất của u nhỏ hơn hoặc bằng 20 mm					
-            pT1mi: Kích thước lớn nhất của u nhỏ hơn hoặc bằng 1 mm				
-            pT1a: Kích thước lớn nhất của u lớn hơn 1 mm nhưng nhỏ hơn hoặc bằng 5 mm				# Round any measurement greater than 1.0-1.9 mm to 2 mm
-            pT1b: Kích thước lớn nhất của u lớn hơn 5 mm nhưng nhỏ hơn hoặc bằng 10 mm				
-            pT1c: Kích thước lớn nhất của u lớn hơn 10 mm nhưng nhỏ hơn hoặc bằng 20 mm				
-            pT1 (phân nhóm không thể xác định)				
+        pT1mi: Kích thước lớn nhất của u nhỏ hơn hoặc bằng 1 mm				
+        pT1a: Kích thước lớn nhất của u lớn hơn 1 mm nhưng nhỏ hơn hoặc bằng 5 mm				# Round any measurement greater than 1.0-1.9 mm to 2 mm
+        pT1b: Kích thước lớn nhất của u lớn hơn 5 mm nhưng nhỏ hơn hoặc bằng 10 mm				
+        pT1c: Kích thước lớn nhất của u lớn hơn 10 mm nhưng nhỏ hơn hoặc bằng 20 mm				
+        pT1 (phân nhóm không thể xác định)				
         pT2: Kích thước lớn nhất của u lớn hơn 20 mm nhưng nhỏ hơn hoặc bằng 50 mm					
         pT3: Kích thước lớn nhất của u lớn hơn 50 mm					
         pT4: U với kích thước bất kỳ xâm nhập trực tiếp đến thành ngực và/hoặc da (có loét hoặc là nốt đại thể)					# Invasion of the dermis alone does not qualify as pT4.
-            pT4a: Xâm nhập đến thành ngực; xâm nhập hoặc dính với cơ ngực nhưng không đến các cấu trúc của thành ngực thì chưa đủ để phân nhóm T4				
-            pT4b: Da có loét và/hoặc nốt vệ tinh cùng bên và/hoặc phù (gồm cả dấu da quả cam - peau d'orange) nhưng chưa đủ tiêu chuẩn của carcinoma thể viêm				
-            pT4c: Có cả T4a và T4b				
-            pT4d: Carcinoma thể viêm				# Inflammatory carcinoma requires the presence of clinical findings of erythema and edema involving at least one-third or more of the skin of the breast. (Note N)
-            pT4 (phân nhóm không thể xác định)				
+        pT4a: Xâm nhập đến thành ngực; xâm nhập hoặc dính với cơ ngực nhưng không đến các cấu trúc của thành ngực thì chưa đủ để phân nhóm T4				
+        pT4b: Da có loét và/hoặc nốt vệ tinh cùng bên và/hoặc phù (gồm cả dấu da quả cam - peau d'orange) nhưng chưa đủ tiêu chuẩn của carcinoma thể viêm				
+        pT4c: Có cả T4a và T4b				
+        pT4d: Carcinoma thể viêm				# Inflammatory carcinoma requires the presence of clinical findings of erythema and edema involving at least one-third or more of the skin of the breast. (Note N)
+        pT4 (phân nhóm không thể xác định)				
         Hậu tố T: 					
             Không áp dụng				
             (m) nhiều u nguyên phát đồng thời trong một cơ quan				

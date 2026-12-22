@@ -82,7 +82,7 @@ KHỐI U
             +Đường kính bổ sung (cm):							
         Không thể đánh giá:								
     Xâm lấn của u									
-        Loạn sản độ cao / Carcinoma tại chỗ (High-grade dysplasia / carcinoma in situ) # (defined as malignant cells confined to the epithelium by the basement membrane) 								Carcinoma in situ được định nghĩa là các tế bào ác tính nằm gọn trong lớp biểu mô trên màng đáy
+        Nghịch sản độ cao / Carcinoma tại chỗ (High-grade dysplasia / carcinoma in situ) # (defined as malignant cells confined to the epithelium by the basement membrane) 								Carcinoma in situ được định nghĩa là các tế bào ác tính nằm gọn trong lớp biểu mô trên màng đáy
         Xâm lấn lớp đệm (Invades lamina propria)								
         Xâm lấn lớp cơ niêm (Invades muscularis mucosae)								
         Xâm lấn dưới niêm mạc (Invades submucosa)
@@ -120,159 +120,151 @@ KHỐI U
         Có								
         Không thể xác định:								
     +Bàn luận về khối u:									
-
-
-
-
-
-
-
-
-
-
-
+    
 DIỆN CẮT								
-Tình trạng diện cắt đối với carcinoma xâm nhập									
-	Tất cả diện cắt âm tính với carcinoma xâm nhập								
-		+Diện cắt gần với ung thư xâm nhập nhất							(select all that apply)
-			Diện cắt gần (Proximal):						
-			Diện cắt xa (Distal):						
-			Diện cắt vòng (Radial):						
-			Diện cắt niêm mạc (Mucosal):						
-			Diện cắt sâu (Deep):						
-			Khác:						
-			Không thể xác định:						
-		Khoảng cách từ Carcinoma xâm nhập đến Diện cắt gần nhất							
-			Khoảng cách chính xác tính bằng cm:						
-			Lớn hơn 1 cm						
-			Khoảng cách chính xác tính bằng mm:						
-			Lớn hơn 10 mm						
-			Khác:						
-			Không thể xác định:						
-	Còn carcinoma xâm nhập tại diện cắt								
-		(Các) Diện cắt còn Carcinoma xâm nhập							(select all that apply)
-			Diện cắt gần (Proximal):						
-			Diện cắt xa (Distal):						
-			Diện cắt vòng (Radial):						
-			Diện cắt niêm mạc (Mucosal):						
-			Diện cắt sâu (Deep):						
-			Khác:						
-			Không thể xác định:						
-	Khác:								
-	Không thể xác định:								
-	Không áp dụng								
-									
-Tình trạng diện cắt đối với loạn sản và dị sản ruột									 (select all that apply)
-	Tất cả diện cắt âm tính với loạn sản								
-	Còn loạn sản biểu mô vảy độ thấp tại diện cắt								 (select all that apply)
-		Diện cắt gần (Proximal):							
-		Diện cắt xa (Distal):							
-		Diện cắt niêm mạc (Mucosal):							
-		Khác:							
-		Không thể xác định:							
-	Còn loạn sản biểu mô vảy độ cao tại diện cắt								 (select all that apply)
-		Diện cắt gần (Proximal):							
-		Diện cắt xa (Distal):							
-		Diện cắt niêm mạc (Mucosal):							
-		Khác:							
-		Không thể xác định:							
-	Còn loạn sản biểu mô tuyến độ thấp tại diện cắt								
-		Diện cắt gần (Proximal):							
-		Diện cắt xa (Distal):							
-		Diện cắt niêm mạc (Mucosal):							
-		Khác:							
-		Không thể xác định:							
-	Còn loạn sản biểu mô tuyến độ cao tại diện cắt								
-		Diện cắt gần (Proximal):							
-		Diện cắt xa (Distal):							
-		Diện cắt niêm mạc (Mucosal):							
-		Khác:							
-		Không thể xác định:							
-	Còn dị sản ruột (Barrett) tại diện cắt, không kèm loạn sản								
-		Diện cắt gần (Proximal):							
-		Diện cắt xa (Distal):							
-		Diện cắt niêm mạc (Mucosal):							
-		Khác:							
-		Không thể xác định:							
-	Khác:								
-	Không thể xác định:								
-	Không áp dụng								
-									
-+Bàn luận về diện cắt									
-"
-HẠCH VÙNG"									
-Tình trạng hạch vùng									
-	Không áp dụng (Không có hạch được gửi đến hoặc tìm thấy)								
-	Có hạch vùng								
-		Tất cả hạch vùng âm tính với u							
-		Có u ở hạch vùng							Number of Lymph Nodes with Tumor 
-			Số lượng chính xác:		hạch				
-			Tối thiểu:		hạch				
-			Khác:						
-			Không thể xác định:						
-	Khác:								
-	Không thể xác định:								
-	Tổng số hạch khảo sát								
-		Số lượng chính xác:		hạch					
-		Tối thiểu:		hạch					
-		Khác:							
-		Không thể xác định:							
-									
-+Bàn luận về hạch vùng:									
-"
-DI CĂN XA"									
-Vị trí di căn xa:									(select all that apply)
-	Không áp dụng								
-	Hạch ngoài vùng:								
-	Gan:								
-	Khác:								
-	Không thể xác định:								
-"
-PHÂN LOẠI GIAI ĐOẠN BỆNH HỌC pTNM (AJCC 8th)"									
-Ký hiệu mô tả TNM									(select all that apply)
-	Không áp dụng								
-	m (nhiều u nguyên phát) 								
-	r (tái phát) 								
-	y (sau điều trị) 								
-pT									
-	pT không xác định (không thể đánh giá dựa trên các thông tin bệnh học hiện có)								
-	pT0: Không có bằng chứng u nguyên phát								
-	pTis: Loạn sản độ cao, được định nghĩa là tế bào ác tính nằm giới hạn trên lớp biểu mô bởi màng đáy								
-	pT1: U xâm nhập lớp đệm, lớp cơ niêm hoặc lớp dưới niêm mạch								
-	pT1a: U xâm nhập lớp đệm hoặc lớp cơ niêm								
-	pT1b: U xâm nhập lớp dưới niêm mạc								
-	pT1 (không thể xác định phân nhóm cụ thể)								
-	pT2: U xâm nhập lớp cơ chính								
-	pT3: U xâm nhập lớp vỏ ngoài (adventitia)								
-	pT4: U xâm nhập các cấu trúc lân cận								
-	pT4a: U xâm nhập màng phổi, màng ngoài tim, tĩnh mạch đơn, cơ hoành, hoặc phúc mạc								
-	pT4b: U xâm nhập các cấu trúc lân cận khác, như là động mạch chủ, thân đốt sống, đường thở								
-	pT4 (không thể xác định phân nhóm cụ thể)								
-pN									
-	pN không xác định (không có hạch được gửi đến hoặc tìm thấy)								
-	pN không xác định (không đánh giá được dựa trên các thông tin bệnh học hiện có)								
-	pN0: Không có di căn hạch vùng								
-	pN1: Di căn ở một hoặc hai hạch vùng								
-	pN2: Di căn từ ba đến sáu hạch vùng								
-	pN3: Di căn từ bảy hạch vùng trở lên								
-pM 									(required only if confirmed pathologically) 
-	Không áp dụng, pM không thể đánh giá dựa trên mẫu bệnh phẩm được gửi đến								
-	pM1: Di căn xa								
-"
-(CÁC) TỔN THƯƠNG KHÁC"									Nếu có
-+Các tổn thương khác kèm theo									(select all that apply)
-	Không phát hiện								
-	Dị sản ruột (Barrett's thực quản)								
-	Loạn sản biểu mô vảy độ thấp								
-	Loạn sản biểu mô vảy độ cao								
-	Loạn sản biểu mô tuyến độ thấp								
-	Loạn sản biểu mô tuyến độ cao								
-	Viêm thực quản:								
-	Viêm dạ dày:								
-	Khác:								
-"
-CÁC XÉT NGHIỆM CHUYÊN SÂU"									For HER2 reporting, the CAP Gastric HER2 template should be used. Pending biomarker studies should be listed in the Comments section of this report. 
-Xét nghiệm:									
-"
-BÀN LUẬN"									
-Bàn luận:									
+  Tình trạng diện cắt đối với carcinoma xâm nhập									
+  	Tất cả diện cắt âm tính với carcinoma xâm nhập								
+  		+Diện cắt gần với ung thư xâm nhập nhất						
+  			Diện cắt gần:						
+  			Diện cắt xa:						
+  			Diện cắt vòng:						
+  			Diện cắt niêm mạc:						
+  			Diện cắt sâu:						
+  			Khác:						
+  			Không thể xác định:						
+  		Khoảng cách từ Carcinoma xâm nhập đến Diện cắt gần nhất							
+  			Khoảng cách chính xác (cm):						
+  			Lớn hơn 1 cm						
+  			Khoảng cách chính xác (mm):						
+  			Lớn hơn 10 mm						
+  			Khác:						
+  			Không thể xác định:						
+  	Còn carcinoma xâm nhập tại diện cắt								
+  		(Các) Diện cắt còn Carcinoma xâm nhập
+  			Diện cắt gần:						
+  			Diện cắt xa:						
+  			Diện cắt vòng:						
+  			Diện cắt niêm mạc:						
+  			Diện cắt sâu:						
+  			Khác:						
+  			Không thể xác định:						
+  	Khác:								
+  	Không thể xác định:								
+  	Không áp dụng								
+  									
+  Tình trạng diện cắt đối với nghịch sản và chuyển sản ruột	
+  	Tất cả diện cắt âm tính với nghịch sản và chuyển sản ruột							
+  	Còn nghịch sản biểu mô vảy độ thấp tại diện cắt								
+  		Diện cắt gần:							
+  		Diện cắt xa:							
+  		Diện cắt niêm mạc:							
+  		Khác:							
+  		Không thể xác định:							
+  	Còn nghịch sản biểu mô vảy độ cao tại diện cắt	
+  		Diện cắt gần:							
+  		Diện cắt xa:							
+  		Diện cắt niêm mạc:							
+  		Khác:							
+  		Không thể xác định:							
+  	Còn nghịch sản biểu mô tuyến độ thấp tại diện cắt								
+  		Diện cắt gần:							
+  		Diện cắt xa:							
+  		Diện cắt niêm mạc:							
+  		Khác:							
+  		Không thể xác định:							
+  	Còn nghịch sản biểu mô tuyến độ cao tại diện cắt								
+  		Diện cắt gần:							
+  		Diện cắt xa:							
+  		Diện cắt niêm mạc:							
+  		Khác:							
+  		Không thể xác định:							
+  	Còn chuyển sản ruột tại diện cắt, không kèm nghịch sản								
+  		Diện cắt gần:							
+  		Diện cắt xa:							
+  		Diện cắt niêm mạc:							
+  		Khác:							
+  		Không thể xác định:							
+  	Khác:								
+  	Không thể xác định:								
+  	Không áp dụng															
+  +Bàn luận về diện cắt									
+
+HẠCH VÙNG
+  Tình trạng hạch vùng									
+  	Không áp dụng (Không có hạch được gửi đến hoặc tìm thấy)								
+  	Có hạch vùng								
+  		Tất cả hạch vùng âm tính với u							
+  		Có u ở hạch vùng
+        Số lượng hạch có u:
+    			Số lượng chính xác:		hạch				
+    			Tối thiểu:		hạch				
+    			Khác:						
+    			Không thể xác định:						
+    	Khác:								
+    	Không thể xác định:								
+    	Tổng số hạch khảo sát								
+    		Số lượng chính xác:		hạch					
+    		Tối thiểu:		hạch					
+    		Khác:							
+    		Không thể xác định:													
+  +Bàn luận về hạch vùng:									
+
+DI CĂN XA									
+  Vị trí di căn xa:			
+  	Không áp dụng								
+  	Hạch ngoài vùng:								
+  	Gan:								
+  	Khác:								
+  	Không thể xác định:								
+
+PHÂN LOẠI GIAI ĐOẠN BỆNH HỌC pTNM (AJCC 8th)		
+   Việc báo cáo phân loại pT, pN và pM (khi có thể) dựa trên thông tin mà bác sĩ Giải phẫu bệnh có được tại thời điểm lập báo cáo. Theo AJCC (chương 1, ấn bản số 8), bác sĩ điều trị có trách nhiệm xác định giai đoạn bệnh học cuối cùng dựa trên tất cả các thông tin liên quan, không chỉ giới hạn ở  mỗi báo cáo kết quả này.						
+  Phân loại sửa đổi
+  	Không áp dụng													
+  	r (tái phát) 								
+  	y (sau điều trị) 								
+  pT									
+  	pT không xác định (không thể đánh giá dựa trên các thông tin bệnh học hiện có)								
+  	pT0: Không có bằng chứng u nguyên phát								
+  	pTis: Nghịch sản độ cao, được định nghĩa là tế bào ác tính nằm giới hạn trên lớp biểu mô bởi màng đáy								
+  	pT1: U xâm nhập lớp đệm, lớp cơ niêm hoặc lớp dưới niêm mạch								
+  	pT1a: U xâm nhập lớp đệm hoặc lớp cơ niêm								
+  	pT1b: U xâm nhập lớp dưới niêm mạc								
+  	pT1 (không thể xác định phân nhóm cụ thể)								
+  	pT2: U xâm nhập lớp cơ chính								
+  	pT3: U xâm nhập mô liên kết ngoài thực quản (adventitia)								
+  	pT4: U xâm nhập các cấu trúc lân cận								
+  	pT4a: U xâm nhập màng phổi, màng ngoài tim, tĩnh mạch đơn, cơ hoành, hoặc phúc mạc								
+  	pT4b: U xâm nhập các cấu trúc lân cận khác, như là động mạch chủ, thân đốt sống, đường thở								
+  	pT4 (không thể xác định phân nhóm cụ thể)			
+  Hậu tố T
+    Không áp dụng
+    (m) nhiều u nguyên phát đồng thời trong một cơ quan	
+  pN									
+  	pN không xác định (không có hạch được gửi đến hoặc tìm thấy)								
+  	pN không xác định (không đánh giá được dựa trên các thông tin bệnh học hiện có)								
+  	pN0: Không có di căn hạch vùng								
+  	pN1: Di căn ở một hoặc hai hạch vùng								
+  	pN2: Di căn từ ba đến sáu hạch vùng								
+  	pN3: Di căn từ bảy hạch vùng trở lên								
+  pM # (required only if confirmed pathologically) 
+  	Không áp dụng, pM không thể đánh giá dựa trên mẫu bệnh phẩm được gửi đến								
+  	pM1: Di căn xa								
+
+(CÁC) TỔN THƯƠNG KHÁC	
+  +Các tổn thương khác kèm theo		
+  	Không phát hiện								
+  	Chuyển sản ruột (Barrett's thực quản)								
+  	Nghịch sản biểu mô vảy độ thấp								
+  	Nghịch sản biểu mô vảy độ cao								
+  	Nghịch sản biểu mô tuyến độ thấp								
+  	Nghịch sản biểu mô tuyến độ cao								
+  	Viêm thực quản:								
+  	Viêm dạ dày:								
+  	Khác:								
+
+CÁC XÉT NGHIỆM CHUYÊN SÂU								#	For HER2 reporting, the CAP Gastric HER2 template should be used. Pending biomarker studies should be listed in the Comments section of this report. 
+  Xét nghiệm:									
+
+BÀN LUẬN								
+  Bàn luận:									

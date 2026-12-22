@@ -205,4 +205,16 @@
       }
     </div>
   </section>
+
+  <footer class="app-footer no-print">
+    <span>Bs. Lê Vĩ</span>
+    <span class="footer-sep" aria-hidden="true">·</span>
+    <span>2026</span>
+    <span class="footer-sep" aria-hidden="true">·</span>
+    <button type="button" class="footer-link" (click)="openDonation()">Ủng hộ dự án</button>
+  </footer>
+
+  @if (isDonationOpen()) {
+    <app-donation (close)="closeDonation()" />
+  }
 </div>

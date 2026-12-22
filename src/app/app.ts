@@ -1,4 +1,5 @@
 import { ChangeDetectionStrategy, Component, OnInit, inject, signal } from '@angular/core';
+import { DonationComponent } from './components/donation/donation.component';
 import { PresetBarComponent } from './components/preset-bar/preset-bar.component';
 import { TemplateMenuComponent } from './components/template-menu/template-menu.component';
 import { TreeNodeComponent } from './components/tree-node/tree-node.component';
@@ -8,7 +9,7 @@ import { ChecklistService } from './services/checklist.service';
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [TreeNodeComponent, TemplateMenuComponent, PresetBarComponent],
+  imports: [TreeNodeComponent, TemplateMenuComponent, PresetBarComponent, DonationComponent],
   templateUrl: './app.html',
   styleUrl: './app.css',
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -19,6 +20,7 @@ export class App implements OnInit {
   protected readonly isPrintPreview = signal(false);
   protected readonly isMenuOpen = signal(true);
   protected readonly isEditorOpen = signal(false);
+  protected readonly isDonationOpen = signal(false);
   protected readonly editorDraft = signal(this.checklist.rawTemplate());
   protected readonly copyStatus = signal<'idle' | 'copied' | 'error'>('idle');
   protected readonly isDraggingFile = signal(false);
@@ -36,6 +38,14 @@ export class App implements OnInit {
 
   protected toggleMenu(): void {
     this.isMenuOpen.update((v) => !v);
+  }
+
+  protected openDonation(): void {
+    this.isDonationOpen.set(true);
+  }
+
+  protected closeDonation(): void {
+    this.isDonationOpen.set(false);
   }
 
   protected async onSelectCatalogTemplate(item: TemplateCatalogItem): Promise<void> {

@@ -4,7 +4,11 @@ Dự án PathReports nhằm tạo ra ứng dụng giúp các bác sĩ Giải ph�
 PathReports tạo ra với mục đích phi lợi nhuận, hỗ trợ nhân viên y tế ngành Giải phẫu bệnh trong việc báo cáo kết quả dưới dạng văn bản (text-based). PathReports không lưu trữ dữ liệu, người dùng tự lưu trữ dữ liệu bằng các công cụ lưu trữ của bệnh viện hoặc cá nhân.
 
 Dự án đang được xây dựng và cần được duy trì, cập nhật theo các khuyến cáo mới nhất, biên dịch sang tiếng Việt,... Do đó rất cần sự hỗ trợ từ mọi người.
-Nếu muốn hỗ trợ dự án, xin liên hệ Bs. Lê Vĩ qua email [levi96.res@gmail.com](mailto:levi96.res@gmail.com). Xin trân trọng cám ơn!
+Nếu muốn tham gia dự án, xin liên hệ Bs. Lê Vĩ qua email [levi96.res@gmail.com](mailto:levi96.res@gmail.com). Xin trân trọng cám ơn!
+Ủng hộ dự án: 
+- Ngân hàng ACB
+- Số tài khoản 4123427
+
 
 PathReports đang được chạy thử nghiệm tại đường dẫn [https://levi.raisinghopevn.com/tools/report/](https://levi.raisinghopevn.com/tools/report/).
 

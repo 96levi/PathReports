@@ -290,6 +290,24 @@ describe('App & ChecklistService', () => {
     expect(service.plainTextOutput()).toContain('(ROM: BW 38–81%), lý do: Ít tế bào');
   });
 
+  it('should render footer with Bs. Lê Vĩ, 2026, and open DonationComponent with bank.jpg', () => {
+    const fixture = TestBed.createComponent(App);
+    fixture.detectChanges();
+    const compiled = fixture.nativeElement as HTMLElement;
+    const footer = compiled.querySelector('footer.app-footer');
+    expect(footer?.textContent).toContain('Bs. Lê Vĩ');
+    expect(footer?.textContent).toContain('2026');
+    expect(footer?.textContent).toContain('Ủng hộ dự án');
+
+    const link = compiled.querySelector<HTMLButtonElement>('button.footer-link');
+    link?.click();
+    fixture.detectChanges();
+
+    const qrImg = compiled.querySelector<HTMLImageElement>('app-donation img.qr-image');
+    expect(qrImg).not.toBeNull();
+    expect(qrImg?.getAttribute('src')).toBe('bank.jpg');
+  });
+
   it('should omit inactive branches, auto-check on input, and format rich HTML & plain text output', () => {
     const service = TestBed.inject(ChecklistService);
     service.loadTemplate(

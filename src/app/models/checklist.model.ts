@@ -67,4 +67,6 @@ export interface OutputLine {
   text: string;
   boldText: string;
   normalText: string;
+  /** Additional lines entered in a multi-line textarea (rendered with the same indent as the first line) */
+  extraLines: string[];
 }

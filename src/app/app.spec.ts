@@ -121,6 +121,17 @@ describe('App & ChecklistService', () => {
     expect(service.htmlOutput()).toBe(
       '<div><div><strong>Bàn luận:</strong> Dòng 1<br>Dòng 2</div><div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ghi chú thêm: Chi tiết A<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Chi tiết B</div></div>'
     );
+
+    const fixture = TestBed.createComponent(App);
+    fixture.detectChanges();
+    const renderedLines = Array.from(
+      (fixture.nativeElement as HTMLElement).querySelectorAll<HTMLElement>('.output-line')
+    );
+    expect(renderedLines.length).toBe(4);
+    expect(renderedLines[2].style.marginLeft).toBe('8px');
+    expect(renderedLines[3].style.marginLeft).toBe('8px');
+    expect(renderedLines[3].querySelector('.raw-indent')?.textContent).toBe('        ');
+    expect(renderedLines[3].textContent).toBe('        Chi tiết B');
   });
 
   it('should render the template menu and load a catalog template via lazy module import', async () => {

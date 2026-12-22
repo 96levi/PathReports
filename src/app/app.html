@@ -200,6 +200,9 @@
         <div class="output-lines">
           @for (line of checklist.activeOutputLines(); track line.id) {
             <div class="output-line" [style.margin-left.px]="line.indent"><span class="raw-indent">{{ line.rawIndent }}</span>@if (line.boldText) {<strong>{{ line.boldText }}</strong>}@if (line.normalText) {<span>{{ line.normalText }}</span>}</div>
+            @for (extra of line.extraLines; track $index) {
+              <div class="output-line" [style.margin-left.px]="line.indent">@if (extra) {<span class="raw-indent">{{ line.rawIndent }}</span><span>{{ extra }}</span>} @else {<span>&nbsp;</span>}</div>
+            }
           }
         </div>
       }

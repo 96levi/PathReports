@@ -309,7 +309,14 @@ export class ChecklistService {
 
   readonly plainTextOutput = computed<string>(() =>
     this.activeOutputLines()
-      .map((line) => `${line.rawIndent}${line.text.replace(/\r?\n/g, `\n${line.rawIndent}`)}`)
+      .map((line) => {
+        const firstLine = `${line.rawIndent}${line.boldText}${line.normalText}`;
+        if (line.extraLines.length === 0) {
+          return firstLine;
+        }
+        const rest = line.extraLines.map((extra) => (extra ? `${line.rawIndent}${extra}` : ''));
+        return [firstLine, ...rest].join('\n');
+      })
       .join('\n')
   );
 
@@ -321,10 +328,11 @@ export class ChecklistService {
     const htmlLines = lines.map((line) => {
       const nbspIndent = '&nbsp;'.repeat(line.rawIndent.length);
       const boldPart = line.boldText ? `<strong>${escapeHtml(line.boldText)}</strong>` : '';
-      const normalPart = line.normalText
-        ? escapeHtml(line.normalText).replace(/\r?\n/g, `<br>${nbspIndent}`)
-        : '';
-      return `<div>${nbspIndent}${boldPart}${normalPart}</div>`;
+      const normalPart = line.normalText ? escapeHtml(line.normalText) : '';
+      const extraPart = line.extraLines
+        .map((extra) => `<br>${extra ? `${nbspIndent}${escapeHtml(extra)}` : ''}`)
+        .join('');
+      return `<div>${nbspIndent}${boldPart}${normalPart}${extraPart}</div>`;
     });
     return `<div>${htmlLines.join('')}</div>`;
   });
@@ -702,20 +710,27 @@ export class ChecklistService {
 
       const resolvedLabel = this.resolveNodeLabel(node);
       const trimmedVal = node.value.trim();
-      const text = node.hasInput
-        ? trimmedVal
-          ? `${resolvedLabel}: ${trimmedVal}`
+      const valueLines = trimmedVal ? trimmedVal.split(/\r?\n/) : [];
+      const firstValLine = valueLines[0] ?? '';
+      const extraLines = valueLines.slice(1);
+
+      const firstLineText = node.hasInput
+        ? firstValLine
+          ? `${resolvedLabel}: ${firstValLine}`
           : `${resolvedLabel}:`
         : resolvedLabel;
 
+      const text =
+        extraLines.length > 0 ? [firstLineText, ...extraLines].join('\n') : firstLineText;
+
       let boldText = '';
-      let normalText = text;
+      let normalText = firstLineText;
       if (node.indent === 0) {
         if (node.hasInput) {
           boldText = `${resolvedLabel}:`;
-          normalText = trimmedVal ? ` ${trimmedVal}` : '';
+          normalText = firstValLine ? ` ${firstValLine}` : '';
         } else {
-          boldText = text;
+          boldText = firstLineText;
           normalText = '';
         }
       }
@@ -727,6 +742,7 @@ export class ChecklistService {
         text,
         boldText,
         normalText,
+        extraLines,
       });
 
       if (node.children.length > 0) {

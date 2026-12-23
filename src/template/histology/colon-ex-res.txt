@@ -66,8 +66,8 @@ KHỐI U
 		Không áp dụng: 
 	Kích thước khối u # (required only for invasive component)
 		Không áp dụng
-		Đường kính lớn nhất(cm): ______________
-			+Đường kính bổ sung (cm): 
+		Đường kính lớn nhất(cm): 
+			+Đường kính bổ sung (cm x cm): 
 		Không thể xác định: 
 	Nhiều vị trí u nguyên phát # (e.g., hepatic flexure and transverse colon) Please complete a separate checklist for each primary site
 		Không áp dụng (không có vị trí u khác)
@@ -91,7 +91,7 @@ KHỐI U
 				Dưới 1 mm
 				Lớn hơn hoặc bằng 1 mm và nhỏ hơn 2 mm
 				Lớn hơn 2 mm
-				Độ sâu chính xác (mm): ______________
+				Độ sâu chính xác (mm): 
 				Cannot be determined (explain): 
 			Mức độ lan rộng của sự xâm lấn dưới niêm mạc
 				Không áp dụng
@@ -144,8 +144,8 @@ KHỐI U
 		Khác (ghi rõ): 
 	Kích thước polyp # (required only for excisional polypectomy / EMR / ESD specimens)
 		Không áp dụng
-		Đường kính lớn nhất(cm): ______________
-			+Đường kính bổ sung (cm): 
+		Đường kính lớn nhất(cm): 
+			+Đường kính bổ sung (cm x cm): 
 		Không thể xác định: 	
 	Cấu trúc của Polyp (required only for excisional polypectomy / EMR / ESD specimens)
 		Không áp dụng
@@ -183,28 +183,28 @@ DIỆN CẮT
 				Diện cắt vòng (chu vi) [Radial (circumferential)]: 
 				Diện cắt mạc treo: 
 				Khác: 
-				Không thể xác định: ______________
+				Không thể xác định: 
 			Khoảng cách từ Carcinoma xâm nhập đến diện cắt gần nhất # (required only for excisional polypectomy	/ EMR / ESD specimens)
 				Không áp dụng
-				Khoảng cách chính xác (cm): ______________
+				Khoảng cách chính xác (cm): 
 				Lớn hơn 1 cm
-				Khoảng cách chính xác (mm): ______________
+				Khoảng cách chính xác (mm): 
 				Lớn hơn 10 mm
 				Khác: 
 				Không thể xác định: 
 			Khoảng cách từ Carcinoma xâm nhập đến diện cắt sâu / gốc polyp # (required only for excisional	polypectomy / EMR / ESD specimens)
 				Không áp dụng
-				Khoảng cách chính xác (cm): ______________
+				Khoảng cách chính xác (cm): 
 				Lớn hơn 1 cm
-				Khoảng cách chính xác (mm): ______________
+				Khoảng cách chính xác (mm): 
 				Lớn hơn 10 mm
 				Khác: 
 				Không thể xác định: 
 			Khoảng cách từ Carcinoma xâm nhập đến diện cắt ngoại vi/phía bên niêm mạc # (required only for  excisional polypectomy / EMR / ESD specimens) # Use the "Not applicable" answer in cases where there is not a clear rim of mucosa surrounding the base of a polypoid lesion.
 				Không áp dụng
-				Khoảng cách chính xác (cm): ______________
+				Khoảng cách chính xác (cm): 
 				Lớn hơn 1 cm
-				Khoảng cách chính xác (mm): ______________
+				Khoảng cách chính xác (mm): 
 				Lớn hơn 10 mm
 				Khác: 
 				Không thể xác định: 
@@ -256,7 +256,7 @@ HẠCH VÙNG
 					Số lượng chính xác: 
 					Ít nhất: 
 					Khác: 
-					Không thể xác định: ______________ 
+					Không thể xác định:  
 				Số lượng hạch có tế bào u đơn lẻ (Isolated Tumor Cells - nhỏ hơn hoặc bằng 0.2 mm) # Reporting the number of lymph nodes with isolated tumor cells is required only in the absence of 	macrometastasis or micrometastasis in other lymph nodes.
 					Không áp dụng
 					Số lượng chính xác: 

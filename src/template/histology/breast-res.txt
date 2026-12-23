@@ -1,3 +1,4 @@
+(Đang cập nhật lên phiên bản CAP v5.0.0.0)
 TÓM TẮT CA BỆNH: (Carcinoma xâm nhập của tuyến vú: Phẫu thuật) 						
     CAP v4.11.0.0	# https://www.cap.org/wp-content/uploads/2026/06/Breast.Invasive.Res_4.11.0.0.REL_CAPCP.pdf?download=true					
     Tiêu chuẩn: AJCC 8						

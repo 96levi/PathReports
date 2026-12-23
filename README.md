@@ -53,6 +53,10 @@ Bất kỳ ai cũng có thể soạn thêm hoặc đóng góp mẫu báo cáo m�
    - Bấm vào một lựa chọn sẽ tự động tích chọn mục đó và chỉ xuất `(ROM: <lựa chọn đã chọn>)` ra kết quả (đồng thời lưu lại được trong *Prefilled Versions*).
    - Mẫu chỉ có 1 giá trị ROM không có dấu `;` (ví dụ `(ROM: 15%)`) sẽ giữ nguyên như văn bản bình thường.
 
+6. **Gộp cùng dòng khi câu hỏi cấp cuối chỉ có 1 đáp án:**
+   - Với các câu hỏi cấp cuối (không có câu hỏi con bên trong, chỉ gồm các đáp án chọn hoặc nhập ngắn `:`), nếu người dùng chỉ tích **1 đáp án duy nhất**, kết quả sẽ tự động gộp lên cùng một dòng theo dạng `Câu hỏi: Đáp án` (ví dụ: `Độ mô học: G2, biệt hóa vừa`).
+   - Nếu chọn từ **2 đáp án trở lên** (hoặc đáp án là khung nhập nhiều dòng `:___`), kết quả giữ nguyên dạng nhiều dòng thụt lề như mặc định.
+
 ### 3. Ví dụ mẫu `.txt` hoàn chỉnh
 
 ```text

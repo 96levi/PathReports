@@ -1,6 +1,6 @@
 TÓM TẮT CA BỆNH: (ĐẠI TRÀNG: Sinh thiết cắt bỏ / Cắt bỏ khu trú / Phẫu thuật cắt bỏ) 	
-Tiêu chuẩn: AJCC-UICC 9	
-CAP v1.1.0.0	# https://www.cap.org/wp-content/uploads/2026/12/Colon-Excision-or-Resection_1.0.0.0.REL_CAPCP.pdf?download=true
+	Tiêu chuẩn: AJCC-UICC 9	
+	CAP v1.1.0.0	# https://www.cap.org/wp-content/uploads/2026/12/Colon-Excision-or-Resection_1.0.0.0.REL_CAPCP.pdf?download=true
 	
 THÔNG TIN LÂM SÀNG - CẬN LÂM SÀNG	
 	Thông tin:___	
@@ -99,7 +99,6 @@ KHỐI U
 				U xâm lấn vào 1/3 giữa của lớp dưới niêm
 				U xâm lấn vào 1/3 dưới của lớp dưới niêm
 				Không thể xác định được (giải thích):				
-	Macroscopic Tumor Perforation (required only if applicable) (Note F)
 	Thủng u trên đại thể (Macroscopic Tumor Perforation)
 		Không áp dụng (mẫu cắt bỏ polyp / EMR / ESD)
 		Không tìm thấy
@@ -283,14 +282,13 @@ DI CĂN XA
 	
 PHÂN LOẠI GIAI ĐOẠN BỆNH HỌC pTNM (AJCC 8th)
 	Việc báo cáo phân loại pT, pN và pM (khi có thể) dựa trên thông tin mà bác sĩ Giải phẫu bệnh có được tại thời điểm lập báo cáo. Theo AJCC (chương 1, ấn bản số 8), bác sĩ điều trị có trách nhiệm xác định giai đoạn bệnh học cuối cùng dựa trên tất cả các thông tin liên quan, không chỉ giới hạn ở  mỗi báo cáo kết quả này.						
-    Phân loại sửa đổi: 						
-        Không áp dụng					
-        y (sau điều trị tân bổ trợ)					
-        r (tái phát)					
-    pT						
-        pT không được chỉ định (không thể xác định dựa trên các thông tin bệnh học hiện có)					
-        pT0: Không có bằng chứng u nguyên phát	
-		
+	Phân loại sửa đổi: 						
+		Không áp dụng					
+		y (sau điều trị tân bổ trợ)					
+		r (tái phát)					
+	pT						
+		pT không được chỉ định (không thể xác định dựa trên các thông tin bệnh học hiện có)					
+		pT0: Không có bằng chứng u nguyên phát
 		pTis: Carcinoma in situ, carcinoma trong niêm mạc (xâm lấn lớp đệm nhưng chưa qua khỏi cơ niêm)
 		pT1: U xâm lấn qua cơ niêm đến lớp dưới niêm mạc
 		pT2: U xâm lấn lớp cơ
@@ -299,12 +297,13 @@ PHÂN LOẠI GIAI ĐOẠN BỆNH HỌC pTNM (AJCC 8th)
 		pT4a: U xân lấn qua phúc mạc tạng (gồm cả thủng ruột đại thể qua u và u xâm lấn liên tục qua vùng viêm tới bề mặt của phúc mạc tạng) # T4a tumors invade through the visceral peritoneum, with tumor cells involving the peritoneal surface as confirmed on microscopic 	examination. 		
 		pT4b: U xâm lấn trực tiếp hoặc dính với các cơ quan/cấu trúc lân cận # T4b tumors directly invade other organs or segments of the colorectum as a result of direct extension through the serosa, as confirmed on microscopic examination, or for cancers in a retroperitoneal or subperitoneal location, direct invasion of other organs or structures by virtue of extending beyond the muscularis propria.	# Tumor adherent to other organs or structures, grossly, is classified as cT4b. However, if no tumor is present in the adhesion, microscopically, the classification should be pT1-pT4a depending on the anatomical depth of wall invasion.
 		pT4 (phân nhóm không thể xác định) # T4a tumors invade through the visceral peritoneum, with tumor cells involving the peritoneal surface as confirmed on microscopic 	examination. # T4b tumors directly invade other organs or segments of the colorectum as a result of direct extension through the serosa, as confirmed on microscopic examination, or for cancers in a retroperitoneal or subperitoneal location, direct invasion of other organs or structures by virtue of extending beyond the muscularis propria.	# Tumor adherent to other organs or structures, grossly, is classified as cT4b. However, if no tumor is present in the adhesion, microscopically, the classification should be pT1-pT4a depending on the anatomical depth of wall invasion.
+
 	Hậu tố T: 					
-        Không áp dụng				
-        (m) nhiều u nguyên phát đồng thời trong một cơ quan
+		Không áp dụng				
+		(m) nhiều u nguyên phát đồng thời trong một cơ quan
 	pN
 		pN không phân loại (không có hạch được gửi đến hoặc tìm thấy)					
-        pN không phân loại (không thể xác định dựa trên các thông tin bệnh học hiện có)	
+		pN không phân loại (không thể xác định dựa trên các thông tin bệnh học hiện có)	
 		pN0: Không có di căn hạch vùng
 		pN0(i+): U di căn các hạch vùng mà chỉ bằng các tế bào u riêng lẻ (ITCs - các cụm tế bào u nhỏ hơn hoặc bằng 0.2 mm và ít hơn 200 tế bào)
 		pN1: U di căn một đến ba hạch vùng

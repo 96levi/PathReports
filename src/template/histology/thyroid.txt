@@ -33,7 +33,7 @@ KHỐI U
 		Đơn ổ
 		Đa ổ, số lượng: 
 		Không thể xác định: 
-	Đặc điểm khối u									# Đối với nhiều khối u cùng dòng tế bào (ví dụ: carcinoma tuyến giáp thể nhú đa ổ, carcinoma tuyến giáp thể nang, v.v.), có thể chọn lặp lại 10 yếu tố sau (Vị trí u, Loại và phân nhóm mô học, Kích thước u, Hoạt động tăng sinh u, Hoại tử u, Xâm nhập mạch máu, Xâm nhập bạch huyết, Xâm nhập thần kinh, Xâm lấn ngoài tuyến giáp, và Tình trạng diện cắt) cho các khối u có ý nghĩa lâm sàng. Đối với carcinoma tuyến giáp thể tủy, vui lòng sử dụng báo cáo tóm tắt riêng.
+	^Đặc điểm khối u									# Đối với nhiều khối u cùng dòng tế bào (ví dụ: carcinoma tuyến giáp thể nhú đa ổ, carcinoma tuyến giáp thể nang, v.v.), có thể chọn lặp lại 10 yếu tố sau (Vị trí u, Loại và phân nhóm mô học, Kích thước u, Hoạt động tăng sinh u, Hoại tử u, Xâm nhập mạch máu, Xâm nhập bạch huyết, Xâm nhập thần kinh, Xâm lấn ngoài tuyến giáp, và Tình trạng diện cắt) cho các khối u có ý nghĩa lâm sàng. Đối với carcinoma tuyến giáp thể tủy, vui lòng sử dụng báo cáo tóm tắt riêng.
 		Mã khối u: 								# chỉ yêu cầu đối với các trường hợp có nhiều u
 		Vị trí khối u: 		
 			Thùy phải

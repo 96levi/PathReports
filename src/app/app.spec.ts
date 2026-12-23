@@ -78,13 +78,20 @@ describe('App & ChecklistService', () => {
   it('should bold only top-level lines (indent === 0) and keep text after trailing colon regular weight', () => {
     const service = TestBed.inject(ChecklistService);
     service.loadTemplate(
-      ['Thủ thuật/Phẫu thuật', '        UPPERCASE CHILD', 'Bệnh phẩm:', 'Mã block:'].join('\n'),
+      [
+        'Thủ thuật/Phẫu thuật',
+        '        UPPERCASE CHILD',
+        '        SECOND CHILD',
+        'Bệnh phẩm:',
+        'Mã block:',
+      ].join('\n'),
       'bold-test.txt'
     );
 
     const [firstRoot, specimenRoot, blockRoot] = service.nodes();
     service.toggleNode(firstRoot.id, true);
     service.toggleNode(firstRoot.children[0].id, true);
+    service.toggleNode(firstRoot.children[1].id, true);
     service.updateNodeValue(specimenRoot.id, 'Ruột thừa dài 7 cm');
     service.toggleNode(blockRoot.id, true);
 
@@ -92,11 +99,12 @@ describe('App & ChecklistService', () => {
     expect(lines.map((l) => [l.boldText, l.normalText])).toEqual([
       ['Thủ thuật/Phẫu thuật', ''],
       ['', 'UPPERCASE CHILD'],
+      ['', 'SECOND CHILD'],
       ['Bệnh phẩm:', ' Ruột thừa dài 7 cm'],
       ['Mã block:', ''],
     ]);
     expect(service.htmlOutput()).toBe(
-      '<div><div><strong>Thủ thuật/Phẫu thuật</strong></div><div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;UPPERCASE CHILD</div><div><strong>Bệnh phẩm:</strong> Ruột thừa dài 7 cm</div><div><strong>Mã block:</strong></div></div>'
+      '<div><div><strong>Thủ thuật/Phẫu thuật</strong></div><div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;UPPERCASE CHILD</div><div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;SECOND CHILD</div><div><strong>Bệnh phẩm:</strong> Ruột thừa dài 7 cm</div><div><strong>Mã block:</strong></div></div>'
     );
   });
 
@@ -206,7 +214,7 @@ describe('App & ChecklistService', () => {
     );
     expect(service.currentTemplatePresets().length).toBe(2);
     expect(service.applyPreset(benignPreset!.id)).toBeTrue();
-    expect(service.plainTextOutput()).toBe('MÔ TẢ ĐẠI THỂ\n        Kích thước u: 1.5 cm');
+    expect(service.plainTextOutput()).toBe('MÔ TẢ ĐẠI THỂ: Kích thước u: 1.5 cm');
 
     // Deleting a preset removes it from storage
     service.deletePreset(clearPreset!.id);
@@ -327,6 +335,60 @@ describe('App & ChecklistService', () => {
     const qrImg = compiled.querySelector<HTMLImageElement>('app-donation img.qr-image');
     expect(qrImg).not.toBeNull();
     expect(qrImg?.getAttribute('src')).toBe('bank.jpg');
+  });
+
+  it('should inline a single answer for last-level questions and keep multi-line format for multiple answers or subquestions', () => {
+    const service = TestBed.inject(ChecklistService);
+    service.loadTemplate(
+      [
+        'KHỐI U',
+        '        Độ mô học',
+        '                G1, biệt hóa tốt',
+        '                G2, biệt hóa vừa',
+        '                Khác:',
+        '        Phẫu thuật:',
+        '                Cắt toàn bộ tuyến giáp',
+        '                Cắt thùy phải',
+        '        Xâm lấn dưới niêm mạc',
+        '                Không tìm thấy',
+        '                Có',
+        '                        Độ sâu:',
+        'BÀN LUẬN',
+        '        Bàn luận:___',
+      ].join('\n'),
+      'inline-single.txt'
+    );
+
+    const [tumorRoot, discussionRoot] = service.nodes();
+    const [gradeQ, surgeryQ, submucosaQ] = tumorRoot.children;
+
+    service.toggleNode(tumorRoot.id, true);
+    service.toggleNode(gradeQ.id, true);
+    service.toggleNode(gradeQ.children[1].id, true); // Single answer: G2
+    service.toggleNode(surgeryQ.id, true);
+    service.toggleNode(surgeryQ.children[0].id, true); // Single answer on trailing-colon question
+    service.toggleNode(submucosaQ.id, true);
+    service.toggleNode(submucosaQ.children[0].id, true); // Parent has subquestion ('Có'), should stay multi-line
+    service.toggleNode(discussionRoot.id, true);
+    service.updateNodeValue(discussionRoot.children[0].id, 'Theo dõi thêm'); // Textarea child stays multi-line
+
+    expect(service.plainTextOutput()).toBe(
+      [
+        'KHỐI U',
+        '        Độ mô học: G2, biệt hóa vừa',
+        '        Phẫu thuật: Cắt toàn bộ tuyến giáp',
+        '        Xâm lấn dưới niêm mạc',
+        '                Không tìm thấy',
+        'BÀN LUẬN',
+        '        Bàn luận: Theo dõi thêm',
+      ].join('\n')
+    );
+
+    // Selecting a second answer on Độ mô học switches it back to multi-line format
+    service.updateNodeValue(gradeQ.children[2].id, 'ổ G3');
+    expect(service.plainTextOutput()).toContain(
+      '        Độ mô học\n                G2, biệt hóa vừa\n                Khác: ổ G3'
+    );
   });
 
   it('should omit inactive branches, auto-check on input, and format rich HTML & plain text output', () => {

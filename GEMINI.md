@@ -26,5 +26,6 @@
 - **Blank Removal:** Print view (`@media print` / `Preview Clean Print`) and live output omit all unchecked items and inactive branches.
 - **Rich Text Output & Clipboard Copy:**
   - Live preview box below the form renders active items with exact `rawIndent` spacing and proportional `margin-left`.
-  - Any active top-level line (`indent === 0`) is wrapped in `<strong>`; for top-level lines ending with `:`, only the label and `:` are wrapped in `<strong>` while the text entered after `:` stays regular weight.
+  - **Single-Answer Inline Merge:** For any last-level question (a parent whose children are all leaves with no subquestions), when only **one** non-textarea answer is checked (and the parent itself has no typed text), the answer is merged onto the same line as `Question: Answer`; when multiple answers are checked, they remain on separate indented lines.
+  - Any active top-level line (`indent === 0`) is wrapped in `<strong>`; for top-level lines ending with `:` (or merged inline as `Question: Answer`), only the label and `:` are wrapped in `<strong>` while the text after `:` stays regular weight.
   - **Copy Result** button writes both `text/html` (with `<strong>` and `&nbsp;` indentation) and `text/plain` (with exact leading spaces) to the clipboard.

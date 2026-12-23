@@ -730,6 +730,43 @@ export class ChecklistService {
 
       const resolvedLabel = this.resolveNodeLabel(node);
       const trimmedVal = node.value.trim();
+
+      const isLastLevelQuestion =
+        node.children.length > 0 && node.children.every((child) => child.children.length === 0);
+      const checkedChildren = node.children.filter((child) => child.checked);
+      const parentHasOwnValue = node.hasInput && trimmedVal.length > 0;
+      const singleChild = checkedChildren.length === 1 ? checkedChildren[0] : null;
+      const shouldInlineSingleAnswer =
+        isLastLevelQuestion &&
+        !parentHasOwnValue &&
+        singleChild !== null &&
+        singleChild.inputType !== 'textarea';
+
+      if (shouldInlineSingleAnswer && singleChild) {
+        const childLabel = this.resolveNodeLabel(singleChild);
+        const childVal = singleChild.value.trim();
+        const childText = singleChild.hasInput
+          ? childVal
+            ? `${childLabel}: ${childVal}`
+            : `${childLabel}:`
+          : childLabel;
+
+        const firstLineText = `${resolvedLabel}: ${childText}`;
+        const boldText = node.indent === 0 ? `${resolvedLabel}:` : '';
+        const normalText = node.indent === 0 ? ` ${childText}` : firstLineText;
+
+        acc.push({
+          id: node.id,
+          rawIndent: node.rawIndent,
+          indent: node.indent,
+          text: firstLineText,
+          boldText,
+          normalText,
+          extraLines: [],
+        });
+        continue;
+      }
+
       const valueLines = trimmedVal ? trimmedVal.split(/\r?\n/) : [];
       const firstValLine = valueLines[0] ?? '';
       const extraLines = valueLines.slice(1);

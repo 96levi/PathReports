@@ -307,8 +307,8 @@ PHÂN LOẠI GIAI ĐOẠN BỆNH HỌC pTNM (AJCC 8th)
         pT4d: Carcinoma thể viêm				# Inflammatory carcinoma requires the presence of clinical findings of erythema and edema involving at least one-third or more of the skin of the breast. (Note N)
         pT4 (phân nhóm không thể xác định)				
       Hậu tố T: 					
-          Không áp dụng				
-          (m) nhiều u nguyên phát đồng thời trong một cơ quan				
+        Không áp dụng				
+        (m) nhiều u nguyên phát đồng thời trong một cơ quan				
     pN						# Choose a category based on lymph nodes received with the specimen; immunohistochemistry and / or molecular studies are not required. If internal mammary lymph nodes, infraclavicular nodes, or supraclavicular lymph nodes are included in the specimen, consult the AJCC Cancer Staging Manual for additional lymph node categories.						
         pN không phân loại (không có hạch được gửi đến hoặc tìm thấy)					
         pN không phân loại (không thể xác định dựa trên các thông tin bệnh học hiện có)					
@@ -325,9 +325,9 @@ PHÂN LOẠI GIAI ĐOẠN BỆNH HỌC pTNM (AJCC 8th)
         pN3b: pN1a hoặc pN2a, và có cN2b (hạch vú trong dương tính trên hình ảnh); hoặc pN2a và có pN1b					
         pN3c: Di căn ở hạch thượng đòn cùng bên					
       Hậu tố N: 					
-          Không áp dụng				
-          (sn): Hạch sentinel được đánh giá. Nếu từ 6 hạch trở lên được bóc, không nên sử dụng hậu tố này.			
-          (f): Di căn hạch xác nhận bởi FNA hoặc CNB				
+        Không áp dụng				
+        (sn): Hạch sentinel được đánh giá. Nếu từ 6 hạch trở lên được bóc, không nên sử dụng hậu tố này.			
+        (f): Di căn hạch xác nhận bởi FNA hoặc CNB				
     pM						
         Không áp dụng - pM không thể xác định trên các bệnh phẩm được gửi đến					
         pM1: Mô học đã xác nhận ổ di căn trên 0.2 mm					

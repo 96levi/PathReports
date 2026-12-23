@@ -1,0 +1,376 @@
+TÓM TẮT CA BỆNH: (ĐẠI TRÀNG: Sinh thiết cắt bỏ / Cắt bỏ khu trú / Phẫu thuật cắt bỏ) 	
+Tiêu chuẩn: AJCC-UICC 9	
+CAP v1.1.0.0	# https://www.cap.org/wp-content/uploads/2026/12/Colon-Excision-or-Resection_1.0.0.0.REL_CAPCP.pdf?download=true
+	
+THÔNG TIN LÂM SÀNG - CẬN LÂM SÀNG	
+	Thông tin:___	
+
+MẪU BỆNH PHẨM
+	Thủ thuật/Phẫu thuật
+		Cắt bỏ polyp
+		___ Cắt hớt niêm mạc qua nội soi (EMR)
+		___ Cắt tách dưới niêm mạc qua nội soi (ESD)
+		___ Phẫu thuật cắt bỏ bán phần đại tràng phải
+		___ Phẫu thuật cắt bỏ đại tràng ngang
+		___ Phẫu thuật cắt bỏ bán phần đại tràng trái
+		___ Phẫu thuật cắt bỏ đại tràng sigma
+		___ Phẫu thuật cắt toàn bộ đại tràng qua đường bụng (Total abdominal colectomy)
+		___ Khác:
+		___ Không có thông tin
+	+Độ nguyên vẹn của bệnh phẩm # (may be reported for excisional polypectomy, EMR and ESD specimens)
+		___ Còn nguyên vẹn
+		___ Bị phân mảnh							
+
+KHỐI U
+	Vị trí khối u
+		___ Manh tràng: _________________
+		___ Van hồi manh tràng: _________________
+		___ Đại tràng lên: _________________
+		___ Đại tràng góc gan: _________________
+		___ Đại tràng ngang: _________________
+		___ Đại tràng góc lách: _________________
+		___ Đại tràng xuống: _________________
+		___ Đại tràng sigma: _________________
+		___ Trực tràng sigma: _________________
+		___ Tổn thương chồng lấp ở đại tràng: _________________
+		___ Đại tràng, NOS: _________________
+		___ Khác: _________________
+		___ Không thể xác định: _________________
+	Loại mô học
+		___ Adenocarcinoma, NOS
+		___ Adenocarcinoma dạng nhầy (Mucinous adenocarcinoma)
+		___ Carcinoma tế bào nhẫn (Signet-ring cell carcinoma)
+		___ Carcinoma dạng tủy (Medullary carcinoma)
+		___ Adenocarcinoma dạng răng cưa (Serrated adenocarcinoma)
+		___ Adenocarcinoma dạng vi nhú (Micropapillary adenocarcinoma)
+		___ Adenocarcinoma dạng u tuyến (Adenoma-like adenocarcinoma)
+		___ Adenocarcinoma tuyến ống nhỏ độ thấp (Low-grade tubuloglandular adenocarcinoma)
+		___ Adenocarcinoma giống phức hợp lympho-tuyến (Lymphoglandular complex-like adenocarcinoma)
+		___ Carcinoma tuyến vảy (Adenosquamous carcinoma)
+		___ Carcinoma tế bào vảy (Squamous cell carcinoma)
+		___ Carcinoma không biệt hóa, NOS (Undifferentiated carcinoma, NOS)
+		___ Carcinoma với biệt hóa trung mô (Carcinoma with mesenchymal differentiation)
+		___ Carcinoma thần kinh nội tiết tế bào lớn (Large cell NEC)
+		___ Carcinoma thần kinh nội tiết tế bào nhỏ (Small cell NEC)
+		___ U tân sinh hỗn hợp thần kinh nội tiết - không thần kinh nội tiết (MiNEN): # (ghi rõ các thành phần)
+		___ Loại mô học khác không được liệt kê: _________________
+		___ Carcinoma, không thể xác định được loại mô học: _________________
+		+Bàn luận loại mô học: _________________
+	Độ mô học
+		___ G1, biệt hóa tốt (Well-differentiated)
+		___ G2, biệt hóa vừa (Moderately differentiated)
+		___ G3, biệt hóa kém (Poorly differentiated)
+		___ G4, không biệt hóa (Undifferentiated)
+		___ Khác: _________________
+		___ GX, không thể đánh giá được: _________________
+		___ Không áp dụng: _________________
+	Kích thước khối u # (required only for invasive component)
+		___ Không áp dụng
+		___ Đường kính lớn nhất(cm): _________________ 
+			+Đường kính bổ sung (cm): 
+		___ Không thể xác định: _________________
+	Nhiều vị trí u nguyên phát # (e.g., hepatic flexure and transverse colon) Please complete a separate checklist for each primary site
+		___ Không áp dụng (không có vị trí u khác)
+		___ Có: _________________
+	Mức độ lan rộng của u (Tumor Extent)
+		___ Không có xâm lấn (nghịch sản độ cao)
+		___ Xâm lấn lớp đệm / cơ niêm (Carcinoma trong niêm mạc) (Intramucosal carcinoma)
+		___ Xâm lấn lớp dưới niêm
+		___ Xâm lấn vào lớp cơ
+		___ Xâm lấn xuyên qua lớp cơ vào mô quanh đại tràng hoặc quanh trực tràng
+		___ Xâm lấn phúc mạc tạng (bao gồm cả u liên tục với bề mặt thanh mạc qua vùng viêm)
+		___ Xâm lấn trực tiếp hoặc dính vào (các) cấu trúc kế cận (ghi rõ): _________________
+		___ Không thể xác định được: _________________
+		___ Không có bằng chứng của u nguyên phát
+	Xâm lấn dưới niêm mạc (chỉ yêu cầu đối với u pT1)
+		___ Không áp dụng (không phải u pT1)
+		___ Không tìm thấy
+		___ Có
+			Độ sâu xâm nhập dưới niêm mạc
+				___ Không áp dụng
+				___ Dưới 1 mm
+				___ Lớn hơn hoặc bằng 1 mm và nhỏ hơn 2 mm
+				___ Lớn hơn 2 mm
+				___ Độ sâu chính xác (mm): _________________ 
+				___ Cannot be determined (explain): _________________
+			Mức độ lan rộng của sự xâm lấn dưới niêm mạc
+				___ Không áp dụng
+				___ U xâm lấn vào 1/3 trên của lớp dưới niêm
+				___ U xâm lấn vào 1/3 giữa của lớp dưới niêm
+				___ U xâm lấn vào 1/3 dưới của lớp dưới niêm
+				___ Không thể xác định được (giải thích):				
+	Macroscopic Tumor Perforation (required only if applicable) (Note F)
+	Thủng u trên đại thể (Macroscopic Tumor Perforation)
+		___ Không áp dụng (mẫu cắt bỏ polyp / EMR / ESD)
+		___ Không tìm thấy
+		___ Có
+		___ Không thể xác định được: _________________	
+	Xâm nhập mạch máu và/hoặc bạch huyết (Lymphatic and/or Vascular Invasion) (chọn tất cả các mục phù hợp)
+		___ Không tìm thấy
+		___ Mạch máu nhỏ: _________________
+		___ Mạch máu lớn (tĩnh mạch), trong thành: _________________
+		___ Mạch máu lớn (tĩnh mạch), ngoài thành: _________________
+		___ Có, NOS: _________________
+		___ Không thể xác định được: _________________
+	Xâm nhập quanh thần kinh (Perineural Invasion)
+		___ Không tìm thấy
+		___ Có
+		___ Không thể xác định được: _________________
+	Điểm số nảy chồi u (Tumor Budding Score)
+		___ Không tìm thấy
+		___ Thấp (0-4)
+		___ Trung bình (5-9)
+		___ Cao (10 hoặc hơn)
+		___ Không thể xác định được: _________________
+	+Số lượng mầm u (trên mỗi vi trường ‘hotspot’)
+		___ Số lượng trong một vi trường ‘hotspot’ (diện tích = 0,785 mm²): _________________
+		___ Khác (ghi rõ): _________________
+		___ Không thể xác định được: _________________	
+	Các ổ u lắng đọng (Tumor Deposits) # (required only in a resection specimen)
+		___ Không áp dụng (mẫu cắt bỏ polyp / EMR / ESD)
+		___ Không tìm thấy
+		___ Có
+			+Số ổ u lắng đọng: 
+		___ Cannot be determined (explain): _________________
+	Loại polyp nơi phát sinh Carcinoma xâm nhập #(required only for excisional polypectomy / EMR / ESD specimens)
+		___ Không áp dụng
+		___ Không tìm thấy
+		___ U tuyến ống (Tubular adenoma)
+		___ U tuyến nhánh (Villous adenoma)
+		___ U tuyến ống - nhánh (Tubulovillous adenoma)
+		___ U tuyến răng cưa truyền thống (Traditional serrated adenoma)
+		___ Tổn thương răng cưa không cuống (Sessile serrated lesion)
+		___ Polyp hamartoma
+		___ Khác (ghi rõ): _________________
+	Kích thước polyp # (required only for excisional polypectomy / EMR / ESD specimens)
+		___ Không áp dụng
+		___ Đường kính lớn nhất(cm): _________________ 
+			+Đường kính bổ sung (cm): 
+		___ Không thể xác định: _________________	
+	Cấu trúc của Polyp (required only for excisional polypectomy / EMR / ESD specimens)
+		___ Không áp dụng
+		___ Có cuống
+			+Chiều dài cuống:
+		___ Không có cuống
+		___ Không thể xác định: _________________
+	Tình trạng định hướng diện cắt # (required only for excisional polypectomy / EMR / ESD specimens)
+		___ Không áp dụng
+		___ Được định hướng: _________________
+		___ Không được định hướng: _________________
+	Số lượng phân mảnh của mẫu bệnh phẩm:  # (required only if excisional polypectomy / EMR / ESD specimen is	fragmented)
+	+Kích thước của Phân mảnh lớn nhất
+		___ Đường kính lớn nhất của Phân mảnh lớn nhất (cm): 
+			+Đường kính bổ sung của Phân mảnh lớn nhất (cm x cm): 
+		___ Không thể xác định: _________________
+	Đáp ứng điều trị (Treatment Effect)
+		___ Không tìm thấy
+		___ Không có thông tin về điều trị trước phẫu thuật
+		___ Có, không còn tế bào ung thư sống sót (đáp ứng hoàn toàn, điểm 0)
+		___ Có, còn các tế bào riêng lẻ hoặc hiếm gặp các nhóm nhỏ tế bào ung thư (đáp ứng gần hoàn toàn, điểm 1)
+		___ Có, còn ung thư tồn dư với sự thoái triển u , nhưng có nhiều hơn các tế bào riêng lẻ hoặc các nhóm nhỏ tế bào ung thư (đáp ứng một phần, điểm 2)
+		___ Có, NOS
+		___ Không có, ung thư tồn dư lan rộng và không có sự thoái triển u (đáp ứng kém hoặc không đáp ứng, điểm 3)
+		___ Không thể xác định được: _________________
+	+Bàn luận về khối u: _________________
+	
+DIỆN CẮT
+	Tình trạng diện cắt đối với Carcinoma xâm nhập
+		___ Tất cả diện cắt âm tính với Carcinoma xâm nhập
+			(Các) Diện cắt gần Carcinoma xâm nhập nhất # (required only for excisional polypectomy / EMR / ESD specimens)
+				___ Không áp dụng
+				___ Diện cắt gần: _________________
+				___ Diện cắt xa: _________________
+				___ Diện cắt vòng (chu vi) [Radial (circumferential)]: _________________
+				___ Diện cắt mạc treo: _________________
+				___ Khác: _________________
+				___ Không thể xác định: _________________ 
+			Khoảng cách từ Carcinoma xâm nhập đến diện cắt gần nhất # (required only for excisional polypectomy	/ EMR / ESD specimens)
+				___ Không áp dụng
+				___ Khoảng cách chính xác (cm): _________________ 
+				___ Lớn hơn 1 cm
+				___ Khoảng cách chính xác (mm): _________________ 
+				___ Lớn hơn 10 mm
+				___ Khác: _________________
+				___ Không thể xác định: _________________
+			Khoảng cách từ Carcinoma xâm nhập đến diện cắt sâu / gốc polyp # (required only for excisional	polypectomy / EMR / ESD specimens)
+				___ Không áp dụng
+				___ Khoảng cách chính xác (cm): _________________ 
+				___ Lớn hơn 1 cm
+				___ Khoảng cách chính xác (mm): _________________ 
+				___ Lớn hơn 10 mm
+				___ Khác: _________________
+				___ Không thể xác định: _________________
+			Khoảng cách từ Carcinoma xâm nhập đến diện cắt ngoại vi/phía bên niêm mạc # (required only for  excisional polypectomy / EMR / ESD specimens) # Use the "Not applicable" answer in cases where there is not a clear rim of mucosa surrounding the base of a polypoid lesion.
+				___ Không áp dụng
+				___ Khoảng cách chính xác (cm): _________________ 
+				___ Lớn hơn 1 cm
+				___ Khoảng cách chính xác (mm): _________________ 
+				___ Lớn hơn 10 mm
+				___ Khác: _________________
+				___ Không thể xác định: _________________
+		___ Còn Carcinoma xâm nhập tại diện cắt		
+				___ Diện cắt gần: _________________
+				___ Diện cắt xa: _________________
+				___ Diện cắt vòng (chu vi) [Radial (circumferential)]: _________________
+				___ Diện cắt mạc treo: _________________
+				___ Diện cắt sâu: _________________
+				___ Diện cắt niêm mạc: _________________
+					+Nêu rõ vị trí / Chiều kim đồng hồ: _________________
+				___ Khác: _________________
+				___ Không thể xác định: _________________
+		___ Khác: _________________
+		___ Không thể xác định: _________________
+		___ Không áp dụng
+	Tình trạng diện cắt đối với U không xâm nhập
+		___ Tất cả diện cắt âm tính với nghịch sản độ cao / carcinoma trong niêm mạc / nghịch sản độ thấp
+		___ Còn Nghịch sản độ cao / carcinoma trong niêm mạc tại diện cắt
+			___ Diện cắt gần: _________________
+			___ Diện cắt xa: _________________
+			___ Diện cắt niêm mạc: _________________
+				+Nêu rõ vị trí / Chiều kim đồng hồ: _________________
+			___ Khác: _________________
+			___ Không thể xác định: _________________
+		___ Còn Nghịch sản độ thấp tại diện cắt
+			___ Diện cắt gần: _________________
+			___ Diện cắt xa: _________________
+			___ Diện cắt niêm mạc: _________________
+				+Nêu rõ vị trí / Chiều kim đồng hồ: _________________
+			___ Khác: _________________
+			___ Không thể xác định: _________________
+		___ Khác: _________________
+		___ Không thể xác định: _________________
+		___ Không áp dụng
+	+Bàn luận về diện: _________________
+	
+HẠCH VÙNG
+	Tình trạng hạch vùng
+		___ Không áp dụng (không có hạch vùng được gửi hoặc tìm thấy)
+		___ Có hạch vùng
+			___ Tất cả các hạch vùng âm tính với u
+			___ Có u trong (các) hạch vùng
+				___ Số lượng chính xác: _________________
+					___ Ít nhất: _________________
+					___ Khác: _________________
+					___ Không thể xác định: _________________
+				Số lượng hạch có vi di căn (lớn hơn 0.2 mm đến 2.0 mm)
+					___ Số lượng chính xác: _________________
+					___ Ít nhất: _________________
+					___ Khác: _________________
+					___ Không thể xác định: _________________  
+				Số lượng hạch có tế bào u đơn lẻ (Isolated Tumor Cells - nhỏ hơn hoặc bằng 0.2 mm) # Reporting the number of lymph nodes with isolated tumor cells is required only in the absence of 	macrometastasis or micrometastasis in other lymph nodes.
+					___ Không áp dụng
+					___ Số lượng chính xác: _________________
+					___ Ít nhất: _________________
+					___ Khác: _________________
+					___ Không thể xác định: _________________
+				___ Khác: _________________
+				___ Không thể xác định: _________________
+			Số lượng hạch được khảo sát
+				___ Số lượng chính xác: _________________
+				___ Ít nhất: _________________
+				___ Khác: _________________
+				___ Không thể xác định: _________________
+	+Bàn luận về hạch vùng: _________________
+
+DI CĂN XA
+	(Các) vị trí di căn xa, nếu có
+		___ Không áp dụng
+		___ (Các) hạch không thuộc vùng: _________________
+		___ Gan: _________________
+		___ Phúc mạc: _________________
+		___ Khác (ghi rõ): _________________
+		___ Không thể xác định được: _________________
+	
+PHÂN LOẠI GIAI ĐOẠN BỆNH HỌC pTNM (AJCC 8th)
+	Việc báo cáo phân loại pT, pN và pM (khi có thể) dựa trên thông tin mà bác sĩ Giải phẫu bệnh có được tại thời điểm lập báo cáo. Theo AJCC (chương 1, ấn bản số 8), bác sĩ điều trị có trách nhiệm xác định giai đoạn bệnh học cuối cùng dựa trên tất cả các thông tin liên quan, không chỉ giới hạn ở  mỗi báo cáo kết quả này.						
+    Phân loại sửa đổi: 						
+        Không áp dụng					
+        y (sau điều trị tân bổ trợ)					
+        r (tái phát)					
+    pT						
+        pT không được chỉ định (không thể xác định dựa trên các thông tin bệnh học hiện có)					
+        pT0: Không có bằng chứng u nguyên phát	
+		___ pTis: Carcinoma in situ, carcinoma trong niêm mạc (xâm lấn lớp đệm nhưng chưa qua khỏi cơ niêm)
+		___ pT1: U xâm lấn qua cơ niêm đến lớp dưới niêm mạc
+		___ pT2: U xâm lấn lớp cơ
+		___ pT3: U xâm lấn qua lớp cơ đến mô liên kết quanh đại tràng
+		pT4: U xâm lấn qua lớp phúc mạc tạng hoặc dính với cơ quan/cấu trúc lân cận # T4a tumors invade through the visceral peritoneum, with tumor cells involving the peritoneal surface as confirmed on microscopic 	examination. ## T4b tumors directly invade other organs or segments of the colorectum as a result of direct extension through the serosa, as confirmed on microscopic examination, or for cancers in a retroperitoneal or subperitoneal location, direct invasion of other organs or structures by virtue of extending beyond the muscularis propria.	### Tumor adherent to other organs or structures, grossly, is classified as cT4b. However, if no tumor is present in the adhesion, microscopically, the classification should be pT1-pT4a depending on the anatomical depth of wall invasion.
+		# T4a tumors invade through the visceral peritoneum, with tumor cells involving the peritoneal surface as confirmed on microscopic
+		examination.
+		## T4b tumors directly invade other organs or segments of the colorectum as a result of direct extension through the serosa, as
+		confirmed on microscopic examination, or for cancers in a retroperitoneal or subperitoneal location, direct invasion of other organs
+		or structures by virtue of extending beyond the muscularis propria.
+		### Tumor adherent to other organs or structures, grossly, is classified as cT4b. However, if no tumor is present in the adhesion,
+		microscopically, the classification should be pT1-pT4a depending on the anatomical depth of wall invasion.
+		___ pT4a: U xân lấn qua phúc mạc tạng (gồm cả thủng ruột đại thể qua u và u xâm lấn liên tục qua vùng viêm tới bề mặt của phúc mạc tạng # T4a tumors invade through the visceral peritoneum, with tumor cells involving the peritoneal surface as confirmed on microscopic 	examination. 
+		
+		
+		
+		
+		
+		___ pT4b: Tumor directly invades## or adheres### to adjacent organs or structures  ## T4b tumors directly invade other organs or segments of the colorectum as a result of direct extension through the serosa, as confirmed on microscopic examination, or for cancers in a retroperitoneal or subperitoneal location, direct invasion of other organs or structures by virtue of extending beyond the muscularis propria.	### Tumor adherent to other organs or structures, grossly, is classified as cT4b. However, if no tumor is present in the adhesion, microscopically, the classification should be pT1-pT4a depending on the anatomical depth of wall invasion.
+		___ pT4 (subcategory cannot be determined) # T4a tumors invade through the visceral peritoneum, with tumor cells involving the peritoneal surface as confirmed on microscopic 	examination. ## T4b tumors directly invade other organs or segments of the colorectum as a result of direct extension through the serosa, as confirmed on microscopic examination, or for cancers in a retroperitoneal or subperitoneal location, direct invasion of other organs or structures by virtue of extending beyond the muscularis propria.	### Tumor adherent to other organs or structures, grossly, is classified as cT4b. However, if no tumor is present in the adhesion, microscopically, the classification should be pT1-pT4a depending on the anatomical depth of wall invasion.
+	T Suffix (required only if applicable)
+		___ Not applicable
+		___ (m) multiple primary synchronous tumors in a single organ
+	pN Category
+		___ pN not assigned (no nodes submitted or found)
+		___ pN not assigned (cannot be determined based on available pathological information)
+		___ pN0: No regional lymph node metastasis
+		___ pN0(i+): Tumor involvement of regional lymph nodes with isolated tumor cells (ITCs) only (clusters
+		 less than or equal to 0.2 mm and less than 200 dispersed cells)
+		pN1: Tumor involvement of one to three regional lymph node(s)
+		___ pN1mi: Tumor involvement of regional lymph nodes with micrometastasis (clusters greater than 0.2
+		 mm but less than or equal to 2.0 mm and / or approximately greater than or equal to 200 dispersed
+		 cells)
+		___ pN1a: Tumor involvement of one regional lymph node, metastasis greater than 2.0 mm
+		___ pN1b: Tumor involvement of two regional lymph nodes, at least one metastasis greater than 2.0 mm
+		___ pN1c: Tumor involvement of three regional lymph nodes, at least one metastasis greater than 2.0
+		 mm
+		___ pN1 (subcategory cannot be determined)
+		pN2: Tumor involvement of four or more regional lymph nodes, at least one metastasis greater than 2.0 mm
+		___ pN2a: Tumor involvement of four regional lymph nodes, at least one metastasis greater than 2.0 mm
+		___ pN2b: Tumor involvement of five or more regional lymph nodes, at least one metastasis greater than
+		 2.0 mm
+		___ pN2 (subcategory cannot be assessed)
+	pM Category (required only if confirmed pathologically)
+		___ Not applicable - pM cannot be determined from the submitted specimen(s)
+		pM1: Microscopic confirmation of distant metastasis to one or more distant site(s) or organ(s) or peritoneal metastasis is identified
+		___ pM1a: Microscopic confirmation of distant metastasis to one site or organ is identified without
+		 peritoneal metastasis
+		___ pM1b: Microscopic confirmation of distant metastasis to two or more sites or organs is identified
+		 without peritoneal metastasis
+		pM1c: Microscopic confirmation of distant metastasis to the peritoneal surface is identified with or without other site(s) or organ(s)
+		metastases
+		___ pM1c1: Microscopic confirmation of distant metastasis to the peritoneal surface is identified
+		 WITHOUT other site(s) or organ(s) metastases
+		___ pM1c2: Microscopic confirmation of distant metastasis to the peritoneal surface is identified WITH
+		 other site(s) or organ(s) metastases
+		___ pM1c (subcategory cannot be determined)
+		___ pM1 (subcategory cannot be determined)
+	Tumor Deposits (required only if confirmed pathologically) (Note E)
+		___ Not applicable - TD cannot be determined from the submitted specimen(s)
+		___ TDX: Tumor deposits cannot be assessed
+		___ TD0: No tumor deposits
+		___ TD1: One or more tumor deposit(s)
+	
+ADDITIONAL FINDINGS
+	+Additional Findings (select all that apply)
+	___ None identified
+	___ Adenoma(s)
+	___ Ulcerative colitis
+	___ Crohn disease
+	___ Diverticulosis
+	___ Dysplasia arising in inflammatory bowel disease
+	___ Other (specify): _________________
+
+SPECIAL STUDIES (Note L)
+	For reporting molecular testing and immunohistochemistry established predictive biomarkers and for other cancer biomarker testing
+	results, the CAP Colorectal Biomarker Template should be used. Pending biomarker studies should be listed in the Comments
+	section of this report.
+	+Ancillary Studies
+		___ Specify: _________________
+		___ Not performed
+	
+COMMENTS
+	Comment(s): _________________ 

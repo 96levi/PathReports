@@ -280,7 +280,7 @@ DI CĂN XA
         Khác:					
         Không thể xác định:					
 
-PHÂN LOẠI GIAI ĐOẠN BỆNH HỌC pTNM (AJCC 8th)"						
+PHÂN LOẠI GIAI ĐOẠN BỆNH HỌC pTNM (AJCC 8th)					
     Việc báo cáo phân loại pT, pN và pM (khi có thể) dựa trên thông tin mà bác sĩ Giải phẫu bệnh có được tại thời điểm lập báo cáo. Theo AJCC (chương 1, ấn bản số 8), bác sĩ điều trị có trách nhiệm xác định giai đoạn bệnh học cuối cùng dựa trên tất cả các thông tin liên quan, không chỉ giới hạn ở  mỗi báo cáo kết quả này.						
     Phân loại sửa đổi: 						
         Không áp dụng					

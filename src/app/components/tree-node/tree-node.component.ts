@@ -73,6 +73,10 @@ import { ChecklistService, parseNoteSegments } from '../../services/checklist.se
           </label>
         }
 
+        @if (node().repeatable && repeatCount() > 1) {
+          <span class="repeat-idx">#{{ repeatIndex() }}</span>
+        }
+
         @for (segments of parsedNotes(); track $index) {
           <span
             class="note-anchor"
@@ -117,6 +121,31 @@ import { ChecklistService, parseNoteSegments } from '../../services/checklist.se
             placeholder="Nhập nội dung..."
             (input)="onValueInput($event)"
           />
+        }
+
+        @if (node().repeatable) {
+          <span class="repeat-actions">
+            <button
+              type="button"
+              class="repeat-btn repeat-add"
+              [attr.aria-label]="'Thêm ' + node().label"
+              title="Nhân bản câu hỏi này"
+              (click)="onDuplicate($event)"
+            >
+              + Thêm
+            </button>
+            @if (repeatCount() > 1) {
+              <button
+                type="button"
+                class="repeat-btn repeat-del"
+                [attr.aria-label]="'Xóa ' + node().label + ' #' + repeatIndex()"
+                title="Xóa bản sao này"
+                (click)="onRemoveInstance($event)"
+              >
+                Xóa
+              </button>
+            }
+          </span>
         }
 
         @if (hasChildren()) {
@@ -199,79 +228,6 @@ import { ChecklistService, parseNoteSegments } from '../../services/checklist.se
 
       .node-label.is-bold {
         font-weight: 700;
-      }
-
-      .note-anchor {
-        position: relative;
-        display: inline-flex;
-        align-items: center;
-        flex-shrink: 0;
-      }
-
-      .note-trigger {
-        width: 1.15rem;
-        height: 1.15rem;
-        padding: 0;
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        font-family: Georgia, serif;
-        font-size: 0.74rem;
-        font-weight: 700;
-        font-style: italic;
-        line-height: 1;
-        color: var(--accent, #2563eb);
-        background: var(--accent-soft, #eff6ff);
-        border: 1px solid var(--accent-border, #93c5fd);
-        border-radius: 50%;
-        cursor: pointer;
-      }
-
-      .note-trigger:hover,
-      .note-trigger:focus-visible {
-        background: var(--accent, #2563eb);
-        color: #ffffff;
-        outline: none;
-      }
-
-      .note-popover-wrap {
-        display: none;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        padding-top: 6px;
-        z-index: 30;
-        width: max-content;
-        max-width: min(380px, 78vw);
-      }
-
-      .note-anchor:hover .note-popover-wrap,
-      .note-anchor:focus-within .note-popover-wrap,
-      .note-anchor.is-open .note-popover-wrap {
-        display: block;
-      }
-
-      .note-popover {
-        display: block;
-        padding: 0.55rem 0.75rem;
-        font-size: 0.82rem;
-        font-weight: 400;
-        line-height: 1.45;
-        color: #f8fafc;
-        background: #0f172a;
-        border-radius: 8px;
-        box-shadow: 0 8px 22px rgba(15, 23, 42, 0.24);
-        overflow-wrap: anywhere;
-        word-break: break-word;
-      }
-
-      .note-link {
-        color: #93c5fd;
-        text-decoration: underline;
-      }
-
-      .note-link:hover {
-        color: #dbeafe;
       }
 
       .rom-group {
@@ -363,6 +319,52 @@ import { ChecklistService, parseNoteSegments } from '../../services/checklist.se
         background: var(--accent-soft, #eff6ff);
       }
 
+      .repeat-idx {
+        font-size: 0.72rem;
+        font-weight: 700;
+        color: var(--accent, #2563eb);
+        background: var(--accent-soft, #eff6ff);
+        padding: 0.08rem 0.42rem;
+        border-radius: 999px;
+      }
+
+      .repeat-actions {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.28rem;
+      }
+
+      .repeat-btn {
+        padding: 0.14rem 0.48rem;
+        font: 600 0.74rem/1.3 inherit;
+        border-radius: 999px;
+        border: 1px solid var(--border-input, #cbd5e1);
+        background: var(--surface-card, #ffffff);
+        cursor: pointer;
+      }
+
+      .repeat-add {
+        color: var(--accent, #2563eb);
+        border-color: var(--accent-border, #93c5fd);
+        background: var(--accent-soft, #eff6ff);
+      }
+
+      .repeat-add:hover {
+        background: var(--accent, #2563eb);
+        color: #ffffff;
+      }
+
+      .repeat-del {
+        color: #b91c1c;
+        border-color: #fecaca;
+        background: #fef2f2;
+      }
+
+      .repeat-del:hover {
+        background: #dc2626;
+        color: #ffffff;
+      }
+
       .node-children {
         margin-left: 0.52rem;
         padding-left: 1.05rem;
@@ -383,6 +385,19 @@ export class TreeNodeComponent {
   readonly checkboxId = computed(() => `chk-${this.node().id}`);
   readonly hasChildren = computed(() => this.node().children.length > 0);
   readonly parsedNotes = computed(() => this.node().notes.map((n) => parseNoteSegments(n)));
+  readonly repeatCount = computed(() => {
+    const groupId = this.node().repeatGroupId;
+    return groupId ? (this.checklistService.repeatGroupOrder().get(groupId)?.length ?? 1) : 1;
+  });
+  readonly repeatIndex = computed(() => {
+    const groupId = this.node().repeatGroupId;
+    if (!groupId) {
+      return 1;
+    }
+    const ids = this.checklistService.repeatGroupOrder().get(groupId) ?? [];
+    const idx = ids.indexOf(this.node().id);
+    return idx >= 0 ? idx + 1 : 1;
+  });
   protected readonly pinnedNoteIndex = signal<number | null>(null);
 
   toggleNotePin(index: number, event: Event): void {
@@ -409,5 +424,15 @@ export class TreeNodeComponent {
   onSelectRom(index: number, event: Event): void {
     event.stopPropagation();
     this.checklistService.selectRomOption(this.node().id, index);
+  }
+
+  onDuplicate(event: Event): void {
+    event.stopPropagation();
+    this.checklistService.duplicateNode(this.node().id);
+  }
+
+  onRemoveInstance(event: Event): void {
+    event.stopPropagation();
+    this.checklistService.removeNodeInstance(this.node().id);
   }
 }

@@ -391,6 +391,76 @@ describe('App & ChecklistService', () => {
     );
   });
 
+  it('should support ^ repeatable questions with duplication, removal, independent output, and preset persistence', () => {
+    const service = TestBed.inject(ChecklistService);
+    service.loadTemplate(
+      [
+        'KHỐI U',
+        '        ^Đặc điểm khối u # Ghi chú đa ổ',
+        '                Mã khối u:',
+        '                Vị trí khối u:',
+        '                        Thùy phải',
+        '                        Thùy trái',
+      ].join('\n'),
+      'repeat.txt'
+    );
+
+    const root = service.nodes()[0];
+    const firstTumor = root.children[0];
+    expect(firstTumor.label).toBe('Đặc điểm khối u');
+    expect(firstTumor.repeatable).toBeTrue();
+    expect(firstTumor.notes).toEqual(['Ghi chú đa ổ']);
+
+    // Cannot remove the only remaining instance
+    service.removeNodeInstance(firstTumor.id);
+    expect(service.nodes()[0].children.length).toBe(1);
+
+    // Fill first tumor and duplicate it
+    service.toggleNode(root.id, true);
+    service.toggleNode(firstTumor.id, true);
+    service.updateNodeValue(firstTumor.children[0].id, 'U1');
+    service.toggleNode(firstTumor.children[1].id, true);
+    service.toggleNode(firstTumor.children[1].children[0].id, true);
+
+    service.duplicateNode(firstTumor.id);
+    const updatedRoot = service.nodes()[0];
+    expect(updatedRoot.children.length).toBe(2);
+
+    const secondTumor = updatedRoot.children[1];
+    expect(secondTumor.checked).toBeTrue();
+    expect(secondTumor.isClone).toBeTrue();
+    service.updateNodeValue(secondTumor.children[0].id, 'U2');
+    service.toggleNode(secondTumor.children[1].id, true);
+    service.toggleNode(secondTumor.children[1].children[1].id, true);
+
+    const expectedOutput = [
+      'KHỐI U',
+      '        Đặc điểm khối u',
+      '                Mã khối u: U1',
+      '                Vị trí khối u: Thùy phải',
+      '        Đặc điểm khối u',
+      '                Mã khối u: U2',
+      '                Vị trí khối u: Thùy trái',
+    ].join('\n');
+    expect(service.plainTextOutput()).toBe(expectedOutput);
+
+    // Save preset with 2 instances, reset, and re-apply
+    const preset = service.savePreset('Hai ổ u');
+    expect(preset?.repeatCounts).toBeDefined();
+
+    service.resetSelections();
+    expect(service.nodes()[0].children.length).toBe(1);
+
+    expect(service.applyPreset(preset!.id)).toBeTrue();
+    expect(service.nodes()[0].children.length).toBe(2);
+    expect(service.plainTextOutput()).toBe(expectedOutput);
+
+    // Remove second instance cleanly
+    service.removeNodeInstance(service.nodes()[0].children[1].id);
+    expect(service.nodes()[0].children.length).toBe(1);
+    expect(service.plainTextOutput()).not.toContain('Mã khối u: U2');
+  });
+
   it('should omit inactive branches, auto-check on input, and format rich HTML & plain text output', () => {
     const service = TestBed.inject(ChecklistService);
     service.loadTemplate(

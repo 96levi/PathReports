@@ -36,6 +36,12 @@ export interface ChecklistNode {
   checked: boolean;
   /** Inline text/textarea input value (used when hasInput is true) */
   value: string;
+  /** True when the source line started with '^' (allows duplicating/removing instances) */
+  repeatable: boolean;
+  /** Shared group key linking a repeatable template node and its added clones */
+  repeatGroupId: string | null;
+  /** True for user-added duplicate instances of a repeatable node */
+  isClone: boolean;
   /** Nested child nodes directly beneath this node */
   children: ChecklistNode[];
 }
@@ -52,6 +58,8 @@ export interface SavedPreset {
   templateKey: string;
   updatedAt: number;
   entries: Record<string, PresetNodeState>;
+  /** Number of instances for repeatable groups that have more than 1 instance */
+  repeatCounts?: Record<string, number>;
 }
 
 export interface NoteSegment {

@@ -57,6 +57,10 @@ Bất kỳ ai cũng có thể soạn thêm hoặc đóng góp mẫu báo cáo m�
    - Với các câu hỏi cấp cuối (không có câu hỏi con bên trong, chỉ gồm các đáp án chọn hoặc nhập ngắn `:`), nếu người dùng chỉ tích **1 đáp án duy nhất**, kết quả sẽ tự động gộp lên cùng một dòng theo dạng `Câu hỏi: Đáp án` (ví dụ: `Độ mô học: G2, biệt hóa vừa`).
    - Nếu chọn từ **2 đáp án trở lên** (hoặc đáp án là khung nhập nhiều dòng `:___`), kết quả giữ nguyên dạng nhiều dòng thụt lề như mặc định.
 
+7. **Câu hỏi lặp lại / nhân bản (`^`):**
+   - Đặt dấu `^` ở đầu dòng (ví dụ: `^Đặc điểm khối u`) cho phép người dùng bấm **+ Thêm** để nhân bản thêm nhiều phiên bản độc lập của câu hỏi đó cùng toàn bộ các mục con bên trong (rất hữu ích cho trường hợp u đa ổ như ung thư tuyến giáp hoặc tuyến vú nhiều ổ), và bấm **Xóa** để bỏ bớt bản sao không cần thiết.
+   - Dấu `^` được tự động ẩn khỏi nhãn hiển thị và kết quả báo cáo; số lượng bản sao cũng được lưu lại khi dùng **Mẫu điền sẵn**.
+
 ### 3. Ví dụ mẫu `.txt` hoàn chỉnh
 
 ```text

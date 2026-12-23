@@ -223,7 +223,10 @@ export function parseChecklistText(rawText: string): ChecklistNode[] {
       : '';
     const indent = rawIndent.length;
 
-    const { text: mainText, notes } = splitInlineNotes(trimmed);
+    const { text: withoutNotes, notes } = splitInlineNotes(trimmed);
+
+    const repeatable = withoutNotes.startsWith('^');
+    const mainText = repeatable ? withoutNotes.slice(1).trimStart() : withoutNotes;
 
     let inputType: ChecklistInputType = 'none';
     let label = mainText;
@@ -256,6 +259,9 @@ export function parseChecklistText(rawText: string): ChecklistNode[] {
       inputType,
       checked: false,
       value: '',
+      repeatable,
+      repeatGroupId: null,
+      isClone: false,
       children: [],
     };
 
@@ -279,10 +285,29 @@ function assignPathKeys(nodes: ChecklistNode[], prefix: string): void {
     counts.set(node.label, count + 1);
     const segment = count === 0 ? node.label : `${node.label}#${count}`;
     node.pathKey = prefix ? `${prefix} > ${segment}` : segment;
+    if (node.repeatable && node.repeatGroupId === null) {
+      node.repeatGroupId = node.pathKey;
+    }
     if (node.children.length > 0) {
       assignPathKeys(node.children, node.pathKey);
     }
   }
+}
+
+let cloneUidCounter = 0;
+
+function cloneSubtreeForRepeat(source: ChecklistNode, markRootAsClone: boolean): ChecklistNode {
+  return {
+    ...source,
+    id: `clone-${++cloneUidCounter}`,
+    checked: markRootAsClone,
+    value: '',
+    selectedRomIndex: 0,
+    isClone: markRootAsClone,
+    children: source.children
+      .filter((child) => !child.isClone)
+      .map((child) => cloneSubtreeForRepeat(child, false)),
+  };
 }
 
 @Injectable({
@@ -314,6 +339,13 @@ export class ChecklistService {
     return this.allPresets()
       .filter((p) => p.templateKey === key)
       .sort((a, b) => a.name.localeCompare(b.name));
+  });
+
+  /** Maps each repeatGroupId to the ordered list of instance node IDs currently in the tree. */
+  readonly repeatGroupOrder = computed<Map<string, string[]>>(() => {
+    const map = new Map<string, string[]>();
+    this.collectRepeatGroupIds(this.nodes(), map);
+    return map;
   });
 
   /** Flattened list of active output lines (omitting all unchecked nodes and inactive branches). */
@@ -528,6 +560,13 @@ export class ChecklistService {
     const entries: Record<string, PresetNodeState> = {};
     this.collectPresetEntries(this.nodes(), entries);
 
+    const repeatCounts: Record<string, number> = {};
+    for (const [groupId, ids] of this.repeatGroupOrder().entries()) {
+      if (ids.length > 1) {
+        repeatCounts[groupId] = ids.length;
+      }
+    }
+
     const existingList = this.allPresets();
     const matchIndex = existingList.findIndex(
       (p) => p.templateKey === templateKey && p.name.toLowerCase() === name.toLowerCase()
@@ -540,6 +579,7 @@ export class ChecklistService {
             name,
             updatedAt: Date.now(),
             entries,
+            repeatCounts: Object.keys(repeatCounts).length > 0 ? repeatCounts : undefined,
           }
         : {
             id: `preset-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
@@ -547,6 +587,7 @@ export class ChecklistService {
             templateKey,
             updatedAt: Date.now(),
             entries,
+            repeatCounts: Object.keys(repeatCounts).length > 0 ? repeatCounts : undefined,
           };
 
     const nextList =
@@ -568,7 +609,14 @@ export class ChecklistService {
       return false;
     }
 
-    this.nodes.update((tree) => this.applyPresetToTree(tree, preset.entries));
+    this.nodes.update((tree) => {
+      let baseTree = this.resetTree(tree);
+      if (preset.repeatCounts) {
+        baseTree = this.expandRepeatCounts(baseTree, preset.repeatCounts);
+      }
+      assignPathKeys(baseTree, '');
+      return this.applyPresetToTree(baseTree, preset.entries);
+    });
     this.activePresetId.set(preset.id);
     return true;
   }
@@ -616,9 +664,33 @@ export class ChecklistService {
     );
   }
 
+  duplicateNode(id: string): void {
+    this.nodes.update((tree) => {
+      const updated = this.insertDuplicateInList(tree, id);
+      if (updated !== tree) {
+        assignPathKeys(updated, '');
+      }
+      return updated;
+    });
+  }
+
+  removeNodeInstance(id: string): void {
+    this.nodes.update((tree) => {
+      const updated = this.removeDuplicateInList(tree, id);
+      if (updated !== tree) {
+        assignPathKeys(updated, '');
+      }
+      return updated;
+    });
+  }
+
   resetSelections(): void {
     this.activePresetId.set(null);
-    this.nodes.update((tree) => this.resetTree(tree));
+    this.nodes.update((tree) => {
+      const reset = this.resetTree(tree);
+      assignPathKeys(reset, '');
+      return reset;
+    });
   }
 
   async copyOutputToClipboard(): Promise<boolean> {
@@ -831,14 +903,120 @@ export class ChecklistService {
     return changed ? next : nodes;
   }
 
+  private collectRepeatGroupIds(nodes: ChecklistNode[], map: Map<string, string[]>): void {
+    for (const node of nodes) {
+      if (node.repeatable && node.repeatGroupId) {
+        const list = map.get(node.repeatGroupId) ?? [];
+        list.push(node.id);
+        map.set(node.repeatGroupId, list);
+      }
+      if (node.children.length > 0) {
+        this.collectRepeatGroupIds(node.children, map);
+      }
+    }
+  }
+
+  private insertDuplicateInList(nodes: ChecklistNode[], targetId: string): ChecklistNode[] {
+    const targetIdx = nodes.findIndex((n) => n.id === targetId);
+    if (targetIdx >= 0) {
+      const target = nodes[targetIdx];
+      if (!target.repeatable || !target.repeatGroupId) {
+        return nodes;
+      }
+      let insertAfter = targetIdx;
+      for (let i = targetIdx + 1; i < nodes.length; i++) {
+        if (nodes[i].repeatGroupId === target.repeatGroupId) {
+          insertAfter = i;
+        }
+      }
+      const clone = cloneSubtreeForRepeat(target, true);
+      return [...nodes.slice(0, insertAfter + 1), clone, ...nodes.slice(insertAfter + 1)];
+    }
+
+    let changed = false;
+    const next = nodes.map((node) => {
+      if (node.children.length === 0) {
+        return node;
+      }
+      const updatedChildren = this.insertDuplicateInList(node.children, targetId);
+      if (updatedChildren !== node.children) {
+        changed = true;
+        return { ...node, children: updatedChildren };
+      }
+      return node;
+    });
+    return changed ? next : nodes;
+  }
+
+  private removeDuplicateInList(nodes: ChecklistNode[], targetId: string): ChecklistNode[] {
+    const targetIdx = nodes.findIndex((n) => n.id === targetId);
+    if (targetIdx >= 0) {
+      const target = nodes[targetIdx];
+      if (!target.repeatable || !target.repeatGroupId) {
+        return nodes;
+      }
+      const groupMembers = nodes.filter((n) => n.repeatGroupId === target.repeatGroupId);
+      if (groupMembers.length <= 1) {
+        return nodes;
+      }
+      const remaining = nodes.filter((n) => n.id !== targetId);
+      // Ensure the first remaining instance is marked as the base (non-clone) instance
+      let promoted = false;
+      return remaining.map((n) => {
+        if (n.repeatGroupId === target.repeatGroupId && !promoted) {
+          promoted = true;
+          return n.isClone ? { ...n, isClone: false } : n;
+        }
+        return n;
+      });
+    }
+
+    let changed = false;
+    const next = nodes.map((node) => {
+      if (node.children.length === 0) {
+        return node;
+      }
+      const updatedChildren = this.removeDuplicateInList(node.children, targetId);
+      if (updatedChildren !== node.children) {
+        changed = true;
+        return { ...node, children: updatedChildren };
+      }
+      return node;
+    });
+    return changed ? next : nodes;
+  }
+
+  private expandRepeatCounts(
+    nodes: ChecklistNode[],
+    repeatCounts: Record<string, number>
+  ): ChecklistNode[] {
+    const result: ChecklistNode[] = [];
+    for (const node of nodes) {
+      const expandedChildren =
+        node.children.length > 0 ? this.expandRepeatCounts(node.children, repeatCounts) : [];
+      const updatedNode = { ...node, children: expandedChildren };
+      result.push(updatedNode);
+
+      if (updatedNode.repeatable && updatedNode.repeatGroupId) {
+        const desiredCount = repeatCounts[updatedNode.repeatGroupId] ?? 1;
+        for (let i = 1; i < desiredCount; i++) {
+          result.push(cloneSubtreeForRepeat(updatedNode, true));
+        }
+      }
+    }
+    return result;
+  }
+
   private resetTree(nodes: ChecklistNode[]): ChecklistNode[] {
-    return nodes.map((node) => ({
-      ...node,
-      checked: false,
-      value: '',
-      selectedRomIndex: 0,
-      children: node.children.length > 0 ? this.resetTree(node.children) : [],
-    }));
+    return nodes
+      .filter((node) => !node.isClone)
+      .map((node) => ({
+        ...node,
+        checked: false,
+        value: '',
+        selectedRomIndex: 0,
+        children: node.children.length > 0 ? this.resetTree(node.children) : [],
+      }));
   }
 
   private countNodes(nodes: ChecklistNode[]): number {

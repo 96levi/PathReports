@@ -1,12 +1,12 @@
 The Paris System for Reporting Urinary Cytology, 2022		
-Thông tin lâm sàng & hình ảnh học:		
+Thông tin lâm sàng & hình ảnh học:___		
 Loại bệnh phẩm:	
 	Nước tiểu tự nhiên (ml): 
 	Nước tiểu lấy qua can thiệp bằng dụng cụ (ml): 
 	Mẫu dịch súc rửa (ml): 
 	Khác: 
 	
-Kết luận chẩn đoán:		
+Kết luận chẩn đoán		
 	Vị trí:	
 	Phân nhóm
 		KHÔNG ĐỦ ĐỂ CHẨN ĐOÁN	(ROHM: 0-16%), lý do: 

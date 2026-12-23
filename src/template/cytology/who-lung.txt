@@ -11,7 +11,7 @@ Loại bệnh phẩm:
 	Đờm (ml): 
 	Khác: 
 	
-Kết luận chẩn đoán:		
+Kết luận chẩn đoán	
 	Vị trí:	
 	Phân nhóm
 		KHÔNG ĐỦ ĐỂ CHẨN ĐOÁN	(ROM: FNAB 0-16%; Sputum 0–100%; BW 38–81%; BB 0–75%), lý do:

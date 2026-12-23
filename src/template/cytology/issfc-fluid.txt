@@ -2,7 +2,7 @@ The International System for Serous Fluid Cytopathology, 2020
 Thông tin lâm sàng & hình ảnh học:___		
 Loại bệnh phẩm:		
 
-Kết luận chẩn đoán:		
+Kết luận chẩn đoán	
 	Vị trí:	
 	Phân nhóm
 		KHÔNG ĐỦ ĐỂ CHẨN ĐOÁN	(ROM: 17% ± 8.9%), lý do:

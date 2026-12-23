@@ -44,6 +44,7 @@ Bất kỳ ai cũng có thể soạn thêm hoặc đóng góp mẫu báo cáo m�
 
 4. **Ghi chú tham khảo & liên kết (`#`):**
    - Mọi nội dung đứng sau dấu `#` (nằm ngoài đường link URL) sẽ bị ẩn khỏi nhãn và **không xuất hiện trong kết quả đầu ra**, thay vào đó hiện biểu tượng **`(i)`** cạnh mục để người dùng rê chuột vào xem.
+   - Nếu một dòng có nhiều ghi chú ngăn cách bằng dấu `#` (ví dụ: `Tên mục # ghi chú 1 # ghi chú 2 # ghi chú 3`), ứng dụng sẽ hiển thị tương ứng nhiều biểu tượng **`(i)`** cho từng ghi chú riêng biệt.
    - Nếu nội dung sau `#` chứa đường dẫn (`http://...` hoặc `https://...`), đường dẫn tự động trở thành liên kết bấm được để mở sang tab mới.
    - Có thể dùng kết hợp với `:` hoặc `:___` bằng cách đặt `# ...` ở cuối dòng (ví dụ: `Kích thước u (cm): # Đo đường kính lớn nhất của u`).
 

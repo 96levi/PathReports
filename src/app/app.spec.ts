@@ -213,12 +213,12 @@ describe('App & ChecklistService', () => {
     expect(service.currentTemplatePresets().length).toBe(1);
   });
 
-  it('should extract # inline notes for (i) tooltips, omit them from output, and parse clickable URLs', () => {
+  it('should extract single and multiple # inline notes as separate (i) tooltips, omit them from output, and parse clickable URLs', () => {
     const service = TestBed.inject(ChecklistService);
     service.loadTemplate(
       [
         'CAP v5.1.0.0\u00A0# https://www.cap.org/doc.pdf?download=true',
-        'Kích thước u: # Measure greatest dimension (see https://example.com/guide).',
+        'Kích thước u: # Measure greatest dimension (see https://example.com/guide#p2). # Note 2 # Note 3',
         'https://tumourclassification.iarc.who.int/chapters/70/5#sec1',
       ].join('\n'),
       'notes.txt'
@@ -226,17 +226,25 @@ describe('App & ChecklistService', () => {
 
     const [capNode, sizeNode, urlNode] = service.nodes();
     expect(capNode.label).toBe('CAP v5.1.0.0');
-    expect(capNode.note).toBe('https://www.cap.org/doc.pdf?download=true');
+    expect(capNode.notes).toEqual(['https://www.cap.org/doc.pdf?download=true']);
     expect(sizeNode.label).toBe('Kích thước u');
     expect(sizeNode.inputType).toBe('text');
-    expect(sizeNode.note).toBe('Measure greatest dimension (see https://example.com/guide).');
+    expect(sizeNode.notes).toEqual([
+      'Measure greatest dimension (see https://example.com/guide#p2).',
+      'Note 2',
+      'Note 3',
+    ]);
     expect(urlNode.label).toBe('https://tumourclassification.iarc.who.int/chapters/70/5#sec1');
-    expect(urlNode.note).toBe('');
+    expect(urlNode.notes).toEqual([]);
 
-    const segments = parseNoteSegments(sizeNode.note);
+    const segments = parseNoteSegments(sizeNode.notes[0]);
     expect(segments).toEqual([
       { type: 'text', text: 'Measure greatest dimension (see ' },
-      { type: 'link', text: 'https://example.com/guide', href: 'https://example.com/guide' },
+      {
+        type: 'link',
+        text: 'https://example.com/guide#p2',
+        href: 'https://example.com/guide#p2',
+      },
       { type: 'text', text: ').' },
     ]);
 
@@ -247,6 +255,8 @@ describe('App & ChecklistService', () => {
     const fixture = TestBed.createComponent(App);
     fixture.detectChanges();
     const compiled = fixture.nativeElement as HTMLElement;
+    const triggers = compiled.querySelectorAll<HTMLButtonElement>('button.note-trigger');
+    expect(triggers.length).toBe(4);
     const links = compiled.querySelectorAll<HTMLAnchorElement>('a.note-link');
     expect(links.length).toBe(2);
     expect(links[0].href).toContain('https://www.cap.org/doc.pdf?download=true');

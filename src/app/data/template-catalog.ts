@@ -109,6 +109,13 @@ export const TEMPLATE_CATALOG: readonly TemplateCatalogItem[] = [
     load: () => import('./templates/histology/breast-res').then((m) => m.default),
   },
   {
+    id: "histology/colon-ex-res",
+    name: "Colon Ex Res",
+    category: "Histology",
+    fileName: "colon-ex-res.txt",
+    load: () => import('./templates/histology/colon-ex-res').then((m) => m.default),
+  },
+  {
     id: "histology/esophagus",
     name: "Esophagus",
     category: "Histology",

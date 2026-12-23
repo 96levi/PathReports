@@ -16,8 +16,8 @@ export interface ChecklistNode {
   pathKey: string;
   /** Display label (with any trailing ':' / ':___' and '# note' stripped) */
   label: string;
-  /** Optional inline reference note parsed from text after '#' (shown on hover via (i), omitted from report output) */
-  note: string;
+  /** Optional inline reference notes parsed from '# note1 # note2 ...' (one (i) icon per note, omitted from report output) */
+  notes: string[];
   /** Parsed multi-option (ROM: opt1; opt2; ...) metadata when present */
   romChoice: RomChoice | null;
   /** Index of the currently selected ROM option (when romChoice is present) */

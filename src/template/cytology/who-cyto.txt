@@ -1,7 +1,7 @@
 IAC-IARC-WHO Cytopathology Reporting Systems	
-THÔNG TIN LÂM SÀNG & HÌNH ẢNH HỌC:	
+Thông tin lâm sàng & hình ảnh học:___	
 Loại bệnh phẩm:	
-Kết luận chẩn đoán:	
+Kết luận chẩn đoán
 	Vị trí:
 	Phân nhóm
 	Chẩn đoán:

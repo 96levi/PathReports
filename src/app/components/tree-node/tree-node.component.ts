@@ -73,24 +73,24 @@ import { ChecklistService, parseNoteSegments } from '../../services/checklist.se
           </label>
         }
 
-        @if (node().note) {
+        @for (segments of parsedNotes(); track $index) {
           <span
             class="note-anchor"
-            [class.is-open]="isNotePinned()"
-            (mouseleave)="isNotePinned.set(false)"
+            [class.is-open]="pinnedNoteIndex() === $index"
+            (mouseleave)="onNoteMouseLeave($index)"
           >
             <button
               type="button"
               class="note-trigger"
-              [attr.aria-label]="'Ghi chú cho ' + node().label"
-              [attr.aria-expanded]="isNotePinned()"
-              (click)="toggleNotePin($event)"
+              [attr.aria-label]="'Ghi chú ' + ($index + 1) + ' cho ' + node().label"
+              [attr.aria-expanded]="pinnedNoteIndex() === $index"
+              (click)="toggleNotePin($index, $event)"
             >
               i
             </button>
             <span class="note-popover-wrap" role="tooltip">
               <span class="note-popover">
-                @for (seg of noteSegments(); track $index) {
+                @for (seg of segments; track $index) {
                   @if (seg.type === 'link') {
                     <a
                       class="note-link"
@@ -382,12 +382,18 @@ export class TreeNodeComponent {
 
   readonly checkboxId = computed(() => `chk-${this.node().id}`);
   readonly hasChildren = computed(() => this.node().children.length > 0);
-  readonly noteSegments = computed(() => parseNoteSegments(this.node().note));
-  protected readonly isNotePinned = signal(false);
+  readonly parsedNotes = computed(() => this.node().notes.map((n) => parseNoteSegments(n)));
+  protected readonly pinnedNoteIndex = signal<number | null>(null);
 
-  toggleNotePin(event: Event): void {
+  toggleNotePin(index: number, event: Event): void {
     event.stopPropagation();
-    this.isNotePinned.update((v) => !v);
+    this.pinnedNoteIndex.update((current) => (current === index ? null : index));
+  }
+
+  onNoteMouseLeave(index: number): void {
+    if (this.pinnedNoteIndex() === index) {
+      this.pinnedNoteIndex.set(null);
+    }
   }
 
   onToggle(event: Event): void {

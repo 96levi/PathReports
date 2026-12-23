@@ -74,9 +74,10 @@ export function escapeHtml(text: string): string {
 }
 
 /**
- * Splits an inline '# note' from the end of a trimmed line while ignoring '#' inside http(s) URLs.
+ * Splits one or more inline '# note' segments from the end of a trimmed line
+ * while ignoring '#' characters inside http(s) URLs.
  */
-export function splitInlineNote(trimmed: string): { text: string; note: string } {
+export function splitInlineNotes(trimmed: string): { text: string; notes: string[] } {
   const urlRanges: Array<[number, number]> = [];
   for (const match of trimmed.matchAll(/https?:\/\/\S+/gi)) {
     if (match.index !== undefined) {
@@ -84,22 +85,41 @@ export function splitInlineNote(trimmed: string): { text: string; note: string }
     }
   }
 
+  const hashIndices: number[] = [];
   for (let i = 0; i < trimmed.length; i++) {
     if (trimmed[i] !== '#') {
       continue;
     }
     const insideUrl = urlRanges.some(([start, end]) => i >= start && i < end);
-    if (insideUrl) {
-      continue;
-    }
-    const before = trimmed.slice(0, i).trimEnd();
-    const note = trimmed.slice(i + 1).trim();
-    if (before && note) {
-      return { text: before, note };
+    if (!insideUrl) {
+      hashIndices.push(i);
     }
   }
 
-  return { text: trimmed, note: '' };
+  if (hashIndices.length === 0) {
+    return { text: trimmed, notes: [] };
+  }
+
+  const before = trimmed.slice(0, hashIndices[0]).trimEnd();
+  if (!before) {
+    return { text: trimmed, notes: [] };
+  }
+
+  const notes: string[] = [];
+  for (let idx = 0; idx < hashIndices.length; idx++) {
+    const start = hashIndices[idx] + 1;
+    const end = idx + 1 < hashIndices.length ? hashIndices[idx + 1] : trimmed.length;
+    const segment = trimmed.slice(start, end).trim();
+    if (segment) {
+      notes.push(segment);
+    }
+  }
+
+  if (notes.length === 0) {
+    return { text: trimmed, notes: [] };
+  }
+
+  return { text: before, notes };
 }
 
 /**
@@ -203,7 +223,7 @@ export function parseChecklistText(rawText: string): ChecklistNode[] {
       : '';
     const indent = rawIndent.length;
 
-    const { text: mainText, note } = splitInlineNote(trimmed);
+    const { text: mainText, notes } = splitInlineNotes(trimmed);
 
     let inputType: ChecklistInputType = 'none';
     let label = mainText;
@@ -226,7 +246,7 @@ export function parseChecklistText(rawText: string): ChecklistNode[] {
       id: `node-${++idCounter}`,
       pathKey: '',
       label,
-      note,
+      notes,
       romChoice,
       selectedRomIndex: 0,
       indent,

@@ -290,6 +290,7 @@ PHÂN LOẠI GIAI ĐOẠN BỆNH HỌC pTNM (AJCC 8th)
     pT						
         pT không được chỉ định (không thể xác định dựa trên các thông tin bệnh học hiện có)					
         pT0: Không có bằng chứng u nguyên phát	
+		
 		pTis: Carcinoma in situ, carcinoma trong niêm mạc (xâm lấn lớp đệm nhưng chưa qua khỏi cơ niêm)
 		pT1: U xâm lấn qua cơ niêm đến lớp dưới niêm mạc
 		pT2: U xâm lấn lớp cơ

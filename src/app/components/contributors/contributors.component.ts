@@ -16,7 +16,15 @@ export const CONTRIBUTORS: readonly Contributor[] = [
     affiliation: 'Bệnh viện Hùng Vương Gia Lai',
   },
   {
-    name: 'PGS. TS. Đặng Công Thuận',
+    name: 'ThS. BS. Nguyễn Trần Bảo Song',
+    affiliation: 'Trường ĐH Y Dược - ĐH Huế',
+  },
+  {
+    name: 'TS. BS. Nguyễn Duy Thịnh',
+    affiliation: 'Trường ĐH Tây Nguyên',
+  },
+  {
+    name: 'PGS. TS. BS. Đặng Công Thuận',
     affiliation: 'Trường ĐH Y Dược - ĐH Huế',
   },
 ];

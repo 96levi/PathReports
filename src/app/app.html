@@ -211,7 +211,11 @@
   </section>
 
   <footer class="app-footer no-print">
-    <span>Bs. Lê Vĩ</span>
+    <span>
+      Bs. Lê Vĩ &amp;
+      <button type="button" class="footer-link" (click)="openContributors()">cộng sự</button>
+      - Hướng dẫn bởi PGS. TS. Đặng Công Thuận
+    </span>
     <span class="footer-sep" aria-hidden="true">·</span>
     <span>2025</span>
     <span class="footer-sep" aria-hidden="true">·</span>
@@ -228,6 +232,10 @@
     >
       ↑
     </button>
+  }
+
+  @if (isContributorsOpen()) {
+    <app-contributors (close)="closeContributors()" />
   }
 
   @if (isDonationOpen()) {

@@ -319,19 +319,27 @@ describe('App & ChecklistService', () => {
     expect(service.plainTextOutput()).toContain('(ROM: BW 38–81%), lý do: Ít tế bào');
   });
 
-  it('should render footer with Bs. Lê Vĩ, 2026, and open DonationComponent with bank.jpg', () => {
+  it('should render footer with Cộng sự and Ủng hộ dự án links that open their components', () => {
     const fixture = TestBed.createComponent(App);
     fixture.detectChanges();
     const compiled = fixture.nativeElement as HTMLElement;
     const footer = compiled.querySelector('footer.app-footer');
     expect(footer?.textContent).toContain('Bs. Lê Vĩ');
-    expect(footer?.textContent).toContain('2026');
+    expect(footer?.textContent).toContain('cộng sự');
     expect(footer?.textContent).toContain('Ủng hộ dự án');
 
-    const link = compiled.querySelector<HTMLButtonElement>('button.footer-link');
-    link?.click();
-    fixture.detectChanges();
+    const links = Array.from(compiled.querySelectorAll<HTMLButtonElement>('button.footer-link'));
+    const contributorsBtn = links.find((b) => b.textContent?.toLowerCase().includes('cộng sự'));
+    const donationBtn = links.find((b) => b.textContent?.includes('Ủng hộ dự án'));
 
+    contributorsBtn?.click();
+    fixture.detectChanges();
+    const contributorsEl = compiled.querySelector('app-contributors');
+    expect(contributorsEl?.textContent).toContain('Bệnh viện Hùng Vương Gia Lai');
+    expect(contributorsEl?.textContent).toContain('PGS. TS. Đặng Công Thuận');
+
+    donationBtn?.click();
+    fixture.detectChanges();
     const qrImg = compiled.querySelector<HTMLImageElement>('app-donation img.qr-image');
     expect(qrImg).not.toBeNull();
     expect(qrImg?.getAttribute('src')).toBe('bank.jpg');

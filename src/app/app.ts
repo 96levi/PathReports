@@ -1,4 +1,5 @@
 import { ChangeDetectionStrategy, Component, OnInit, inject, signal } from '@angular/core';
+import { ContributorsComponent } from './components/contributors/contributors.component';
 import { DonationComponent } from './components/donation/donation.component';
 import { PresetBarComponent } from './components/preset-bar/preset-bar.component';
 import { TemplateMenuComponent } from './components/template-menu/template-menu.component';
@@ -9,7 +10,13 @@ import { ChecklistService } from './services/checklist.service';
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [TreeNodeComponent, TemplateMenuComponent, PresetBarComponent, DonationComponent],
+  imports: [
+    TreeNodeComponent,
+    TemplateMenuComponent,
+    PresetBarComponent,
+    DonationComponent,
+    ContributorsComponent,
+  ],
   templateUrl: './app.html',
   styleUrl: './app.css',
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -24,6 +31,7 @@ export class App implements OnInit {
   protected readonly isMenuOpen = signal(true);
   protected readonly isEditorOpen = signal(false);
   protected readonly isDonationOpen = signal(false);
+  protected readonly isContributorsOpen = signal(false);
   protected readonly showScrollTop = signal(false);
   protected readonly editorDraft = signal(this.checklist.rawTemplate());
   protected readonly copyStatus = signal<'idle' | 'copied' | 'error'>('idle');
@@ -50,6 +58,14 @@ export class App implements OnInit {
 
   protected closeDonation(): void {
     this.isDonationOpen.set(false);
+  }
+
+  protected openContributors(): void {
+    this.isContributorsOpen.set(true);
+  }
+
+  protected closeContributors(): void {
+    this.isContributorsOpen.set(false);
   }
 
   protected onWindowScroll(): void {

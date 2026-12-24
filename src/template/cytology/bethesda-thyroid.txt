@@ -51,7 +51,7 @@ Xử trí được khuyến cáo:
   Nghi ngờ ác tính:		
   	Thông thường, cần xem xét đề nghị thực hiện điều trị như cho ung thư, phổ biến nhất là cắt bỏ một phần thùy tuyến giáp hoặc cắt bỏ toàn bộ tuyến giáp.	
   	Xét nghiệm sinh học phân tử cho chẩn đoán “Nghi ngờ Carcinoma thể nhú” bị hạn chế, do tỷ lệ ROM tương đối cao.	
-  	Xét nghiệm gen không được khuyến cáo thường quy, nhưng có thể thực hiện cho mẫu nghi ngờ ác tính nếu lâm sàng có chỉ định. Genomic test is not routinely recommended but may be requested for SFM cytology if clinically indicated. Nếu âm tính với bộ xét nghiệm phân tử 7-gene vẫn nên được điều trị với ít nhất là cắt thùy để chẩn đoán.	
+  	Xét nghiệm gen không được khuyến cáo thường quy, nhưng có thể thực hiện cho mẫu nghi ngờ ác tính nếu lâm sàng có chỉ định. Nếu âm tính với bộ xét nghiệm phân tử 7-gene vẫn nên được điều trị với ít nhất là cắt thùy để chẩn đoán.	
   	Sinh thiết tức thì bằng cắt lạnh trong mổ có vai trò hạn chế trong các nốt nghi ngờ ác tính này.	
   	Xét nghiệm bổ trợ có thể rất hữu ích cho bệnh nhân với chẩn đoán "Nghi ngờ Carcinoma thể tủy" hoặc "Nghi ngờ lymphoma".	
   	Kiểm tra tương quan với nồng độ calcitonin huyết thanh, hoặc làm lại FNAB để xét nghiệm hóa tế bào miễn dịch, hoặc xét nghiệm calcitonin trong dịch chọc hút có thể giúp chẩn đoán xác định nếu lâm sàng có chỉ định.	

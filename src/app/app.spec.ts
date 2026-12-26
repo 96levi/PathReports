@@ -256,6 +256,13 @@ describe('App & ChecklistService', () => {
       { type: 'text', text: ').' },
     ]);
 
+    const multilineSegments = parseNoteSegments('Dòng 1\\nXem https://cap.org/a.pdf\\nDòng 3');
+    expect(multilineSegments).toEqual([
+      { type: 'text', text: 'Dòng 1\nXem ' },
+      { type: 'link', text: 'https://cap.org/a.pdf', href: 'https://cap.org/a.pdf' },
+      { type: 'text', text: '\nDòng 3' },
+    ]);
+
     service.toggleNode(capNode.id, true);
     service.updateNodeValue(sizeNode.id, '3 cm');
     expect(service.plainTextOutput()).toBe('CAP v5.1.0.0\nKích thước u: 3 cm');

@@ -79,7 +79,7 @@ export function escapeHtml(text: string): string {
  */
 export function splitInlineNotes(trimmed: string): { text: string; notes: string[] } {
   const urlRanges: Array<[number, number]> = [];
-  for (const match of trimmed.matchAll(/https?:\/\/\S+/gi)) {
+  for (const match of trimmed.matchAll(/https?:\/\/(?:(?!\\n)\S)+/gi)) {
     if (match.index !== undefined) {
       urlRanges.push([match.index, match.index + match[0].length]);
     }
@@ -124,20 +124,22 @@ export function splitInlineNotes(trimmed: string): { text: string; notes: string
 
 /**
  * Splits a note string into plain text and clickable http(s) link segments.
+ * Converts literal '\n' escape sequences into real line breaks.
  */
 export function parseNoteSegments(note: string): NoteSegment[] {
   if (!note) {
     return [];
   }
 
+  const normalized = note.replace(/\\n/g, '\n');
   const segments: NoteSegment[] = [];
   const urlPattern = /https?:\/\/[^\s<>]+/gi;
   let lastIndex = 0;
 
-  for (const match of note.matchAll(urlPattern)) {
+  for (const match of normalized.matchAll(urlPattern)) {
     const start = match.index ?? 0;
     if (start > lastIndex) {
-      segments.push({ type: 'text', text: note.slice(lastIndex, start) });
+      segments.push({ type: 'text', text: normalized.slice(lastIndex, start) });
     }
 
     let url = match[0];
@@ -160,8 +162,8 @@ export function parseNoteSegments(note: string): NoteSegment[] {
     lastIndex = start + match[0].length;
   }
 
-  if (lastIndex < note.length) {
-    segments.push({ type: 'text', text: note.slice(lastIndex) });
+  if (lastIndex < normalized.length) {
+    segments.push({ type: 'text', text: normalized.slice(lastIndex) });
   }
 
   return segments;

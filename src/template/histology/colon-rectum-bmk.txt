@@ -1,0 +1,379 @@
+TÓM TẮT CA BỆNH: (Báo cáo kết quả dấu ấn sinh học Đại-trực tràng) # Includes elements from the 2016 HER2 Testing and Clinical Decision Making in Gastroesophageal Adenocarcinoma: Guideline From the College of American Pathologists, American Society for Clinical Pathology, and American Society of Clinical Oncology. \n Completion of the template is the responsibility of the laboratory performing the biomarker testing and / or providing the interpretation. When both testing and interpretation are performed elsewhere (e.g., a reference laboratory), synoptic reporting of the results by the laboratory submitting the tissue for testing is also encouraged to ensure that all information is included in the patient’s medical record and thus readily available to the treating clinical team.  \n Fixative type, time to fixation (cold ischemia time), and time of fixation should be reported if applicable in this template or in the original pathology report.  \n Gene names should follow recommendations of The Human Genome Organization (HUGO) Nomenclature Committee (www.genenames.org).  \n All reported gene sequence variations should be identified following the recommendations of the Human Genome Variation Society (www.hgvs.org/rec). 
+	CAP v1.3.0.0 # https://www.cap.org/wp-content/uploads/protocols/ColoRectal.Bmk_1.3.0.0.REL_CAPCP.pdf?download=true
+	
+KẾT QUẢ
+	Sửa chữa lỗi bắt cặp (Mismatch Repair) 
+		+Xét nghiệm Hóa mô miễn dịch đối với các Protein sửa chữa lỗi bắt cặp (MMR Proteins)
+			MLH1 
+				Biểu hiện ở nhân tế bào còn nguyên vẹn 
+				Mất biểu hiện ở nhân tế bào 
+				Không thể xác định:
+			MSH2 
+				Biểu hiện ở nhân tế bào còn nguyên vẹn 
+				Mất biểu hiện ở nhân tế bào 
+				Không thể xác định: 
+			MSH6 
+				Biểu hiện ở nhân tế bào còn nguyên vẹn 
+				Mất biểu hiện ở nhân tế bào 
+				Không thể xác định: 
+			PMS2 
+				Biểu hiện ở nhân tế bào còn nguyên vẹn 
+				Mất biểu hiện ở nhân tế bào 
+				Không thể xác định:___
+			Chứng nội / Mô mềm không tân sinh có biểu hiện ở nhân tế bào còn nguyên vẹn 
+
+			+Diễn giải kết quả Hóa mô miễn dịch # There are exceptions to the above IHC interpretations. These results should not be considered in isolation, and clinical correlation with genetic counseling is recommended to assess the need for germline testing. 
+				Không có mất biểu hiện các protein MMR: MSI-H có khả năng thấp 
+				Mất biểu hiện ở nhân tế bào của MLH1 và PMS2: xét nghiệm kiểm tra sự methyl hóa của vùng khởi động MLH1 và/hoặc đột biến được chỉ định (Có độ biến BRAF V600E và/hoặc sự methyl hóa MLH1 gợi ý rằng u là do mắc phải (sporadic) và đánh giá các đột biến dòng mầm (germline) có lẻ không được chỉ định; không có cả độ biến BRAF V600E và methyl hóa MLH1 gợi ý khả năng có hội chứng Lynch và giải trình tự / kiểm tra lặp/mất đoạn lớn của MLH1 dòng mầm có thể được chỉ định)
+				Mất biểu hiện ở nhân tế bào của MSH2 và MSH6: khả năng cao có hội chứng Lynch (giải trình tự / kiểm tra lặp/mất đoạn lớn của MSH2 dòng mầm có thể được chỉ định, và nếu âm tính thì giải trình tự / kiểm tra lặp/mất đoạn lớn của MSH6 dòng mầm có thể được chỉ định) 
+				Chỉ mất biểu hiện ở nhân tế bào của MSH6: khả năng cáo có hội chứng Lynch (giải trình tự / kiểm tra lặp/mất đoạn lớn của MSH6 dòng mầm có thể được chỉ định) 
+				Chỉ mất biểu hiện ở nhân tế bào của PMS2: khả năng cáo có hội chứng Lynch (giải trình tự / kiểm tra lặp/mất đoạn lớn của PMS2 dòng mầm có thể được chỉ định)
+
+
+	+Mức độ mất ổn định Vi vệ tinh (Microsatellite Instability)
+		MSI ổn định (MSS) 
+		MSI-thấp (MSI-L) 
+			1-29% các dấu ấn sinh học của Viện Ung thư Quốc gia (NCI) hoặc các dấu ấn mononucleotide cho thấy sự mất ổn định
+			1%  các dấu ấn sinh học của Viện Ung thư Quốc gia (NCI) hoặc các dấu ấn mononucleotide cho thấy sự mất ổn định
+			Khác:
+		MSI-cao (MSI-H) 
+			Từ 30% trở lên các dấu ấn sinh học của Viện Ung thư Quốc gia (NCI) hoặc các dấu ấn mononucleotide cho thấy sự mất ổn định
+			Từ 2% trở lên các dấu ấn sinh học của Viện Ung thư Quốc gia (NCI) hoặc các dấu ấn mononucleotide cho thấy sự mất ổn định
+			Khác:
+		MSI-Không thể xác định:
+
+	+Xét nghiệm các Locus gen (Loci Testing) 
+		Bộ Mononucleotide (Mononucleotide Panel)
+			+BAT-25 
+				Ổn định 
+				Không ổn định 
+				Không thể xác định:
+				Không thực hiện 
+			+BAT-26 
+				Ổn định 
+				Không ổn định 
+				Không thể xác định:
+				Không thực hiện 
+			+NR-21 
+				Ổn định 
+				Không ổn định 
+				Không thể xác định:
+				Không thực hiện 
+			+NR-24 
+				Ổn định 
+				Không ổn định 
+				Không thể xác định:
+				Không thực hiện 
+			+Mono-27 
+				Ổn định 
+				Không ổn định 
+				Không thể xác định:
+				Không thực hiện 
+		Bộ của Viện Ung thư Quốc gia (NCI panel)
+			+BAT-25 
+				Ổn định 
+				Không ổn định 
+				Không thể xác định:
+				Không thực hiện
+			+BAT-26 
+				Ổn định 
+				Không ổn định 
+				Không thể xác định:
+				Không thực hiện
+			+D2S123 
+				Ổn định 
+				Không ổn định 
+				Không thể xác định:
+				Không thực hiện
+			+D5S346 
+				Ổn định 
+				Không ổn định 
+				Không thể xác định:
+				Không thực hiện
+			+D17S250 
+				Ổn định 
+				Không ổn định 
+				Không thể xác định:
+				Không thực hiện
+				Khác 
+
+	Các Dấu ấn khác được thực hiện # (repeat as needed) 
+		^+Dấu ấn:
+			Ổn định 
+			Không ổn định 
+			Không thể xác định:
+
+	Sự methyl hóa của vùng khởi động MLH1  (MLH1 Promoter Methylation) 
+		+Phân tích sự methyl hóa của vùng khởi động MLH1 
+			Có hiện tượng tăng methyl hóa (hypermethylation) của vùng khởi động MLH1 
+			Không có hiện tượng tăng methyl hóa (hypermethylation) của vùng khởi động MLH1 
+			Không thể xác định:
+
+	KRAS
+		+Phân tích đột biệt KRAS 
+		Không phát hiện đột biến 
+		Phát hiện (các) đột biến 
+			+Codon 12 
+				Gly12Asp (GGT>GAT) 
+				Gly12Val (GGT>GTT) 
+				Gly12Cys (GGT>TGT) 
+				Gly12Ser (GGT>AGT) 
+				Gly12Ala (GGT>GCT) 
+				Gly12Arg (GGT>CGT) 
+				Độ biến codon 12, NOS
+				Độ biến codon 12 khác:
+			+Codon 13 
+				Gly13Asp (GGC>GAC) 
+				Gly13Arg (GGC>CGC) 
+				Gly13Cys (GGC>TGC) 
+				Gly13Ala (GGC>GCC) 
+				Gly13Val (GGC>GTC) 
+				Đột biến codon 13, NOS
+				Đột biến codon 13 khác:
+			+Codon 61 
+				Gln61Leu (CAA>CTA) 
+				Gln61His (CAA>CAC) 
+				Đột biến codon 61, NOS
+				Đột biến codon 61 khác:
+			+Codon 146 
+				Ala146Thr (G436A) (GCA>ACA) 
+				Đột biến codon 146, NOS
+				Đột biến codon 146 khác:
+			+Codon khác:
+		Không thể xác định:
+
+		+Các codon được đánh giá 
+			12 
+			13 
+			61 
+			146 
+			Khác:
+
+	NRAS 
+		+Phân tích đột biến NRAS 
+			Không phát hiện đột biến 
+			Phát hiện (các) đột biến 
+				+Codon 12 
+					Gly12Asp (GGT>GAT) 
+					Gly12Val (GGT>GTT) 
+					Gly12Cys (GGT>TGT) 
+					Gly12Ser (GGT>AGT) 
+					Gly12Ala (GGT>GCT) 
+					Gly12Arg (GGT>CGT) 
+					Độ biến codon 12, NOS
+					Độ biến codon 12 khác:
+				+Codon 13 
+					Gly13Asp (GGC>GAC) 
+					Gly13Arg (GGC>CGC) 
+					Gly13Cys (GGC>TGC) 
+					Gly13Ala (GGC>GCC) 
+					Gly13Val (GGC>GTC) 
+					Đột biến codon 13, NOS
+					Đột biến codon 13 khác:___
+				+Codon 61 
+					Gln61Lys (CAA>AAA) 
+					Gln61Arg (CAA>CGA) 
+					Đột biến codon 61, NOS
+					Đột biến codon 61 khác:
+				+Codon 146 
+					Ala146Thr (G436A) (GCA>ACA) 
+					Đột biến codon 146, NOS
+					Đột biến codon 146 khác:
+				+Codon khác:
+			Không thể xác định:___
+
+			+Các codon được đánh giá  
+			12 
+			13 
+			61 
+			146 
+			Khác:
+
+	BRAF
+		+Bộc lộ ở bào tương của BRAF (trên Hóa mô miễn dịch) 
+			Dương tính 
+			Âm tính
+			Không thể xác định:
+
+		+Phân tích đột biến BRAF
+			Không phát hiện đột biến 
+			Đột biến BRAF V600E (c.1799 T>A) 
+			Các đột biến BRAF khác phát hiện được:
+			Không thể xác định:
+
+		+Đánh giá các đột biến BRAF 
+			V600E 
+			Đột biến BRAF V600 khác:
+			Khác:
+
+	PIK3CA
+		+Phân tích đột biến PIK3CA 
+			Không phát hiện đột biến 
+			Có đột biến Exon 9:
+			Có đột biến Exon 20:
+			Không thể xác định:
+
+	PTEN
+		+Biển hiện của PTEN (trên Hóa mô miễn dịch) 
+			Dương tính ở bào tương và/hoặc có biểu hiện ở nhân tế bào 
+			Âm tính ở bào tương và mất biểu hiện ở nhân tế bào 
+			Không thể xác định:
+		+Phân tích đột biến PTEN 
+			Không phát hiện đột biến 
+			Có đột biến Exon 1-9:
+			Không thể xác định:
+
+	Xét nghiệm biểu hiện gene/ biểu hiện protein đa thông số (Multiparameter Gene Expression / Protein Expression Assay)
+		+Nêu rõ loại:
+		+Kết quả 
+			Nguy cơ thấp
+			Nguy cơ trung gian
+			Nguy cơ cao 
+		+Điểm số tái phát:
+
+	HER2 
+		+(Các) Xét nghiệm được thực hiện 
+			HER2 (trên Hóa mô miễn dịch)
+				+Kết quả 
+					Âm tính (0 điểm) 
+					Âm tính (Điểm 1+) 
+					Không rõ ràng (Điểm 2+) 
+					Dương tính (Điểm 3+) 
+					Không thể xác định:
+				+Hệ thống tính điểm
+					ASCO / CAP HER2 Breast Cancer 2018 
+					CAP / ASCP / ASCO HER2 Gastroesophageal Adenocarcinoma 2016 (aka Ventana) 
+					HERACLES 
+					Khác:
+				+Cường độ bắt màu 
+					0 (không bắt màu) 
+					1+ (mờ nhạt hoặc hầu như không thấy) 
+					2+ (yếu tới trung gian) 
+					3+ (mạnh) 
+					Khác:
+				+Tỷ lệ các tế bào u có bắt màu đặc hiệu # (i.e., complete, basolateral, or lateral membrane) 
+					Dưới 10% 
+					10-49% 
+					Từ 50% trở lên 
+					Tỷ lệ cụ thể (%):
+			HER2 (ERBB2) (trên Lai tại chỗ)
+				+Kết quả 
+					Âm tính (không bị khuếch đại) 
+					Dương tính (bị khuếch đại) 
+					Không thể xác định:
+				+Hệ thống tính điểm
+					ASCO /CAP HER2 Breast Cancer 2018 
+					CAP/ASCP/ASCO HER2 Gastroesophageal Adenocarcinoma 2016 (aka Ventana) 
+					HERACLES 
+					Khác:
+
+				+Số lượng tế bào u xâm nhập được đếm (tế bào):
+
+				+Phương pháp 
+					Sử dụng đầu dò kép (dual-probe assay)
+						+Tỷ lệ HER2 (ERBB2):CEP17:___					 
+						+Số lượng trung bình tín hiệu của HER2 (ERBB2) trên mỗi tế bào u (tín hiệu/tế bào):___
+						+Số lượng trung bình tín hiệu của CEP17 trên mỗi tế bào u (tín hiệu/tế bào):___
+						+Phạm vi số lượng tính hiệu của HER2 (ERBB2) trên mỗi tế bào u:
+					Sử dụng đầu dò đơn (single-probe assay)
+						+ Số lượng trung bình tín hiệu của HER2 (ERBB2) trên mỗi tế bào u (tín hiệu/tế bào):___
+						+ Phạm vi số lượng tính hiệu của HER2 (ERBB2) trên mỗi tế bào u:
+			HER2 (ERBB2) (trên Xét nghiệm gene tìm sự khuếch đại hoặc đột biến) 
+				+Kết quả 
+					Âm tính 
+					Dương tính:
+					Không thể xác định:
+
+PHƯƠNG PHÁP
+	Xử lý bệnh phẩm 
+		+Phương pháp phẫu tích # If more than 1 dissection method used, please specify which test was associated with each selected dissection method. 
+			Vi phẫu cắt bằng tia laser:
+			Thủ công quan sát dưới kính hiển vi:
+			Thủ công không quan sát dưới kính hiển vi:
+			Lấy lõi từ block (cored from block):
+			Lấy toàn bộ mô -  không áp dụng thủ thuật làm giàu khối u nào:
+	Mật độ tế bào
+		+Tỷ lệ tế bào u có trong bệnh phẩm (%):
+
+	Giải trình tự gen 
+		+Giải trình tự toàn bộ bộ gene hoặc exome 
+			Giải trình tự toàn bộ bộ gene:___
+			Giải trình tự toàn bộ exome:___
+
+	Mức độ mất ổn định vi vệ tinh (Microsatellite Instability)
+		+Số lượng dấu ấn MSI được kiểm tra:
+
+	Sự methyl hóa của vùng khởi động MLH1 
+		+Phương pháp xét nghiệm sự methyl hóa của vùng khởi động MLH1 
+			Real time PCR đặc hiệu cho sự methyl hóa
+			Khác:
+
+	Phân tích đột biến KRAS
+		+Phương pháp xét nghiệm KRAS # Please specify if different testing methods are used for different codons. 
+			Giải trình tự Sanger trực tiếp:
+			Pyrosequencing:
+			Phân tích nóng chảy độ phân giải cao (High resolution melting analysis):
+			PCR, lai đặc hiệu alen (allele specific hybridization):
+			Real-time PCR:
+			Khác:
+
+	Phân tích đột biến NRAS 
+		+ Phương pháp xét nghiệm NRAS # Please specify if different testing methods are used for different codons.
+			Giải trình tự Sanger trực tiếp:
+			Pyrosequencing:
+			Phân tích nóng chảy độ phân giải cao (High resolution melting analysis):
+			PCR, lai đặc hiệu alen (allele specific hybridization):
+			Real-time PCR:
+			Khác:
+
+	Phân tích đột biến BRAF
+		+ Phương pháp xét nghiệm BRAF 
+			Giải trình tự Sanger trực tiếp 
+			PCR, lai đặc hiệu alen (allele specific hybridization) 
+			Pyrosequencing 
+			Real-time PCR 
+			Hóa mô miễn dịch cho sản phẩn gene V600E:
+			Khác:
+
+	Phân tích đột biến  PIK3CA
+		+ Phương pháp xét nghiệm PIK3CA Testing Method 
+			Giải trình tự Sanger trực tiếp
+			Khác:
+
+	Phân tích đột biến và sự biểu hiểu của PTEN 
+		+ Phương pháp xét nghiệm PTEN
+			Hóa mô miễn dịch (nêu rõ kháng thể):
+			Lại tại chỗ (nêu rõ đầu dò):
+			Giải trình tự Sanger trực tiếp
+			Kiểm tra lặp đoạn / mất đoạn (MLPA) 
+			Khác:
+
+	Phân tích gene và sự biểu hiện HER2 
+		+Sự biểu hiện protein HER2 trên Hóa mô miễn dịch
+			Được Cục Quản lý Thực phẩm và Dược phẩm (FDA) phê duyệt (ghi rõ loại xét nghiệm/nhà cung cấp):
+			Xét nghiệm do phòng lab tự xây dựng 
+		+Kháng thể sơ cấp (Primary Antibody)
+			A0485 
+			CB11 
+			DG44 
+			EP3 
+			SP3 
+			HercepTest 
+			Oracle 
+			PATHWAY 
+			Khác:
+
+		+HER2 (ERBB2) trên Lai tại chỗ 
+			Được Cục Quản lý Thực phẩm và Dược phẩm (FDA) phê duyệt (ghi rõ loại xét nghiệm/nhà cung cấp):
+			Xét nghiệm do phòng lab tự xây dựng 
+
+		+Phương pháp 
+			Đầu dò kép
+			Đầu dò đơn 
+
+		+HER2 (ERBB2) trên Xét nghiệm gene tìm đột biến hoặc sự khuếch đại 
+			Được Cục Quản lý Thực phẩm và Dược phẩm (FDA) phê duyệt (ghi rõ loại xét nghiệm/nhà cung cấp):
+			Xét nghiệm do phòng lab tự xây dựng 
+
+BÀN LUẬN 
+	Bàn luận:

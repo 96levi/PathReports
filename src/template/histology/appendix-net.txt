@@ -30,7 +30,7 @@ KHỐI U
     Xác định độ mô học									# Mitotic rate and / or Ki-67 labeling index is required to determine histologic grade
         Mật độ phân bào (chỉ áp dụng khi chỉ số Ki-67 không được báo cáo)								# Mitotic rate should be reported as number of mitoses per 2 mm2, by evaluating at least 10 mm2 in the most  mitotically active part of the tumor (e.g., if using a microscope with a field diameter of 0.55 mm, count 42 high power fields (10 mm2) and divide the resulting number of mitoses by 5 to determine the number of mitoses per 2 mm2 needed to a
             Không áp dụng (chỉ số Ki-67 được báo cáo)							
-            Mật độ phân bào cụ thể trên 2 mm²							
+            Mật độ phân bào cụ thể trên 2 mm²:							
             Ít hơn 2 phân bào trên 2 mm²							
             Từ 2 đến 20 phân bào trên 2 mm²							
             Hơn 20 phân bào trên 2 mm²							

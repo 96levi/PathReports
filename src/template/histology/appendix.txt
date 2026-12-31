@@ -167,7 +167,7 @@ PHÂN LOẠI GIAI ĐOẠN BỆNH HỌC pTNM (AJCC 9th)             
             pN1 (phân nhóm không thể xác định)                                
             pN2: Di căn bốn hạch vùng hoặc hơn                                
     pM # For specimens containing acellular mucin without identifiable tumor cells, efforts should be made to obtain additional tissue for thorough histologic examination to evaluate for cellularity.                                       
-            Không áp dụng - Không áp dụng - pM không thể xác định trên các bệnh phẩm được gửi đến                                
+            Không áp dụng - pM không thể xác định trên các bệnh phẩm được gửi đến                                
             pM1: Xác nhận trên vi thể có di căn xa                                
             pM1a: Ổ nhầy không có tế bào u trong phúc mạc                                
             pM1b: Chỉ có di căn trong phúc mạc, gồm các ổ nhầy ở phúc mạc có tế bào u                                

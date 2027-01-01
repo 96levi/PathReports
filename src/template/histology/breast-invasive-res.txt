@@ -30,8 +30,7 @@ KHỐI U
         Loại mô học: # 					The latest WHO Breast Tumours criteria should be used to classify histologic type. Pure special type favorable carcinomas (e.g., pure tubular, mucinous, and cribriform) should be at least 90% special type histology (or classified as Mixed). Invasive cancers with histology that is considered a "specific morphologic pattern" of invasive breast cancer no special type / ductal include: invasive carcinoma with neuroendocrine differentiation, medullary pattern, and other rare patterns such as osteoclast-like stromal giant cell rich. For carcinomas with some features of a specific type that are not definitive, or rare tumors not otherwise listed, use "Other histologic type" and specify / describe.
             Không còn carcinoma xâm nhập tồn dư
             Carcinoma xâm nhập loại không đặc biệt (IBC-NST) (ống)				
-            Carcinoma xâm nhập loại không đặc biệt (IBC-NST) (ống) với kiểu hình:		# (specify, e.g., with 
-       neuroendocrine differentiation, with medullary pattern, etc.)		
+            Carcinoma xâm nhập loại không đặc biệt (IBC-NST) (ống) với kiểu hình:		# (specify, e.g., with neuroendocrine differentiation, with medullary pattern, etc.)		
             Carcinoma thể thùy xâm nhập, kinh điển (ILC, classic)			
             Carcinoma thể thùy xâm nhập (ILC), biến thể:				# (specify, e.g., pleomorphic, histiocytoid, etc.)
             Hỗn hợp loại mô học:				# (specify types and percentages)

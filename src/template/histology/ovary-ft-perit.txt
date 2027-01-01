@@ -1,0 +1,470 @@
+TÓM TẮT CA BỆNH: (BUỒNG TRỨNG hoặc VÒI TỬ CUNG hoặc NGUYÊN PHÁT Ở PHÚC MẠC)  # If bilateral malignant tumors of 2 different histologic types are present, separate synoptic reports should be used for each tumor. If borderline and malignant tumors of the same histologic type are present, the malignant tumor synoptic report takes precedence. 
+	Tiêu chuẩn: AJCC-UICC 8, FIGO Cancer Report 2021 
+	CAP v1.5.0.0 # https://www.cap.org/wp-content/uploads/protocols/Ovary_FT_Perit_1.5.0.0.REL_CAPCP.pdf?download=true
+ 
+LÂM SÀNG
+	+Tiền sử lâm sàng 
+		Hội chứng ung thư vú và buồng trứng di truyền (nêu rõ đột biến gen, nếu biết):
+		Hội chứng Lynch (nêu rõ đột biến gen, nếu biết):
+	Khác:
+
+MẪU BỆNH PHẨM 
+
+	Thủ thuật/Phẫu thuật # For information about lymph node sampling, please refer to the Regional Lymph Node section.  
+		Cắt toàn bộ tử cung và phần phụ hai bên (Total hysterectomy and bilateral salpingo-oophorectomy)
+		Cắt tử cung triệt để (Radical hysterectomy)  
+		Cắt tử cung đơn thuần (Simple hysterectomy)  
+		Cắt tử cung bán phần (Supracervical hysterectomy)  
+		Cắt phần phụ hai bên (Bilateral salpingo-oophorectomy) 
+		Cắt phần phụ bên phải (Right salpingo-oophorectomy) 
+		Cắt phần phụ bên trái (Left salpingo-oophorectomy) 
+		Cắt phần phụ, không rõ bên nào (Salpingo-oophorectomy, side not specified) 
+		Cắt buồng trứng phải (Right oophorectomy) 
+		Cắt buồng trứng trái (Left oophorectomy) 
+		Cắt buồng trứng, không rõ bên nào (Oophorectomy, side not specified) 
+		Cắt vòi tử cung hai bên (Bilateral salpingectomy) 
+		Cắt vòi tử cung phải (Right salpingectomy) 
+		Cắt vòi tử cung trái (Left salpingectomy) 
+		Cắt vòi tử cung, không rõ bên nào (Salpingectomy, side not specified) 
+		Cắt mạc nối lớn (Omentectomy) 
+		Sinh thiết phúc mạc 
+		Phẫu thuật giảm thể tích khối u phúc mạc (Peritoneal tumor debulking)
+		Súc rửa ổ phúc mạc 
+		Súc rửa khung chậu  
+		Dịch báng 
+		Chọc hút màng phổi (Dịch màng phổi)
+		Khác:
+
+	 
+	+ Loại phẫu thuật cắt tử cung
+		Qua đường bụng 
+		Qua đường âm đạo 
+		Qua đường âm đạo, có nội soi đường bụng hỗ trợ 
+		Nội soi đường bụng 
+		Nội soi đường bụng, có robot hỗ trợ 
+		Khác: 
+		Không có thông tin  
+
+	Sự toàn vẹn của bệnh phẩm # For primary ovarian tumors, if the ovary containing primary tumor is removed intact into a laparoscopy bag and ruptured in the bag by the surgeon without spillage into the peritoneal cavity (to allow for removal via laparoscopy port site or small incision), the specimen integrity should be listed as “capsule intact” with a comment explaining this in the report. For primary peritoneal tumors in women with prior salpingo-oophorectomy, select “Not applicable”.  
+		Không áp dụng 
+		Buồng trứng phải  
+			Sự toàn vẹn của buồng trứng phải 
+				Vỏ còn nguyên vẹn 
+				Vỏ bị vỡ 
+			+Thời điểm bị vỡ 
+				Trước khi phẫu thuật  
+				Trong khi phẫu thuật  
+				Không rõ  
+				Bị phân mảnh (nhiểu mảnh)  
+				Khác:
+		Buồng trứng trái 
+			Sự toàn vẹn của buồng trứng  trái 
+				Vỏ còn nguyên vẹn 
+				Vỏ bị vỡ 
+			+Thời điểm bị vỡ 
+				Trước khi phẫu thuật  
+				Trong khi phẫu thuật  
+				Không rõ  
+				Bị phân mảnh (nhiểu mảnh)  
+				Khác:
+		Buồng trứng, không rõ bên nào  
+			Sự toàn vẹn của buồng trứng
+				Vỏ còn nguyên vẹn 
+				Vỏ bị vỡ 
+			+Thời điểm bị vỡ 
+				Trước khi phẫu thuật  
+				Trong khi phẫu thuật  
+				Không rõ  
+				Bị phân mảnh (nhiểu mảnh)  
+				Khác:
+		Vòi tử cung phải
+			Sự toàn vẹn của vòi tử cung phải 
+				Thanh mạc còn nguyên vẹn 
+				Thanh mạc bị vỡ  
+				Bị phân mảnh (nhiểu mảnh)
+				Khác:
+		Vòi tử cung trái  
+			Sự toàn vẹn của vòi tử cung trái  
+				Thanh mạc còn nguyên vẹn 
+				Thanh mạc bị vỡ  
+				Bị phân mảnh (nhiểu mảnh)
+				Khác:
+		Vòi tử cung, không rõ bên nào
+			Sự toàn vẹn của vòi tử cung 
+				Thanh mạc còn nguyên vẹn 
+				Thanh mạc bị vỡ  
+				Bị phân mảnh (nhiểu mảnh)
+				Khác:
+		+ Sự toàn vẹn của tử cung  
+			Còn nguyên vẹn 
+			Đã bị mở/xẻ
+			Bị cắt nhỏ  
+			Khác:
+
+KHỐI U
+
+	Vị trí khối u # Please select the primary tumor site of origin only. For bilateral ovarian tumors with identical histology, choose "bilateral ovaries".  
+		Buồng trứng phải:
+		Buồng trứng trái:
+		Cả hai buồng trứng:
+		Buồng trứng, không rõ bên nào (giải thích):
+		Vòi tử cung phải:
+		Vòi tử cung trái:
+		Vòi tử cung hai bên:
+		Vòi tử cung, không rõ bên nào (giải thích):
+		Vòi tử cung-buồng trứng phải:
+		Vòi tử cung-buồng trứng trái:
+		Vòi tử cung-buồng trứng hai bên:
+		Vòi tử cung-buồng trứng, không rõ bên nào (giải thích):
+		Nguyên phát ở phúc mạc:
+		Khác:
+
+	Kích thước u  #	For bilateral tumors, please report maximum dimension for the largest (if borderline only) or malignant tumor. For carcinomas that arise in a borderline tumor, report the size of the carcinoma component only.  
+		Đường kính lớn nhất (cm):
+			+Đường kính bổ sung (cm x cm):
+		Không thể xác định:
+
+	Loại mô học
+		U thanh dịch giáp biên (Serous borderline tumor)
+		U thanh dịch giáp biên, biến thể dạng sàng / vi nhú (Serous borderline tumor, micropapillary / cribriform variant)
+		U thanh dịch giáp biên có vi xâm nhập (Serous borderline tumor with microinvasion)
+		Carcinoma thanh dịch độ thấp vi xâm nhập (Microinvasive low-grade serous carcinoma)
+		Carcinoma thanh dịch độ thấp (Low-grade serous carcinoma)
+		Carcinoma thanh dịch độ cao (High-grade serous carcinoma)
+		U nhầy giáp biên (Mucinous borderline tumor)
+		U nhầy giáp biên có carcinoma nội biểu mô (Mucinous borderline tumor with intraepithelial carcinoma)
+		U nhầy giáp biến có vi xâm nhập (Mucinous borderline tumor with microinvasion)
+		Adenocarcinoma nhầy vi xâm nhập (Microinvasive mucinous adenocarcinoma)
+		Adenocarcinoma nhầy (Mucinous adenocarcinoma)
+		U dạng nội mạc giáp biên (Endometrioid borderline tumor)
+		Carcinoma dạng nội mạc (Endometrioid carcinoma)
+		Carcinoma dạng nội mạc, thể thanh dịch-nhầy (Endometrioid carcinoma, seromucinous type)
+		U thanh dịch-nhầy (Seromucinous borderline tumor)
+		U tế bào sáng giáp biên (Clear cell borderline tumor)
+		Carcinoma tế bào sáng (Clear cell carcinoma)
+		U Brenner giáp biên (Borderline Brenner tumor)
+		U Brenner ác tích (Malignant Brenner tumor)
+		Adenocarcinoma giống trung thận (Mesonephric-like adenocarcinoma)
+		Carcinoma tế bào nhỏ, thể tăng canxi máu (Small cell carcinoma, hypercalcemic type)
+		Carcinoma phản biệt hóa (Dedifferentiated carcinoma)
+		Carcinoma không biệt hóa, NOS (Undifferentiated carcinoma, NOS)
+		Carcinosarcoma  
+		Carcinoma, không thể xác định phân nhóm  
+		U giáp biên biểu mô hỗn hợp (Mixed epithelial borderline tumor): # (specify types and percentages)
+		Carcinoma hỗn hợp (Mixed carcinoma): # (specify types and percentages)
+		Sarcoma mô đệm dạng nội mạc, độ thấp (Endometrioid stromal sarcoma, low-grade)
+		Sarcoma mô đệm dạng nội mạc, độ cao (Endometrioid stromal sarcoma, high-grade)
+		Adenosarcoma  
+		Leiomyosarcoma  
+		Fibrosarcoma  
+		U tế bào hạt, thể người lớn (Granulosa cell tumor, adult type)
+		U tế bào hạt, thể thiếu niên (Granulosa cell tumor, juvenile type)
+		U tế bào steroid, NOS (Steroid cell tumor, NOS)
+		U tế bào steroid, ác tính (Steroid cell tumor, malignant)
+		U tế bào Sertoli-Leydig (Sertoli-Leydig cell tumor)
+		Các u dây sinh dục-mô đệm khác:
+		U quái chưa trưởng thành (Immature teratoma)
+		U quái chuyển dạng ác tính (Teratoma with malignant transformation): # (specify type)
+		U quái giáp ác tính (Malignant struma ovarii): # (specify type) 
+		U nghịch ngầm (Dysgerminoma)
+		U túi noãn hoàn (Yolk sac tumor)
+		Carcinoma phôi (Embryonal carcinoma)
+		U nguyên bào sinh dục (Gonadoblastoma)
+		Choriocarcinoma, không liên quan thai kỳ (non-gestational type)
+		U tế bào mầm ác tính hỗn hợp (Mixed malignant germ cell tumor): # (specify types and percentages) 
+		Các u nguyên phát ở phúc mạc (Primary Peritoneal Tumors)
+			U mô đệm dạ dày ruột (Gastrointestinal stromal tumor)
+			U sợi đơn độc, ác tính (Solitary fibrous tumor, malignant)
+			U tế bào tròn nhỏ xơ hóa (Desmoplastic small round cell tumor)
+			Loại mô học khác:
+	+Bàn luận về loại mô học:
+
+	Độ mô học # (required for endometrioid and mucinous carcinomas, immature teratomas, and Sertoli-Leydig cell tumors) # Endometrioid carcinomas are graded via a 3-tier FIGO system identical to their endometrial counterparts. Mucinous carcinomas are graded via Silverberg, FIGO or growth pattern-based systems. Immature teratomas can be graded using either a 2-tier or 3-tier system. Sertoli-Leydig cell tumors are graded via a 3-tier grading system based on the degree of tubular differentiation of the Sertoli component, the quantity of gonadal stroma, and the number of Leydig cells. For mixed tumors, report the highest grade tumor and comment on all others.  
+		Không áp dụng 
+		Hệ thống phân độ WHO
+			GB, u giáp biên (borderline tumor)
+			G1, biệt hóa tốt (well-differentiated)
+			G2, biệt hóa trung gian (moderately differentiated)
+			G3, biệt hóa kém (poorly differentiated)
+			GX, không thể đánh giá:
+		Hệ thống phân độ FIGO # (recommended for endometrioid carcinomas and may also be used for mucinous carcinomas; when severe nuclear atypia is present in the majority of the tumor cells in grade 1 or 2 tumors (grade 3 nuclei), the FIGO grade is increased by one)  
+			FIGO độ 1 (phần đặc không phải tế bào vảy chiếm ít hơn hoặc bằng 5%)  
+			FIGO độ 2 (phần đặc không phải tế bào vảy chiếm từ 6% tới 50%)  
+			FIGO độ 3 (phần đặc không phải tế bào vảy chiếm hơn 50%)  
+		Hệ thống phân độ Silverberg # (recommended for mucinous carcinomas and may also be used for endometrioid carcinomas)  
+			Silverberg độ 1 (3-5 điểm)  
+			Silverberg độ 2 (6-7 điểm)  
+			Silverberg độ 3 (8-9 điểm)  
+		Phân độ theo kiểu hình tăng sinh (Growth Pattern-based Grading) # (recommended for mucinous carcinomas only)  
+			Độ thấp, theo kiểu hình tăng sinh [hợp lưu / giãn nở (confluent / expansile growth), hoặc sự tăng sinh thâm nhiễm (infiltrative growth) ít hơn hoặc bằng 10% u]  
+			Độ cao, theo kiểu hình tăng sinh [sự tăng sinh thâm nhiễm (infiltrative growth) lớn hơn 10% u]
+			Phân loại theo kiểu hình tăng sinh khác:
+		Hệ thống phân loại 2 bậc # (recommended for immature teratomas only)  
+			Độ thấp  
+			Độ cao  
+		Hệ thống phân loại 3 bậc # (recommended for immature teratomas only)  
+			Độ 1 (độ thấp)  
+			Độ 2 (độ cao)  
+			Độ 3 (độ cao)  
+
+	Xâm lấn đến bề mặt buồng trứng # (required only if applicable)  
+		Không áp dụng 
+		Không thấy  
+		Có ở buồng trứng phải  
+		Có ở buồng trứng trái 
+		Có ở cả buồng trứng phải và trái
+		Có  
+		Không thể xác định:
+
+	Xâm lấn đến bề mặt vòi tử cung # (required only if applicable)  
+		Không áp dụng 
+		Không thấy  
+		Có ở vòi tử cung phải  
+		Có ở vòi tử cung trái 
+		Có ở cả vòi tử cung phải và trái
+		Có  
+		Không thể xác định:
+
+	Nốt cấy ghép (Implants) # (required for advanced stage serous / seromucinous borderline tumors only) # Serous borderline tumor implants that were formerly classified as "invasive implants" are now considered extraovarian low-grade serous carcinoma. If the foci cannot be categorized as non-invasive or invasive, they are indeterminate (không xác định).  
+		Không áp dụng
+		Không được lấy mẫu  
+		Không thấy  
+		Có (ở vị trí):
+		Không xác định  
+
+	Xâm lấn mô / cơ quan khác # Any organ not selected is either not involved or was not submitted.  
+		Không áp dụng 
+		Không thấy  
+		Buồng trứng phải  
+		Buồng trứng trái  
+		Buồng trứng (không rõ bên nào)
+		Vòi tử cung phải
+		Vòi tử cung trái 
+		Vòi tử cung (không rõ bên nào) 
+		Thân tử cung  
+		Cổ tử cung  
+		Phúc mạc vùng chậu  
+		Phúc mạc vùng bụng 
+		Mạc nối
+		Khác:
+		Không thể xác định:
+
+	Ổ lớn nhất ở phúc mạc ngoài khung chậu  # (required only if applicable)  
+		Không áp dụng  
+		Vi thể  
+		Đại thể (nhỏ hơn hoặc bằng 2 cm) (ghi rõ vị trí nếu được):
+		Đại thể (lơn hơn 2 cm) (ghi rõ vị trí nếu được):
+		Không thể xác định:
+
+	Di căn phúc mạc / dịch báng   
+		Không có mẫu / không rõ 
+		Âm tính với tế bào ác tính  
+		Không điển hình: # If the ovary shows borderline tumor, but neoplastic cells are present in fluids, they should be classified as “atypia of undetermined significance”, rather than “suspicious for malignancy”, if the International System for Reporting Serous Fluid Cytopathology categories are used. If the staging is category T1, borderline tumors with neoplastic cells in fluids are staged as T1c3. The category of “suspicious for malignancy” should be reserved only for malignant ovarian tumors.
+			+Có tế bào u [tân sinh thanh dịch độ thấp (serous neoplasm, low grade), xem ở mẫu phẫu thuật tương ứng]  
+			+Khác:
+		Nghi ngờ: # If the ovary shows borderline tumor, but neoplastic cells are present in fluids, they should be classified as “atypia of undetermined significance”, rather than “suspicious for malignancy”, if the International System for Reporting Serous Fluid Cytopathology categories are used. If the staging is category T1, borderline tumors with neoplastic cells in fluids are staged as T1c3. The category of “suspicious for malignancy” should be reserved only for malignant ovarian tumors.
+		Có tế bào ác tính  
+		Không thể xác định:
+		Đang chờ kết quả  
+
+	Điểm số đáp ứng với hóa trị (Chemotherapy Response Score - CRS) # Required only for high-grade serous carcinomas. Treatment effect is based on assessment of residual tumor in the omentum.  
+		Không áp dụng  
+		Không rõ điều trị trước phẫu thuật  
+		CRS1 (không đáp ứng hoặc đáp ứng tối thiểu)  
+		CRS2 (đáp ứng trung gian)  
+		CRS3 (đáp ứng rõ, không còn hoặc còn rất ít ung thư tồn dư)  
+		Không thể xác định:
+
+	+Bàn luận về khối u:
+
+HẠCH VÙNG  
+
+	Tình trạng hạch vùng # Lymph nodes designated as pelvic (parametrial, obturator, internal iliac (hypogastric), external iliac, common iliac, sacral), para-aortic, and retroperitoneal are considered regional lymph nodes. Intra-omental and peri-intestinal lymph nodes are not considered regional nodes and their involvement is regarded as part of T3 intraperitoneal disease for staging purposes. Any other involved nodes should be categorized as metastases (pM1) and reported on in the distant metastasis section. Although there is limited evidence, Stage IIIA1 is subdivided based on the 10 mm cut-off for nodal metastases. The presence of isolated tumor cells no greater than 0.2 mm in regional lymph node(s) is considered N0(i+).  
+		Không áp dụng (không có hạch vùng được gửi hoặc tìm thấy)  
+		Có hạch vùng  
+			Tất cả các hạch vùng âm tính với u  
+			Có u trong (các) hạch vùng  
+				Số lượng hạch có di căn lớn hơn 10 mm 
+					Số lượng chính xác:
+					Ít nhất:
+					Khác:
+					Không thể xác định:
+				Số lượng hạch có di căn nhỏ hơn hoặc bằng 10 mm (ngoại trừ tế bào u đơn lẻ - ITCs) 
+					Số lượng chính xác:
+					Ít nhất:
+					Khác:
+					Không thể xác định:
+				Số lượng hạch có tế bào u đơn lẻ (ITCs) (nhỏ hơn hoặc bằng 0.2 mm) # Reporting the number of lymph nodes with isolated tumor cells is required only in the absence of metastasis greater than 0.2 mm in other lymph nodes.  
+					Không áp dụng  
+					Số lượng chính xác:
+					Ít nhất:
+					Khác:
+					Không thể xác định:
+				+Vị trí hạch có u 
+					Hạch chậu phải:
+					Hạch chậu trái:
+					Hạch chậu, NOS:
+					Hạch cạnh bên phải động mạch chủ:
+					Hạch cảnh bên trái động mạch chủ:
+					Cạnh động mạch chủ, NOS:
+					Khác:
+					Không thể xác định:
+				+Kích thước của ổ di căn hạch lớn nhất 
+					Kích thước chính xác (mm): 
+					Ít nhất là:
+					Lớn hơn:
+					Nhỏ hơn: 
+					Khác:
+					Không thể xác định:
+				+Vị trí của ô di căn hạch lớn nhất 
+					Hạch chậu phải:
+					Hạch chậu trái:
+					Hạch chậu, NOS:
+					Hạch cạnh bên phải động mạch chủ:
+					Hạch cảnh bên trái động mạch chủ:
+					Cạnh động mạch chủ, NOS:
+					Khác:
+					Không thể xác định:
+			Khác:
+			Không thể xác định:
+			Số lượng hạch được khảo sát 
+				Số lượng chính xác:
+				Ít nhất là:
+				Khác:
+				Không thể xác định:
+			+Vị trí hạch được khảo sát 
+				Hạch chậu phải:
+				Hạch chậu trái:
+				Hạch chậu, NOS:
+				Hạch cạnh bên phải động mạch chủ:
+				Hạch cảnh bên trái động mạch chủ:
+				Cạnh động mạch chủ, NOS:
+				Khác:
+				Không thể xác định:
+
+	+Bàn luận về hạch vùng:
+
+DI CĂN XA 
+
+	(Các) vị trí di căn xa, nếu có # This excludes metastasis to retroperitoneal, pelvic, para-aortic, or any regional lymph nodes.  
+		Không áp dụng  
+		Dịch màng phổi có tế bào dương tính: # Positive cytology indicates confirmed malignant cells 
+		Nhu mô gan:
+		Nhu mô lách:
+		(Các) cơ quan ngoài ổ bụng:
+		(Các) hạch bẹn và hạch ngoài ổ bụng (như hạch thượng đòn hoặc hạch nách):
+		Xâm lấn ruột xuyên thành:
+		Khác:
+		Không thể xác định:
+
+PHÂN LOẠI GIAI ĐOẠN BỆNH HỌC pTNM (AJCC 8th) 
+	Việc báo cáo phân loại pT, pN và pM (khi có thể) dựa trên thông tin mà bác sĩ Giải phẫu bệnh có được tại thời điểm lập báo cáo. Theo AJCC (chương 1, ấn bản số 8), bác sĩ điều trị có trách nhiệm xác định giai đoạn bệnh học cuối cùng dựa trên tất cả các thông tin liên quan, không chỉ giới hạn ở  mỗi báo cáo kết quả này.  
+
+	Phân loại sửa đổi: 
+		Không áp dụng  
+		y (sau điều trị tân bổ trợ)  
+		r (tái phát)  
+
+	pT 
+		pT không được chỉ định (không thể xác định dựa trên các thông tin bệnh học hiện có)  
+		pT0: Không có bằng chứng u nguyên phát  
+		pT1: U giới hạn ở buồng trứng (một hoặc cả hai) hoặc (các) vòi tử cung # When found incidentally or in risk reducing salpingo-oophorectomy specimens, serous tubal intraepithelial carcinoma (STIC) does not need synoptic reporting. If staging procedure was performed, STIC without invasion or extratubal spread may be staged as pT1a if it involves one fallopian tube only, as pT1b if it involves both fallopian tubes, and as pT1c3 if it is accompanied by positive peritoneal washings or ascites, with an annotation that there is no “invasive” carcinoma. The presence of ascites does not affect staging unless malignant cells are present.  
+		pT1a: U giới hạn ở một buồng trứng (vỏ còn nguyên vẹn) hoặc vòi tử cung, không có u trên bề mặt buồng trứng hay vòi tử cung; không có tế bào ác tính trong dịch báng hoặc dịch súc rửa ổ phúc mạc. 
+		pT1b: U giới hạn ở cả hai buồng trứng (vỏ còn nguyên vẹn) hoặc các vòi tử cung, không có u trên bề mặt buồng trứng hay vòi tử cung; không có tế bào ác tính trong dịch báng hoặc dịch súc rửa ổ phúc mạc. pT1c: U giới hạn ở một hoặc cả hai buồng trứng hoặc các vòi tử cung, với bất kỳ các đặc điểm sau
+			pT1c1: Vỡ u trong mổ (Surgical spill)
+			pT1c2: Vỏ bị vở trước phẫu thuật hoặc bền mặt buồng trứng/vòi tử cung có u 
+			pT1c3: Tế bào ác tính có trong dịch báng hoặc dịch súc rửa ổ phúc mạc 
+		pT1 (phân nhóm không thể xác định)  
+		pT2: U giới hạn ở một hoặc cả hai buồng trứng hoặc các vòi tử cung với xâm lấn khung chậu dưới eo chậu hoặc ung thư nguyên phát ở phúc mạc 
+		pT2a: Xâm lấn và/hoặc nốt cấy ghép (implants) ở tử cung và/hoặc vòi tử cung và/hoặc buồng trứng 
+		pT2b: Xâm lấn và/hoặc nốt cấy ghép (implants) ở các mô khung chậu khác 
+		pT2 (phân nhóm không thể xác định)  
+		pT3: U ở một hoặc cả hai buồng trứng hoặc các vòi tử cung, hoặc ung thư nguyên phát ở phúc mạc, với xác nhận trên vi thể có di căn phúc mạc ngoài khung chậu và/hoặc di căn đến hạch sau phúc mạc (khung chậu và/hoặc cạnh động mạch chủ 
+		pT3a: Xâm lấn phúc mạc ngoài khung chậu (trên eo chậu) trên vi thể kèm theo hoặc không kèm theo hạch sau phúc mạc dương tính  
+		pT3b: Di căn phúc mạc đại thể qua khung chậu với đường kính lớn nhất nhỏ hơn hoặc bằng 2 cm kèm theo hoặc không kèm theo di căn hạch sau phúc mạc 
+		pT3c: Di căn phúc mạc đại thể qua khung chậu với đường kính lớn nhất trên 2 cm kèm theo hoặc không kèm theo di căn các hạch sau phúc mạc (bao gồm cả u xâm lấn tới vỏ bao gan và lách mà chưa đến nhu mô các cơ quan đó) 
+		pT3 (phân nhóm không thể xác định)  
+
+	Hậu tố T  
+		Không áp dụng  
+		(m) nhiều u nguyên phát đồng thời trong một cơ quan   
+
+	pN # For ovarian, fallopian tube, or primary peritoneal tumors, lymph nodes designated as pelvic [parametrial, obturator, internal iliac (hypogastric), external iliac, common iliac, sacral, presacral], para-aortic, and retroperitoneal are considered regional lymph nodes. Intra-omental and peri-intestinal lymph nodes are not considered regional nodes and their involvement is regarded as part of T3 intraperitoneal disease for staging purposes. Any other involved nodes should be categorized as metastases (pM1) and reported in the distant metastasis section. Although there is limited evidence, Stage IIIA1 is subdivided based on the 10 mm cut-off for nodal metastases. The presence of isolated tumor cells no greater than 0.2 mm in regional lymph node(s) is considered N0(i+).  
+		pN không phân loại (không có hạch được gửi đến hoặc tìm thấy) 
+		pN không phân loại (không thể xác định dựa trên các thông tin bệnh học hiện có)  
+		pN0: Không có di căn hạch vùng  
+		pN0(i+): Tế bào u riêng lẻ (ITCs) ở trong hạch vùng, không lớn hơn 0.2 mm 
+		pN1: Chỉ dương tính ở hạch sau phúc mạc (khung chậu và/hoặc cạnh động mạch chủ) (xác nhận trên mô học) 
+		pN1a: Di căn có kích thước lớn nhất không quá 10 mm 
+		pN1b: Di căn có kích thước lớn nhất trên 10 mm 
+		pN1 (phân nhóm không thể xác định)  
+
+	Hậu tố N 
+		Không áp dụng  
+		(sn) di căn chỉ thấy trên sinh thiết hạch lính gác (sentinel) 
+		(f) di căn chỉ thấy được trên chọc hút kim nhỏ (FNA) hoặc sinh thiết lõi (core biopsy)
+
+	pM # Parenchymal liver or splenic metastasis is classified as stage IV disease, whereas liver or splenic capsule metastasis is classified as stage III disease. Non-regional lymph node metastases (such as inguinal, supraclavicular, and axillary nodes) are considered M1. Involvement of diaphragm surface is considered pT3; however, involvement of diaphragm skeletal muscle or abdominal wall tissue beyond the peritoneum is considered distant metastasis (M1).  
+		Không áp dụng - pM không thể xác định trên các bệnh phẩm được gửi đến   
+		pM1: Di căn xa, bao gồm dịch màng phổi có tế bào dương tính; di căn nhu mô gan hoặc lách; di căn đến các cơ quan ngoài bụng (gồm cả hạch bẹn và hạch ngoài ổ bụng); và xâm lấn xuyến thành ruột 
+		pM1a: Dịch màng phổi có tế bào dương tính 
+		pM1b: Di căn nhu mô gan hoặc lách; di căn đến các cơ quan ngoài bụng (bao gồm cả hạch bẹnh và hạch ngoài ổ bụng); xâm lấn xuyên thành ruột 
+		pM1 (phân nhóm không thể xác định)  
+
+GIAI ĐOẠN FIGO 
+
+	+Giai đoạn FIGO (2021 FIGO Cancer Report) # Measurements denote size of the tumor within the lymph node and not lymph node dimension.  
+	I: U gói trọn trong các buồng trứng hoặc các vòi tử cung 
+		IA: U giới hạn trong một buồng trứng (vỏ còn nguyên vẹn) hoặc vòi tử cung; không có u trên bề mặt buồng trứng hay vòi tử cung; không có tế bào ác tính trong dịch báng hay dịch súc rửa ổ phúc mạc 
+		IB: U giới hạn ở cả hai buồng trứng (vỏ còn nguyên vẹn) hoặc các vòi tử cung; 
+		Tumor limited to both ovaries (capsules intact) or fallopian tubes; không có u trên bề mặt buồng trứng hay vòi tử cung; không có tế bào ác tính trong dịch báng hay dịch súc rửa ổ phúc mạc  
+		IC: U giới hạn trong một hoặc cả hai buồng trứng hoặc vòi tử cung, với bất kỳ các đặc điểm sau:
+			IC1: Vỡ u trong mổ (Surgical spill)
+			IC2: Vỏ bị vỡ trước phẫu thuật hoặc có u trên bề mặt buồng trứng hay vòi tử cung 
+			IC3: Có tế bào ác tính trong dịch báng hoặc dịch súc rửa ổ phúc mạc 
+			IC: U giới hạn ở một hoặc cả hai buồng trứng hoặc các vòi tử cung, NOS 
+	II: U xâm lấn một hoặc cả hai buồng trứng hoặc các vòi tử cung với xâm lấn khung chậu (dưới eo chậu) hoặc ung thư nguyên phát ở phúc mạc 
+		IIA: Xâm lấn và/hoặc nốt cấy ghép (implants) ở tử cung và/hoặc vòi tử cung và/hoặc buồng trứng 
+		IIB: Xâm lấn đến mô khác trong phúc mạc ở khung chậu 
+	III: U xâm lấn một hoặc cả hai buồng trứng hoặc các vòi tử cung, hoặc ung thư nguyên phát ở phúc mạc, với xác nhận trên mô học hoặc tế bào học có lan tràn đến phúc mạc ngoài khung chậu và/hoặc di căn đến hạch sau phúc mạc   
+		IIIA1: Chỉ dương tính với hạch sau phúc mạc (được chứng minh trên mô học hoặc tế bào học) 
+		IIIA1(i): Đường kính lớn nhất của ổ di căn không quá 10 mm
+		IIIA1(ii): Đường kính lớn nhất của ổ di căn lớn hơn 10 mm 
+		IIIA2: Xâm lấn phúc mạc ngoài khung chậu (phía trên eo chậu) vi thể kèm theo hoặc không kèm theo hạch sau phúc mạc dương tính 
+		IIIB: Xâm lấn phúc mạc ra ngoài khung chậu đại thể với đường kính lớn nhất không quá 2 cm, kèm theo hoặc không kèm theo di căn hạch sau phúc mạc.
+		 
+		IIIC: Xâm lấn ra ngoài khung chậu đại thể với đường kính lớn nhất trên 2 cm, kèm theo hoặc không kèm theo di căn hạch sau phúc mạc (bao gồm các u xâm lấn vỏ bao gan và lách mà chưa xâm lấn nhu mô của các cơ quan này) 
+	IV: Di căn xa ngoại trừ di căn phúc mạc 
+		IVA: Dịch màng phổi có tế bào dương tính 
+		IVB: Di căn nhu mô và di căn đến các cơ quan ngoài ổ bụng (gồm cả hạch bẹn và hạch ngoài ổ bụng) # Stage IVB includes parenchymal metastases to liver or spleen (only capsular involvement is IIIC), invasion through the bowel wall and into the mucosa, or any metastasis to extra-abdominal organs.
+
+CÁC TỔN THƯƠNG KHÁC
+
+	+Các tổn thương khác 
+		Không thấy 
+		Carcinoma trong biểu mô ống thanh dịch (Serous tubal intraepithelial carcinoma – STIC)
+			+Bên trái  
+			+Bên phải  
+			+Cả hai bên 
+		Lạc nội mạc tử cung  
+			+Bên trong u 
+			+Ngoài u
+		Lạc nội mạc vòi tử cung (Endosalpingiosis)
+		Khác:
+
+XÉT NGHIỆM ĐẶC BIỆT # For reporting molecular testing, immunohistochemistry, and other cancer biomarker testing results, the appropriate CAP biomarker template should be used. Pending biomarker studies should be listed in the Comments section of this report.  
+
+	+p53 trên Hóa mô miễn dịch  
+		Bộc lộ bình thường (wild-type) 
+		Bộc lộ bất thường (bị đột biến)
+			Tăng bộ lộ quá mức (Overexpression) (bộ lộ ở nhân mạnh, lan tỏa)
+			Mất bộc lộ (Null) (không bộc lộ ở nhân hay bào tương)  
+			Chỉ có ở bào tương (kèm theo hoặc không kèm theo bộc lộ ở nhân)
+		Bộ lộ bất thường dưới dòng (Subclonal abnormal) (bị đột biến) 
+			Tăng bộ lộ quá mức (Overexpression) (bộ lộ ở nhân mạnh, lan tỏa)  
+			Mất bộc lộ (Null) (không bộc lộ ở nhân hay bào tương)   
+			Chỉ có ở bào tương (kèm theo hoặc không kèm theo bộc lộ ở nhân) 
+
+BÀN LUẬN
+
+	Bàn luận:___

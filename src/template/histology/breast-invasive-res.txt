@@ -1,9 +1,6 @@
-(Đang cập nhật lên phiên bản CAP v5.0.0.0)
 TÓM TẮT CA BỆNH: (Carcinoma xâm nhập của tuyến vú: Phẫu thuật) 						
-    CAP v4.11.0.0	# https://www.cap.org/wp-content/uploads/2026/06/Breast.Invasive.Res_4.11.0.0.REL_CAPCP.pdf?download=true					
-    Tiêu chuẩn: AJCC 8						
-THÔNG TIN LÂM SÀNG - CẬN LÂM SÀNG						
-    Thông tin:___					
+    Tiêu chuẩn: AJCC 9
+    CAP v5.0.0.0	# https://www.cap.org/wp-content/uploads/2026/12/Breast.Invasive.Res_5.0.0.0.REL_CAPCP.pdf?download=true			
 
 MẪU BỆNH PHẨM
     Thủ thuật: 						
@@ -20,39 +17,44 @@ KHỐI U
     Số lượng						
         Đơn ổ					
         Đa ổ					# Nếu nhiều ổ giống nhau thì chỉ cần điền 1 lần đặc điểm khối u bên dưới. Còn nhiều ổ mà đặc điểm khác nhau thì điền nhiều phần riêng biệt
-            Đa ổ carcinoma xâm nhập có đặc điểm giống nhau				
-            Đa ổ carcinoma xâm nhập có đặc điểm khác nhau				
+            Đa ổ carcinoma xâm nhập có đặc điểm giống nhau	# (e.g., satellites or post-treatment foci of the same histologic type, grade, and biomarkers) # (complete only one Tumor Characteristics section)  			
+            Đa ổ carcinoma xâm nhập có đặc điểm khác nhau	# (complete a separate Tumor Characteristics section for each distinct invasive carcinoma)  			
             Khác: 				
             Không thể xác định: 				
             +Số lượng ổ:				
         Không còn carcinoma xâm nhập tồn dư					
         Không thể xác định: 					
-    Đặc điểm khối u						# Separate invasive cancers in the same breast should be included in a single cancer summary protocol using the option to report multiple separate foci. The American Joint Committee on Cancer (AJCC) pT stage is assigned based on the largest focus (and the “m” modifier is used only if they are also macroscopically distinct). If a patient has bilateral breast carcinomas, the cancers are reported in separate case summaries. For multifocal tumors with different features, one may choose to repeat the following 4 elements (Tumor Site, Histologic Type, Histologic Grade, and Tumor Size). For this scenario, assign a unique Tumor Identifier to each invasive cancer you want to report the additional features for (e.g., “Lesion 1” or other more specific descriptor). May be repeated up to 5 times for invasive carcinomas.
+    ^Đặc điểm khối u					# Separate invasive cancers in the same breast can be included in a single cancer summary protocol using the option to report multiple separate foci. If a patient has bilateral breast carcinomas, the cancers are reported in separate case summaries. # For multifocal tumors with different features, one may choose to repeat the following 4 elements: Tumor Site, Histologic Type, Histologic Grade, and Tumor Size. For this scenario, assign a unique Tumor Identifier to each invasive cancer you want to report the additional features for (e.g., "Lesion 1" or other more specific descriptor). # Listing the tumors in order from largest to smallest is encouraged. May be repeated up to 5 times for invasive carcinomas. See staging section and Notes B and N for the American Joint Committee on Cancer (AJCC) recommendations on assigning pT category / categories and when to use the (m) suffix.
         Mã khối u: 					# required only for cases with multiple tumors
         +Vị trí u: 					# Tumor Site descriptor should specify the location of the invasive cancer based on correlation with radiology designation and / or gross findings (e.g., “R1, 3:00, 2 cm from nipple” or “upper outer quadrant”).
-        Loại mô học: 					
+        Loại mô học: # 					The latest WHO Breast Tumours criteria should be used to classify histologic type. Pure special type favorable carcinomas (e.g., pure tubular, mucinous, and cribriform) should be at least 90% special type histology (or classified as Mixed). Invasive cancers with histology that is considered a "specific morphologic pattern" of invasive breast cancer no special type / ductal include: invasive carcinoma with neuroendocrine differentiation, medullary pattern, and other rare patterns such as osteoclast-like stromal giant cell rich. For carcinomas with some features of a specific type that are not definitive, or rare tumors not otherwise listed, use "Other histologic type" and specify / describe.
+            Không còn carcinoma xâm nhập tồn dư
             Carcinoma xâm nhập loại không đặc biệt (IBC-NST) (ống)				
-            Carcinoma xâm nhập loại không đặc biệt (IBC-NST) (ống) với kiểu hình:				
-            "Carcinoma thể thùy xâm nhập, kinh điển (ILC, classic)"				
-            "Carcinoma thể thùy xâm nhập (ILC), biến thể:"				
-            Hỗn hợp loại mô học:				
-            "Carcinoma ống nhỏ, đơn thuần hoặc trên 90% (Tubular carcinoma, pure or greater than 90%)"				
-            "Carcinoma dạng sàng xâm nhập, đơn thuần hoặc trên 90% (Invasive cribriform carcinoma, pure or greater than 90%)"				
-            "Carcinoma nhầy, đơn thuần hoặc trên 90% (Mucinous carcinoma, pure or greater than 90%)"				
-            "Carcinoma vi nhú xâm nhập, đơn thuần hoặc trên 90% (Invasive micropapillary carcinoma, pure or greater than 90%))"				
+            Carcinoma xâm nhập loại không đặc biệt (IBC-NST) (ống) với kiểu hình:		# (specify, e.g., with 
+       neuroendocrine differentiation, with medullary pattern, etc.)		
+            Carcinoma thể thùy xâm nhập, kinh điển (ILC, classic)			
+            Carcinoma thể thùy xâm nhập (ILC), biến thể:				# (specify, e.g., pleomorphic, histiocytoid, etc.)
+            Hỗn hợp loại mô học:				# (specify types and percentages)
+            Carcinoma ống nhỏ, đơn thuần hoặc trên 90% (Tubular carcinoma, pure or greater than 90%)				
+            Carcinoma dạng sàng xâm nhập, đơn thuần hoặc trên 90% (Invasive cribriform carcinoma, pure or greater than 90%)				
+            Carcinoma nhầy, đơn thuần hoặc trên 90% (Mucinous carcinoma, pure or greater than 90%)				
+            Carcinoma vi nhú xâm nhập, đơn thuần hoặc trên 90% (Invasive micropapillary carcinoma, pure or greater than 90%))				
             Carcinoma đỉnh tiết xâm nhập (Invasive apocrine carcinoma)				
-            "Carcinoma dị sản, tế bào hình thoi (Metaplastic carcinoma, spindle cell)"				
-            "Carcinoma dị sản, với biệt hóa khác loại / sự tạo chất nền (Metaplastic carcinoma, with heterologous differentiation / matrix production)"				
-            "Carcinoma dị sản, tế bào vảy (Metaplastic carcinoma, squamous cell)"				
-            "Carcinoma dị sản, hỗn hợp (Metaplastic carcinoma, mixed):"				
-            "Carcinoma dị sản, thể thuận lợi, tuyến-vảy độ thấp (Metaplastic carcinoma, favorable type, low-grade adenosquamous)"				
-            "Carcinoma dị sản, thể thuận lợi, dạng xơ hóa độ thấp (Metaplastic carcinoma, favorable type, low-grade fibromatosis-like)"				
-            "Carcinoma dị sản, loại: "				
+            Carcinoma chuyển sản, tế bào hình thoi (Metaplastic carcinoma, spindle cell)				
+            Carcinoma chuyển sản, với biệt hóa khác loại / sự tạo chất nền (Metaplastic carcinoma, with heterologous differentiation / matrix production)				
+            Carcinoma chuyển sản, tế bào vảy (Metaplastic carcinoma, squamous cell)			
+            Carcinoma chuyển sản, hỗn hợp (Metaplastic carcinoma, mixed):			# (specify types and percentages)	
+            Carcinoma chuyển sản, thể thuận lợi, tuyến-vảy độ thấp (Metaplastic carcinoma, favorable type, low-grade adenosquamous)				
+            Carcinoma chuyển sản, thể thuận lợi, dạng xơ hóa độ thấp (Metaplastic carcinoma, favorable type, low-grade fibromatosis-like)				
+            Carcinoma chuyển sản, loại: 				
             Carcinoma nhú đặc xâm nhập (Invasive solid papillary carcinoma)				
-            "Carcinoma nang dạng tuyến, kinh điển (Adenoid cystic carcinoma, classic)"				
+            Carcinoma nang dạng tuyến, kinh điển (Adenoid cystic carcinoma, classic)				
             Carcinoma chế tiết (Secretory carcinoma)				
             Loại khác chưa được liệt kê:				
-        +Bàn luận loại mô học					
+        +Bàn luận loại mô học			
+
+        ------------Đang làm 
+        
         Độ mô học (Nottingham Histologic Score)					
             Không áp dụng (Không còn carcinoma tồn dư / Chỉ có vi xâm nhập)				
             Điểm Nottingham				

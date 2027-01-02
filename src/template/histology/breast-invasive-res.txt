@@ -52,7 +52,6 @@ KHỐI U
             Loại khác chưa được liệt kê:				
         +Bàn luận loại mô học			
 
-        ------------Đang làm 
         
         Độ mô học (Nottingham Histologic Score)					
             Không áp dụng (Không còn carcinoma tồn dư / Chỉ có vi xâm nhập)				
@@ -69,7 +68,7 @@ KHỐI U
                     3 điểm (lớn hơn/trên 2x nhân tế bào biểu mô lành tính, chất nhiễm sắc dạng túi, đa hình dạng và kích thước rõ rệt, hạt nhân nổi rõ)		
                     Chỉ có vi xâm nhập (không tính điểm)		
                     Không thể xác định:		
-                Mật độ phân bào			
+                Mật độ phân bào	# xem bản gốc để biết cách tính điểm cho mật độ phân bào		
                     1 điểm		
                     2 điểm		
                     3 điểm		
@@ -82,7 +81,7 @@ KHỐI U
                     Chỉ có vi xâm nhập (không tính điểm)		
                     Không thể xác định:		
                 +Bàn luận độ mô học:			
-        Kích thước u					# The size of the invasive carcinoma should take into consideration the gross and imaging findings correlated with the microscopic examination and be based on the tissue sampling strategy and cassette map. The size does not include adjacent ductal carcinoma in situ (DCIS) or separate satellites of invasion (greater than 5 mm apart). If multifocal, use the largest contiguous focus for pT category. If there has been a prior core needle biopsy or incisional biopsy showing a larger area of invasion than in the excisional specimen, the largest dimension of the invasive carcinoma in the prior specimen, if known, should be used for determining the T category. This also applies if the entire tumor has been removed by prior biopsy. The size of the largest foci in the two specimens should not be added together. If there has been prior neoadjuvant treatment and no invasive carcinoma is present, the cancer is classified as ypTis if there is residual DCIS and ypT0 if there is no remaining carcinoma. A cancer protocol is recommended (but not required) in this scenario
+        Kích thước u					# The size of the invasive carcinoma should take into consideration the gross and imaging findings correlated with the microscopic examination and be based on the tissue sampling strategy and cassette map. The size does not include adjacent ductal carcinoma in situ (DCIS) or separate satellites of invasion (greater than 5 mm apart). If multifocal, use the largest contiguous focus for pT category. \n \n If there has been a prior core needle biopsy or incisional biopsy showing a larger area of invasion than in the excisional specimen, the largest dimension of the invasive carcinoma in the prior specimen, if known, should be used for determining the T category. This also applies if the entire tumor has been removed by prior biopsy. The size of the largest foci in the two specimens should not be added together. \n \ n If there has been prior neoadjuvant treatment and no invasive carcinoma is present, the cancer is classified as ypTis if there is residual DCIS and ypT0 if there is no remaining carcinoma. A cancer protocol is recommended (but not required) in this scenario
             Không còn carcinoma xâm nhập tồn dư				
             Chỉ có vi xâm nhập (nhỏ hơn hoặc bằng 1 mm)				
             Vùng carcinoma xâm nhập liên tục có kích thước lớn nhất (theo mm): 			
@@ -92,12 +91,16 @@ KHỐI U
         Carcinoma thể ống tại chỗ (DCIS)					
             Không thấy				
             Có				
-                Sự lan rộng của DCIS			
-                    Nằm xen lẫn với carcinoma xâm nhập. Tỷ lệ DCIS so với toàn bộ u (%):		
+                Sự lan rộng của DCIS	# Extent of DCIS can be reported in a number of ways depending on its relationship to the invasive cancer. This information may be helpful for correlation with the size of imaging findings and describing the relative proportions of invasive disease vs DCIS. Any of the below options can be used (including using multiple options). For example, when DCIS is a minor admixed component of a larger invasive cancer, DCIS extent can be included as a percentage of the entire tumor volume rather than a span in mm. If DCIS extends beyond the invasive cancer, reporting the estimated size of DCIS can be useful for imaging correlation.		
+                    Nằm xen lẫn với carcinoma xâm nhập. 
+                        Tỷ lệ DCIS so với toàn bộ u (%):		
                     Lan rộng qua cả carcinoma xâm nhập		
                     Khác:		
-                    Không thể xác định:		
-                +Kích thước của DCIS (mm): 			
+                    Không thể xác định:	
+                +Tiêu chuẩn	Thành phần nội ống lan rộng (EIC) (hơn 25% u là DCIS và DCIS lan rộng qua cả ung thư xâm nhập)
+                    Đạt tiêu chuẩn
+                    Chưa đạt tiêu chuẩn
+                +Kích thước ước lượng của DCIS (mm): 			
                 +Kiểu cấu trúc: 			# Reporting all architectural patterns present may not always be clinically relevant. The dominant pattern can also be selected. Solid papillary carcinoma in situ and Encapsulated papillary carcinoma patterns ideally should be reported if present in association with invasive cancers. These forms of papillary DCIS / encapsulated carcinoma may lack myoepithelial staining but if they meet criteria otherwise for these diagnoses they are not considered a part of the invasive cancer size (note that invasive forms of solid papillary carcinoma also exist).
                     Dạng trứng cá (comedo)		
                     Dạng sàng (cribriform)		
@@ -116,14 +119,15 @@ KHỐI U
                     Không thể xác định: 		
                 +Hoại tử: 	Không thấy		
             Không thể loại trừ: 				
-            +Bàn luận về DCIS: 				
+            +Bàn luận về DCIS: 
+
         +(Các) Tổn thương đi kèm: 					
             Không thấy				
-            "Carcinoma thể thùy tại chỗ, kinh điển (LCIS, classic)"				
-            "Carcinoma thể thùy tại chỗ, đa hình thái (LCIS, pleomorphic)"				
+            Carcinoma thể thùy tại chỗ kinh điển (LCIS, classic)
+            Carcinoma thể thùy tại chỗ, đa hình thái (LCIS, pleomorphic)				
             Carcinoma thể thùy tại chỗ:				
-            Quá sản thùy không điển hình (ALH)				
-            Quá sản ống không điển hình (ADH)				
+            Tăng sản thùy không điển hình (ALH)				
+            Tăng sản ống không điển hình (ADH)				
             Bất thường biểu mô phẳng (FEA)				
             Khác:				
             +Mức độ lan rộng của LCIS (nếu có): 				
@@ -157,14 +161,16 @@ KHỐI U
                     Carcinoma xâm lấn vào thành ngực sâu bên dưới cơ ngực (xếp loại T4a)		
                     Khác: 		
                     Không thể xác định: 		
-                +Bàn luận về sự xâm lấn của khối u: 			
+                +Bàn luận về sự xâm lấn của khối u: 
+
         Xâm nhập mạch máu và/hoặc bạch mạch: 					
             Không thấy				
             Có, rải rác (giới hạn 1-2 mạch máu trong 1 block)				
             Có, lan rộng (nhiều hơn 2 mạch máu trong 1 block hoặc có trong ≥2 blocks)				
             Khác: 				
             Không thể xác định: 				
-            +Bàn luận về xâm nhập mạch máu và/hoặc bạch bạch: 				
+            +Bàn luận về xâm nhập mạch máu và/hoặc bạch bạch: 	
+
         Xâm nhập mạch máu và/hoặc bạch mạch ở da: 					
             Không áp dụng (không có da)				
             Không thấy				
@@ -177,25 +183,27 @@ KHỐI U
             Có trong Carcinoma xâm nhập				
             Có trong mô không phải u				
             Khác:				
-        Hiệu quả điều trị ở vú: 					
+
+        Hiệu quả điều trị ở vú # The largest contiguous focus of residual tumor, if present, is used to determine ypT category. Treatment-related fibrosis in the tumor bed adjacent to foci of residual invasive carcinoma is not included in determining ypT dimension.					
             Không rõ điều trị trước phẫu thuật				
             Không có đáp ứng ở Carcinoma xâm nhập				
-            Có bằng chứng đáp ứng với điều trị trước mổ ở Carcinoma xâm nhập (xem bàn luận)				
+            Có bằng chứng đáp ứng với điều trị trước mổ ở Carcinoma xâm nhập (ghi rõ ở phần bàn luận)				
             Không còn Carcinoma xâm nhập tồn dư ở mô vú sau điều trị trước mổ				
             Khác: 				
             Không thể xác định: 				
-            +Bàn luận về hiệu quả điều trị ở vú: 				
+            +Bàn luận về hiệu quả điều trị ở vú: 
+
         Hiệu quả điều trị ở (các) hạch: 					# (required if nodes are submitted and it is known that the patient had presurgical therapy) The largest contiguous focus of residual tumor in the lymph nodes, if present, is used to determine ypN category. Treatment-related fibrosis adjacent to residual nodal deposits is not included in determining ypN dimension.
             Không áp dụng				
             Không có đáp ứng với điều trị trước mổ ở carcinoma di căn				
-            Có carcinoma di căn và có bằng chứng đáp ứng với điều trị trước mổ (xem bàn luận)				
+            Có carcinoma di căn và có bằng chứng đáp ứng với điều trị trước mổ (ghi rõ ở phần bàn luận)				
             Không có di căn hạch. Có sẹo xơ hoặc các đám mô bào, có khả năng liên quan tới hạch trước đây.				
             Không có di căn hạch và không có sẹo xơ hay các đám mô bào ở trong hạch.				
             Không thể xác định: 				
             +Bàn luận về hiệu quả điều trị ở (các) hạch: 				
-        Thông số Gánh nặng ung thư tồn dư (Residual Cancer Burden)					# (NCCN recommends reporting RCB parameters in all post-neoadjuvant chemotherapy cases (category 2B) and cancer registries currently collect the RCB Score and Class). The RCB calculator can be found at the MD Anderson website: http://www3.mdanderson.org/app/medcalc/index.cfm?pagename=jsconvert3
+        Thông số Gánh nặng ung thư tồn dư (Residual Cancer Burden)					# (NCCN recommends reporting RCB parameters in all post-neoadjuvant chemotherapy cases (category 2B) and cancer registries currently collect the RCB Score and Class). # The RCB calculator can be found at the MD Anderson website: http://www3.mdanderson.org/app/medcalc/index.cfm?pagename=jsconvert3
             Giường khối u nguyên phát				# Primary Tumor Bed. Note that RCB score and class in the pathology report is the only treatment response parameter that can be collected by most cancer registries (if you report only the individual RCB parameters without calculating and reporting the RCB score and class, the parameters are not used by registries to calculate RCB). If you need to report more than one RCB score (when more than one biologically distinct invasive cancer is / was present), use the "RCB Comment" to describe additional details.
-                +Kích thước lớn nhất của Giường khối u nguyên phát (mm): 			
+                +Kích thước lớn nhất của Giường khối u nguyên phát (mm): 	# nơi còn carcinoma xâm nhập tồn dư		
                 +Kích thước lớn thứ hai của Giường khối u nguyên phát (mm):			
                 +Tỷ lệ của Mật độ ung thư toàn bộ (%): 			
                 +Tỷ lệ của Ung thư tại chỗ (%): 			
@@ -209,46 +217,48 @@ KHỐI U
                     RCB-I		
                     RCB-II		
                     RCB-III		
-            +Bàn luận về RCB:  				
+            +Bàn luận về RCB:  	
+
 DIỆN CẮT						
     Tình trạng diện cắt cuối cùng đối với Carcinoma xâm nhập						# Final margin status should be determined based on findings in any additional separately submitted final margins, as well as margins that are considered final in the primary resection specimen (i.e., a final margin status summary). If the final margin status is not clear based on the specimens received (i.e., additional margins without a clear relationship to initial margins), the distances to each can be stated in the “Other” reporting section with a recommendation for surgical correlation.
         Không áp dụng (không có carcinoma xâm nhập trên bệnh phẩm)					
-        Tất cả diện cắt cuối cùng đều cách Carcinoma xâm nhập trên 2 mm					
-        Carcinoma xâm nhập còn trong vòng 0-2 mm từ diện cắt					
-            (Các) Diện cắt còn Carcinoma xâm nhập (ở dấu mực): 				
-                Không thấy			
-                Nếu rõ: 			
-            +(Các) Diện cắt cách Carcinoma xâm nhập dưới 1 mm (nhưng không ở dấu mực): 				
-                Không thấy			
-                Nếu rõ: 			
-            +(Các) Diện cắt cách Carcinoma xâm nhập từ 1-2 mm: 				
-                Không thấy			
-                Nếu rõ: 			
-            +(Các) Diện cắt cách Carcinoma xâm nhập trên 2 mm: 				
-                Không thấy			
-                Nếu rõ: 			
-        Khác: 					
-        Không thể xác định: 					
+        Tất cả diện cắt cuối cùng đều cách Carcinoma xâm nhập trên 2 mm	
+            (Các) Diện cắt cách Carcinoma xâm nhập trên 2 mm: 	# if applicable
+        Carcinoma không còn ở dấu mực nhưng còn trong khoảng 2 mm đến (các) diện cắt cuối cùng				
+            (Các) Diện cắt cách Carcinoma xâm nhập dưới 1 mm (nhưng không ở dấu mực): 	# if applicable			
+            (Các) Diện cắt cách Carcinoma xâm nhập từ 1-2 mm: 	# if applicable			
+        Carcinoma xâm nhập còn tại diện cắt					
+            (Các) Diện cắt cuối cùng còn Carcinoma xâm nhập (ở dấu mực): 				
+                Diện cắt trước (nêu rõ mức độ):
+                Diện cắt sau (nêu rõ mức độ):
+                Diện cắt trên (nêu rõ mức độ):
+                Diện cắt dưới (nêu rõ mức độ):
+                Diện cắt bên ngoài (nêu rõ mức độ):
+                Diện cắt bên trong (nêu rõ mức độ):
+                Khác:
+        Khác:
+        Không thể xác định: 											
         +Bàn luận về Diện cắt đối với Carcinoma xâm nhập: 					
+
     Tình trạng diện cắt cuối cùng đối với DCIS 						# Final margin status should be determined based on findings in any additional separately submitted final margins, as well as margins that are considered final in the primary resection specimen (i.e., a final margin status summary). If the final margin status is not clear based on the specimen(s) received (i.e., additional margins without a clear relationship to initial margins), the distances to each can be stated in the “Other” reporting section with a recommendation for surgical correlation.
         Không áp dụng (không có DCIS tồn dư trên mẫu bệnh phẩm)					
-        Tất cả diện cắt cuối cùng đều cách DCIS trên 2 mm					
-        DCIS còn trong vòng 0-2 mm ở các diện cắt					
+        Tất cả diện cắt cuối cùng đều cách DCIS trên 2 mm
+            +(Các) Diện cắt cách DCIS trên 2 mm: # if applicable	
+        DCIS không còn ở dấu mực nhưng còn trong vòng 2 mm đến (các) diện cắt cuối cùng
+            (Các) Diện cắt cách DCIS dưới 1 mm (nhưng không ở dấu mực): # if applicable	
+            (Các) Diện cắt cách DCIS từ 1-2 mm: # if applicable	
+        DCIS còn tại diện cắt					
             (Các) Diện cắt còn DCIS (ở dấu mực): 				
-                Không thấy			
-                Nếu rõ: 			
-            (Các) Diện cắt cách DCIS dưới 1 mm (nhưng không ở dấu mực): 				
-                Không thấy			
-                Nếu rõ: 			
-            (Các) Diện cắt cách DCIS từ 1-2 mm: 				
-                Không thấy			
-                Nếu rõ: 			
-            +(Các) Diện cắt cách DCIS trên 2 mm: 				
-                Không thấy			
-                Nếu rõ: 			
+                Diện cắt trước (nêu rõ mức độ):
+                Diện cắt sau (nêu rõ mức độ):
+                Diện cắt trên (nêu rõ mức độ):
+                Diện cắt dưới (nêu rõ mức độ):
+                Diện cắt bên ngoài (nêu rõ mức độ):
+                Diện cắt bên trong (nêu rõ mức độ):
+                Khác: 			       
         Khác: 					
         Không thể xác định: 					
-        +Bàn luận về Diện cắt đối với DCIS: 					#  (consider using for pleiomorphic or florid LCIS)
+        +Bàn luận về Diện cắt đối với DCIS: #  (consider using for pleiomorphic or florid LCIS)
 
 HẠCH VÙNG						# For multiple separate primary cancers with different features, it may be relevant to describe the histologic features of the lymph node metastases in the "Regional Lymph Node Comment"
     Tình trạng hạch vùng						
@@ -282,17 +292,21 @@ DI CĂN XA
         Khác:					
         Không thể xác định:					
 
-PHÂN LOẠI GIAI ĐOẠN BỆNH HỌC pTNM (AJCC 8th)					
+PHÂN LOẠI GIAI ĐOẠN BỆNH HỌC pTNM (AJCC 9th)					
     Việc báo cáo phân loại pT, pN và pM (khi có thể) dựa trên thông tin mà bác sĩ Giải phẫu bệnh có được tại thời điểm lập báo cáo. Theo AJCC (chương 1, ấn bản số 8), bác sĩ điều trị có trách nhiệm xác định giai đoạn bệnh học cuối cùng dựa trên tất cả các thông tin liên quan, không chỉ giới hạn ở  mỗi báo cáo kết quả này.						
     Phân loại sửa đổi: 						
         Không áp dụng					
         y (sau điều trị tân bổ trợ)					
         r (tái phát)					
-    pT						
+    pT		# 	If there are separate invasive cancers with different histologic types and / or ER or HER2 status, the highest pT category should be selected below. Additional pT category / categories for each separate invasive cancer can be clarified in the pT comment section below or using a separate synoptic.  			
         pT không được chỉ định (không thể xác định dựa trên các thông tin bệnh học hiện có)					
-        pT0: Không có bằng chứng u nguyên phát					# For the purposes of this checklist, these categories should only be used in the setting of preoperative (neoadjuvant) therapy for which a previously diagnosed invasive carcinoma is no longer present after treatment. Patients with pathological complete response (absence of residual invasive carcinoma in both the breast and lymph nodes) should be categorized as ypT0N0 or ypTisN0, not ypTX.
-        pTis (DCIS): Carcinoma ống tại chỗ					# For the purposes of this checklist, these categories should only be used in the setting of preoperative (neoadjuvant) therapy for which a previously diagnosed invasive carcinoma is no longer present after treatment. Patients with pathological complete response (absence of residual invasive carcinoma in both the breast and lymph nodes) should be categorized as ypT0N0 or ypTisN0, not ypTX.
-        pTis (Paget): Bệnh Paget của núm vú KHÔNG liên quan với Carcinoma xâm nhập và/hoặc DCIS ở nhu mô vú bên dưới					# Carcinomas in the breast parenchyma associated with Paget disease are categorized based on the size and characteristics of the parenchymal disease, although the presence of Paget disease should still be noted.
+        pT0: Không có bằng chứng u nguyên phát					# For the purposes of this checklist, these categories should only be used in the setting of preoperative (neoadjuvant) therapy for which a previously diagnosed invasive carcinoma is no longer present after treatment. Patients with pathological complete response (absence of residual invasive carcinoma in both the breast and lymph nodes) should be categorized as ypT0N0 or ypTisN0, not ypT not assigned.
+        
+        pTis (DCIS): Carcinoma ống tại chỗ					# For the purposes of this checklist, these categories should only be used in the setting of preoperative (neoadjuvant) therapy for which a previously diagnosed invasive carcinoma is no longer present after treatment. Patients with pathological complete response (absence of residual invasive carcinoma in both the breast and lymph nodes) should be categorized as ypT0N0 or ypTisN0, not ypT not assigned.
+        
+        --- Đang làm 
+        
+        pTis (DCIS/Paget): Carcinoma ống tại chỗ và Bệnh Paget của núm vú KHÔNG liên quan với Carcinoma xâm nhập và/hoặc DCIS ở nhu mô vú bên dưới					# Carcinomas in the breast parenchyma associated with Paget disease are categorized based on the size and characteristics of the parenchymal disease, although the presence of Paget disease should still be noted. # For the purposes of this checklist, these categories should only be used in the setting of preoperative (neoadjuvant) therapy for which a previously diagnosed invasive carcinoma is no longer present after treatment. Patients with pathological complete response (absence of residual invasive carcinoma in both the breast and lymph nodes) should be categorized as ypT0N0 or ypTisN0, not ypT not assigned.
         pT1: Kích thước lớn nhất của u nhỏ hơn hoặc bằng 20 mm					
         pT1mi: Kích thước lớn nhất của u nhỏ hơn hoặc bằng 1 mm				
         pT1a: Kích thước lớn nhất của u lớn hơn 1 mm nhưng nhỏ hơn hoặc bằng 5 mm				# Round any measurement greater than 1.0-1.9 mm to 2 mm

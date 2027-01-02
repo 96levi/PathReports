@@ -357,7 +357,7 @@ CÁC TỔN THƯƠNG KHÁC
 						
 
 CÁC XÉT NGHIỆM ĐẶC BIỆT # This section is available to include prior breast cancer biomarker results on the invasive cancer in the resection, typically as reported on the initial core biopsy specimen(s). Specify the case number, tumor identifier (if relevant), and the available biomarker results. # The CAP Breast Biomarker Template should be used for reporting biomarkers performed on samples from this resection specimen. # Pending biomarker studies can be listed in the "Comments" section of this report. # If information from other specimens is included in completing the case summary (e.g., the results of biomarkers from a prior core needle biopsy or relevant diagnoses on prior specimens), then this must be clearly stated in the "Comments" section, and the accession numbers of the other cases should be provided.
-    Các xét nghiệm đặc biệt được xét nghiệm trước đó:___ 						# Ghi rõ mã khối u nếu có nhiều khối u
+    +Các xét nghiệm đặc biệt được xét nghiệm trước đó:___ 						# Ghi rõ mã khối u nếu có nhiều khối u
 
 BÀN LUẬN / GHI CHÚ
     Ghi chú:___						

@@ -104,7 +104,7 @@ describe('App & ChecklistService', () => {
       ['Mã block:', ''],
     ]);
     expect(service.htmlOutput()).toBe(
-      '<div><div><strong>Thủ thuật/Phẫu thuật</strong></div><div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;UPPERCASE CHILD</div><div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;SECOND CHILD</div><div><strong>Bệnh phẩm:</strong> Ruột thừa dài 7 cm</div><div><strong>Mã block:</strong></div></div>'
+      `<div><p style="margin:0;font-family:'Times New Roman',Times,serif;font-size:12pt;"><strong>Thủ thuật/Phẫu thuật</strong></p><p style="margin:0 0 0 24pt;font-family:'Times New Roman',Times,serif;font-size:12pt;">UPPERCASE CHILD</p><p style="margin:0 0 0 24pt;font-family:'Times New Roman',Times,serif;font-size:12pt;">SECOND CHILD</p><p style="margin:0;font-family:'Times New Roman',Times,serif;font-size:12pt;"><strong>Bệnh phẩm:</strong> Ruột thừa dài 7 cm</p><p style="margin:0;font-family:'Times New Roman',Times,serif;font-size:12pt;"><strong>Mã block:</strong></p></div>`
     );
   });
 
@@ -124,10 +124,10 @@ describe('App & ChecklistService', () => {
     service.updateNodeValue(child.id, 'Chi tiết A\nChi tiết B');
 
     expect(service.plainTextOutput()).toBe(
-      'Bàn luận: Dòng 1\nDòng 2\n        Ghi chú thêm: Chi tiết A\n        Chi tiết B'
+      'Bàn luận: Dòng 1\nDòng 2\n\tGhi chú thêm: Chi tiết A\n\tChi tiết B'
     );
     expect(service.htmlOutput()).toBe(
-      '<div><div><strong>Bàn luận:</strong> Dòng 1<br>Dòng 2</div><div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ghi chú thêm: Chi tiết A<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Chi tiết B</div></div>'
+      `<div><p style="margin:0;font-family:'Times New Roman',Times,serif;font-size:12pt;"><strong>Bàn luận:</strong> Dòng 1<br>Dòng 2</p><p style="margin:0 0 0 24pt;font-family:'Times New Roman',Times,serif;font-size:12pt;">Ghi chú thêm: Chi tiết A<br>Chi tiết B</p></div>`
     );
 
     const fixture = TestBed.createComponent(App);
@@ -136,10 +136,9 @@ describe('App & ChecklistService', () => {
       (fixture.nativeElement as HTMLElement).querySelectorAll<HTMLElement>('.output-line')
     );
     expect(renderedLines.length).toBe(4);
-    expect(renderedLines[2].style.marginLeft).toBe('8px');
-    expect(renderedLines[3].style.marginLeft).toBe('8px');
-    expect(renderedLines[3].querySelector('.raw-indent')?.textContent).toBe('        ');
-    expect(renderedLines[3].textContent).toBe('        Chi tiết B');
+    expect(renderedLines[2].style.marginLeft).toBe('24px');
+    expect(renderedLines[3].style.marginLeft).toBe('24px');
+    expect(renderedLines[3].textContent).toBe('Chi tiết B');
   });
 
   it('should render the template menu and load a catalog template via lazy module import', async () => {
@@ -311,8 +310,8 @@ describe('App & ChecklistService', () => {
     expect(service.plainTextOutput()).toBe(
       [
         'Phân nhóm:',
-        '        KHÔNG ĐIỂN HÌNH (ATYPIA) (ROM: Bệnh nhi: 28% [11-54])',
-        '        KHÔNG ĐỦ ĐỂ CHẨN ĐOÁN (ROM: BW 38–81%), lý do: Ít tế bào',
+        '\tKHÔNG ĐIỂN HÌNH (ATYPIA) (ROM: Bệnh nhi: 28% [11-54])',
+        '\tKHÔNG ĐỦ ĐỂ CHẨN ĐOÁN (ROM: BW 38–81%), lý do: Ít tế bào',
       ].join('\n')
     );
 
@@ -390,19 +389,19 @@ describe('App & ChecklistService', () => {
     expect(service.plainTextOutput()).toBe(
       [
         'KHỐI U',
-        '        Độ mô học: G2, biệt hóa vừa',
-        '        Phẫu thuật: Cắt toàn bộ tuyến giáp',
-        '        Xâm lấn dưới niêm mạc',
-        '                Không tìm thấy',
+        '\tĐộ mô học: G2, biệt hóa vừa',
+        '\tPhẫu thuật: Cắt toàn bộ tuyến giáp',
+        '\tXâm lấn dưới niêm mạc',
+        '\t\tKhông tìm thấy',
         'BÀN LUẬN',
-        '        Bàn luận: Theo dõi thêm',
+        '\tBàn luận: Theo dõi thêm',
       ].join('\n')
     );
 
     // Selecting a second answer on Độ mô học switches it back to multi-line format
     service.updateNodeValue(gradeQ.children[2].id, 'ổ G3');
     expect(service.plainTextOutput()).toContain(
-      '        Độ mô học\n                G2, biệt hóa vừa\n                Khác: ổ G3'
+      '\tĐộ mô học\n\t\tG2, biệt hóa vừa\n\t\tKhác: ổ G3'
     );
   });
 
@@ -450,12 +449,12 @@ describe('App & ChecklistService', () => {
 
     const expectedOutput = [
       'KHỐI U',
-      '        Đặc điểm khối u',
-      '                Mã khối u: U1',
-      '                Vị trí khối u: Thùy phải',
-      '        Đặc điểm khối u',
-      '                Mã khối u: U2',
-      '                Vị trí khối u: Thùy trái',
+      '\tĐặc điểm khối u',
+      '\t\tMã khối u: U1',
+      '\t\tVị trí khối u: Thùy phải',
+      '\tĐặc điểm khối u',
+      '\t\tMã khối u: U2',
+      '\t\tVị trí khối u: Thùy trái',
     ].join('\n');
     expect(service.plainTextOutput()).toBe(expectedOutput);
 
@@ -495,9 +494,9 @@ describe('App & ChecklistService', () => {
 
     // Checking the root exposes active child sizeNode, but not whiteNode (colorNode still unchecked)
     service.toggleNode(root.id, true);
-    expect(service.plainTextOutput()).toBe('MÔ TẢ ĐẠI THỂ\n  Kích thước u: 2.5 cm');
+    expect(service.plainTextOutput()).toBe('MÔ TẢ ĐẠI THỂ\n\tKích thước u: 2.5 cm');
     expect(service.htmlOutput()).toBe(
-      '<div><div><strong>MÔ TẢ ĐẠI THỂ</strong></div><div>&nbsp;&nbsp;Kích thước u: 2.5 cm</div></div>'
+      `<div><p style="margin:0;font-family:'Times New Roman',Times,serif;font-size:12pt;"><strong>MÔ TẢ ĐẠI THỂ</strong></p><p style="margin:0 0 0 24pt;font-family:'Times New Roman',Times,serif;font-size:12pt;">Kích thước u: 2.5 cm</p></div>`
     );
   });
 });

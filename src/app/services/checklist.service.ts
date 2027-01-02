@@ -364,11 +364,12 @@ export class ChecklistService {
   readonly plainTextOutput = computed<string>(() =>
     this.activeOutputLines()
       .map((line) => {
-        const firstLine = `${line.rawIndent}${line.boldText}${line.normalText}`;
+        const tabIndent = '\t'.repeat(line.depth);
+        const firstLine = `${tabIndent}${line.boldText}${line.normalText}`;
         if (line.extraLines.length === 0) {
           return firstLine;
         }
-        const rest = line.extraLines.map((extra) => (extra ? `${line.rawIndent}${extra}` : ''));
+        const rest = line.extraLines.map((extra) => (extra ? `${tabIndent}${extra}` : ''));
         return [firstLine, ...rest].join('\n');
       })
       .join('\n')
@@ -380,13 +381,14 @@ export class ChecklistService {
       return '';
     }
     const htmlLines = lines.map((line) => {
-      const nbspIndent = '&nbsp;'.repeat(line.rawIndent.length);
+      const marginRule = line.depth > 0 ? `margin:0 0 0 ${line.depth * 24}pt;` : 'margin:0;';
+      const style = `${marginRule}font-family:'Times New Roman',Times,serif;font-size:12pt;`;
       const boldPart = line.boldText ? `<strong>${escapeHtml(line.boldText)}</strong>` : '';
       const normalPart = line.normalText ? escapeHtml(line.normalText) : '';
       const extraPart = line.extraLines
-        .map((extra) => `<br>${extra ? `${nbspIndent}${escapeHtml(extra)}` : ''}`)
+        .map((extra) => `<br>${extra ? escapeHtml(extra) : ''}`)
         .join('');
-      return `<div>${nbspIndent}${boldPart}${normalPart}${extraPart}</div>`;
+      return `<p style="${style}">${boldPart}${normalPart}${extraPart}</p>`;
     });
     return `<div>${htmlLines.join('')}</div>`;
   });
@@ -712,21 +714,34 @@ export class ChecklistService {
           await navigator.clipboard.write([item]);
           return true;
         } catch {
-          // Fall through to plain-text or legacy rich-text fallback below
-        }
-      }
-
-      if (navigator.clipboard.writeText) {
-        try {
-          await navigator.clipboard.writeText(plain);
-          return true;
-        } catch {
-          // Fall through to legacy DOM fallback
+          // Fall through to legacy rich-text or plain-text fallback below
         }
       }
     }
 
-    return this.legacyRichCopy(html);
+    if (this.legacyRichCopy(html)) {
+      return true;
+    }
+
+    return this.copyPlainTextToClipboard();
+  }
+
+  async copyPlainTextToClipboard(): Promise<boolean> {
+    const plain = this.plainTextOutput();
+    if (!plain) {
+      return false;
+    }
+
+    if (typeof navigator !== 'undefined' && navigator.clipboard?.writeText) {
+      try {
+        await navigator.clipboard.writeText(plain);
+        return true;
+      } catch {
+        // Fall through to legacy textarea copy
+      }
+    }
+
+    return this.legacyPlainCopy(plain);
   }
 
   private applyLoadedState(
@@ -833,6 +848,7 @@ export class ChecklistService {
           id: node.id,
           rawIndent: node.rawIndent,
           indent: node.indent,
+          depth: node.depth,
           text: firstLineText,
           boldText,
           normalText,
@@ -870,6 +886,7 @@ export class ChecklistService {
         id: node.id,
         rawIndent: node.rawIndent,
         indent: node.indent,
+        depth: node.depth,
         text,
         boldText,
         normalText,
@@ -1089,6 +1106,26 @@ export class ChecklistService {
       localStorage.setItem(key, JSON.stringify(value));
     } catch {
       // Ignore quota or storage restriction errors
+    }
+  }
+
+  private legacyPlainCopy(text: string): boolean {
+    if (typeof document === 'undefined') {
+      return false;
+    }
+    const textarea = document.createElement('textarea');
+    textarea.value = text;
+    textarea.style.position = 'fixed';
+    textarea.style.left = '-9999px';
+    textarea.style.top = '0';
+    document.body.appendChild(textarea);
+    try {
+      textarea.select();
+      return document.execCommand('copy');
+    } catch {
+      return false;
+    } finally {
+      document.body.removeChild(textarea);
     }
   }
 

@@ -72,6 +72,7 @@ export interface OutputLine {
   id: string;
   rawIndent: string;
   indent: number;
+  depth: number;
   text: string;
   boldText: string;
   normalText: string;

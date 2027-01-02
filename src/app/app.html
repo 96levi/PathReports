@@ -171,24 +171,47 @@
         <span class="meta-count">{{ checklist.activeCount() }} dòng</span>
       </div>
 
-      <button
-        type="button"
-        class="btn btn-primary"
-        [disabled]="checklist.activeCount() === 0"
-        (click)="copyResult()"
-      >
-        @switch (copyStatus()) {
-          @case ('copied') {
-            Đã sao chép!
+      <div class="section-actions">
+        <button
+          type="button"
+          class="btn btn-secondary"
+          [disabled]="checklist.activeCount() === 0"
+          title="Sao chép văn bản thuần với ký tự Tab (phù hợp phần mềm HIS/EMR)"
+          (click)="copyTabResult()"
+        >
+          @switch (copyTabStatus()) {
+            @case ('copied') {
+              Đã sao chép!
+            }
+            @case ('error') {
+              Thất bại
+            }
+            @default {
+              Sao chép (Tab)
+            }
           }
-          @case ('error') {
-            Sao chép thất bại
+        </button>
+
+        <button
+          type="button"
+          class="btn btn-primary"
+          [disabled]="checklist.activeCount() === 0"
+          title="Sao chép có định dạng in đậm & thụt lề (Word / Docs / Rich Text)"
+          (click)="copyResult()"
+        >
+          @switch (copyStatus()) {
+            @case ('copied') {
+              Đã sao chép!
+            }
+            @case ('error') {
+              Sao chép thất bại
+            }
+            @default {
+              Sao chép kết quả
+            }
           }
-          @default {
-            Sao chép kết quả
-          }
-        }
-      </button>
+        </button>
+      </div>
     </div>
 
     <div class="report-sheet" id="printable-report">
@@ -200,9 +223,9 @@
         <header class="print-report-header">BÁO CÁO CHI TIẾT - SYNOPTIC REPORT</header>
         <div class="output-lines">
           @for (line of checklist.activeOutputLines(); track line.id) {
-            <div class="output-line" [style.margin-left.px]="line.indent"><span class="raw-indent">{{ line.rawIndent }}</span>@if (line.boldText) {<strong>{{ line.boldText }}</strong>}@if (line.normalText) {<span>{{ line.normalText }}</span>}</div>
+            <div class="output-line" [style.margin-left.px]="line.depth * 24">@if (line.boldText) {<strong>{{ line.boldText }}</strong>}@if (line.normalText) {<span>{{ line.normalText }}</span>}</div>
             @for (extra of line.extraLines; track $index) {
-              <div class="output-line" [style.margin-left.px]="line.indent">@if (extra) {<span class="raw-indent">{{ line.rawIndent }}</span><span>{{ extra }}</span>} @else {<span>&nbsp;</span>}</div>
+              <div class="output-line" [style.margin-left.px]="line.depth * 24">@if (extra) {<span>{{ extra }}</span>} @else {<span>&nbsp;</span>}</div>
             }
           }
         </div>

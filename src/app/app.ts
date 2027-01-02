@@ -35,10 +35,12 @@ export class App implements OnInit {
   protected readonly showScrollTop = signal(false);
   protected readonly editorDraft = signal(this.checklist.rawTemplate());
   protected readonly copyStatus = signal<'idle' | 'copied' | 'error'>('idle');
+  protected readonly copyTabStatus = signal<'idle' | 'copied' | 'error'>('idle');
   protected readonly isDraggingFile = signal(false);
   protected readonly fileError = signal<string | null>(null);
 
   private copyResetTimer: ReturnType<typeof setTimeout> | null = null;
+  private copyTabResetTimer: ReturnType<typeof setTimeout> | null = null;
 
   ngOnInit(): void {
     void this.initSession();
@@ -199,6 +201,19 @@ export class App implements OnInit {
     this.copyResetTimer = setTimeout(() => {
       this.copyStatus.set('idle');
       this.copyResetTimer = null;
+    }, 2000);
+  }
+
+  protected async copyTabResult(): Promise<void> {
+    const ok = await this.checklist.copyPlainTextToClipboard();
+    this.copyTabStatus.set(ok ? 'copied' : 'error');
+
+    if (this.copyTabResetTimer !== null) {
+      clearTimeout(this.copyTabResetTimer);
+    }
+    this.copyTabResetTimer = setTimeout(() => {
+      this.copyTabStatus.set('idle');
+      this.copyTabResetTimer = null;
     }, 2000);
   }
 
